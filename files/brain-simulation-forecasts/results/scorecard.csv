@@ -1,0 +1,13 @@
+id,reading,author,made,deadline,target,verdict,verdict_grace_1y,deadline_alt,verdict_deadline_alt,first_met_by,first_met_on,delay_years
+BB05,main,"IBM and EPFL (Henry Markram, Blue Brain Project)",2005-06-06,2007-06-06,rat microcircuit neocortex detailed >= 9000 neurons,late,on time,,,S02,2007-11-26,0.47
+M06a,main,Henry Markram,2006-02-01,2008-02-01,rat microcircuit neocortex detailed >= 9000 neurons,on time,on time,,,S02,2007-11-26,-0.18
+M06b,main,Henry Markram,2006-02-01,2011-02-01,rat whole_cortex neocortex detailed >= 4.968e+07 neurons,not reached,not reached,,,,,
+M06c,main,Henry Markram,2006-02-01,2016-02-01,mammal whole_brain any detailed >= 0 neurons,not reached,not reached,,,,,
+M09,main,Henry Markram,2009-07-22,2019-07-22,human whole_brain any detailed >= 7.74e+10 neurons,not reached,not reached,,,,,
+MOD09,main,Dharmendra Modha (IBM Research),2009-11-18,2019-12-31,"any any any point >= 1.8e+10 neurons, >= 1.8e+14 synapses, <= 10x slower than real time",not reached,not reached,,,,,
+SA12,main,Henry Markram,2012-06,2019-12-31,human whole_brain any detailed >= 7.74e+10 neurons,not reached,not reached,2020-12-31,not reached,,,
+DIE13,main,"Markus Diesmann (Forschungszentrum Jülich), with RIKEN and OIST",2013-08-02,2023-08-02,"human whole_brain any point >= 7.74e+10 neurons, >= 9.36e+14 synapses",not reached,not reached,,,,,
+HBPm,main,"European Commission (Daniel Pasini, Policy and Programme Officer, on the Human Brain Project roadmap)",2014-01-30,2020-12-31,mouse whole_brain any detailed >= 6.3e+07 neurons,not reached,not reached,,,,,
+HBPh,main,"European Commission (Daniel Pasini, on the Human Brain Project roadmap)",2014-01-30,2024-12-31,human whole_brain any detailed >= 7.74e+10 neurons,not reached,not reached,,,,,
+BBP22,main,Blue Brain Project (EPFL),2022-11,2024-12-31,"mouse whole_brain any detailed >= 9e+07 neurons, >= 5.01e+11 synapses",not reached,not reached,,,,,
+FENG21,main,Jianfeng Feng (Fudan University),2021-07-22,2021-12-31,human whole_brain any point >= 9e+10 neurons,not reached,not reached,,,,,

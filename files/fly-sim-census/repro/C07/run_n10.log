@@ -1,0 +1,7 @@
+Sun Dec  6 22:33:45 +03 2026
+>>> connectome 630  w_syn x1.0
+>>> reference  task=sugar noise=0.0
+{"task": "sugar", "noise": 0.0, "method": "mag", "k": 0, "seed": 0, "n_edges": 14687178, "frac_edges": 1.0, "frac_syn": 1.0, "wall_s": 190, "sugar100__readout_full": 65.2, "sugar100__readout": 65.2, "sugar100__readout_ratio": 1.0, "sugar100__readout_trial_sd": 3.682, "sugar100__n_active_full": 365, "sugar100__n_active": 365, "sugar100__jaccard_active": 1.0, "sugar100__pearson_union": 1.0, "sugar100__pearson_fullactive": 1.0, "sugar100__mean_abs_rate_diff": 0.0}
+{"task": "sugar", "noise": 0.0, "method": "mag", "k": 10, "seed": 0, "frac_edges": 0.06094683403442104, "wall_s": 194, "sugar100__readout_ratio": 0.9, "sugar100__pearson_union": 0.8}
+=== done ===
+Sun Dec  6 22:40:14 +03 2026

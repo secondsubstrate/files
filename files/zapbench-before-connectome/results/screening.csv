@@ -1,0 +1,38 @@
+source_ids,ref,title,decision,read_from,note
+S01,arXiv:2503.02618,ZAPBench (benchmark paper),row R0,full text,reference
+S02,arXiv:2503.00073,Forecasting Whole-Brain Neuronal Activity from Volumetric Video,row R1,full text,
+S03,arXiv:2506.14957,POCO,row R2,full text,
+S04,arXiv:2509.06503,An AI system to help scientists write expert-level empirical software (ERA),row R3,full text (arXiv v3); Nature version read through a text reader: no ZAPBench number in the main text,
+S05,arXiv:2511.06309,The Station,row R4,full text; released code,
+S06,arXiv:2602.07040,Aster,row R5,full text,
+S18;S08;S09;S10,arXiv:2604.19341,SimpleTES (Structured Scaling of AI Discovery),row R6,full text (v2); v1 has no ZAPBench; released code,The Research Square posting of the same paper (rs-10631214) is merged into this row.
+S30,arXiv:2611.12184,"Blind Variation, Selective Retention (BVSR)",row R7,full text,
+S07,arXiv:2602.04492,Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish,not a row: simulated fish,full text,"Evaluates models on a neuromechanical simulation, not on the ZAPBench recording; discusses the benchmark's task design."
+S16,arXiv:2510.18037,Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity,not a row: cites only,full text,Mouse widefield data.
+S23,arXiv:2507.02264,NLP4Neuro,not a row: cites only,full text,
+S24,arXiv:2509.21671,Neuroprobe,not a row: cites only,full text,No mention of ZAPBench in the extracted text; listed by Semantic Scholar as citing.
+S25,arXiv:2602.13325,Graph neural networks uncover structure and functions underlying the activity of simulated neural assemblies,not a row: cites only,full text,
+S26,arXiv:2603.25713,Compiling molecular ultrastructure into neural dynamics,not a row: cites only,full text,
+S27,arXiv:2604.11178,Probabilistic Prediction of Neural Dynamics via Autoregressive Flow Matching,not a row: cites only,full text,fMRI data.
+S28,arXiv:2604.23903,Integrative neurocybernetic modeling in the era of large-scale neuroscience,not a row: cites only,full text,
+S29,arXiv:2611.10617,NeuroHorizon,not a row: cites only,full text,
+S13,arXiv:2510.27366,A Sensing Whole Brain Zebrafish Foundation Model for Neuron Dynamics and Behavior,not a row: other recording,full text,No mention of ZAPBench in the extracted text; listed by the citation indexes. Uses other zebrafish recordings.
+S11,arXiv:2611.40960,LACE,not a row: no mention,full text,Search hit only.
+S12,arXiv:2612.10921,Mind the Gap (cross-variate in-context learning),not a row: no mention,full text,Search hit only.
+S14,arXiv:2610.35817,"Pretraining Knows What, Simulation Teaches How",not a row: no mention,full text,Search hit only.
+S15,arXiv:2612.07814,Feynman-0 Flash,not a row: no mention,full text,Search hit only.
+S19,arXiv:2610.08927,Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station,not a row: no mention,full text,Follow-up to The Station without the ZAPBench task.
+S20,arXiv:2601.16175,Learning to Discover at Test Time (TTT-Discover),not a row: no mention,full text,Cited by Aster for its other baselines.
+S21;S22,github.com/google-research/era,"ERA repository (README, applications README, study page for ZAPBench)",merged into R3,files read,"The study page lists search scores (negative validation MAE), no test results."
+-,dataist.ai (30 Dec 2025),Agents with memory and a forum beat centralized search on science benchmarks,not a row: retelling of R4,read through a text reader,Blog summary of The Station; no number of its own.
+S17,openreview.net/pdf?id=ZEVeiVFbnm,"A Forecasting Benchmark of Large-Scale Neural Populations during Task-Driven Behavior (Costa & Manescu, OpenReview)",not a row: cites only,read through a text reader (direct fetch refused with HTTP 403),Evaluates on mouse recordings of the International Brain Laboratory; names ZAPBench as concurrent work.
+S31,doi:10.64898/2026.10.07.757249,Nethobench,not a row: cites only,search snippet and abstract; full text refused (HTTP 403),Abstract: mouse and human recordings.
+S32,doi:10.64898/2026.10.11.758231,A foundation model for brain organoid network dynamics,not a row: cites only,abstract; full text refused (HTTP 403),Organoid recordings.
+S33,doi:10.64898/2026.10.14.759119,Signatures of brain-wide functional maturation in larval zebrafish,not a row: cites only,title; full text refused (HTTP 403),Not a forecasting paper by its title; not checked further.
+S34,doi:10.64898/2026.08.21.745055,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in Drosophila,not a row: cites only,title; full text refused (HTTP 403),Fly.
+-,doi:10.64898/2026.09.30.752102,An atlas of functional ensembles in the zebrafish hindbrain,not a row: cites only,search snippet,Mentions ZAPBench as a dataset linking activity to electron microscopy.
+-,doi:10.64898/2026.02.07.704095,Whole-Brain Co-Mapping of Gene Expression and Neuronal Activity (WARP),not a row: cites only,title,Listed by OpenAlex.
+-,doi:10.1101/2025.07.14.664689,Fishexplorer,not a row: cites only,search snippet,Atlas platform.
+-,doi:10.1162/daed.a.977,From Pixels to Minds: Mapping & Understanding the Brain with AI,not a row: cites only,title,Essay.
+-,arXiv:2411.18526,NeuroAI for AI Safety,not a row: cites only,title,Posted before the benchmark's arXiv version.
+-,github.com/zebrafishneural/zebrafish-neural; github.com/arterialist/live-zebrafish,two repositories using ZAPBench anatomy or stimulus features,not a row: no forecasting result on the recording,search snippets,Use cell positions or stimulus features only.

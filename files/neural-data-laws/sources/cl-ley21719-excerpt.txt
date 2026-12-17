@@ -1,0 +1,16 @@
+Source: Ley 19.628 as amended by Ley 21.719, Biblioteca del Congreso Nacional de Chile, version of 2026-12-01, https://www.bcn.cl/leychile/navegar?f=2026-12-01&i=1209272
+Retrieved 2026-12-07 through Keenable fetch_page_content (the BCN page is a JavaScript application). Excerpt, verbatim.
+
+Entry into force: see cl-ley21855.txt. Ley 21.855 (Diario Oficial 23.11.2026) replaced the original formula (first day of the 24th month after publication) with 15 October 2027; the BCN print view of Ley 21.719 (https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1209272) shows the amended transitory article and "Santiago, 25 de noviembre de 2024". The articles below are the text as it will read from that date.
+
+Artículo 2, f) Dato personal: cualquier información vinculada o referida a una persona natural identificada o identificable. Se considerará identificable toda persona cuya identidad pueda determinarse, directa o indirectamente, en particular mediante uno o más identificadores, tales como el nombre, el número de cédula de identidad, el análisis de elementos propios de la identidad física, fisiológica, genética, psíquica, económica, cultural o social de dicha persona.
+
+Artículo 2, g) Datos personales sensibles: tendrán esta condición aquellos datos personales que se refieren a las características físicas o morales de las personas o a hechos o circunstancias de su vida privada o intimidad, que revelen el origen étnico o racial, la afiliación política, sindical o gremial, la situación socioeconómica, las convicciones ideológicas o filosóficas, las creencias religiosas, los datos relativos a la salud, al perfil biológico humano, los datos biométricos, y la información relativa a la vida sexual, a la orientación sexual y a la identidad de género de una persona natural.
+
+Artículo 4º.- Derechos del titular de datos. Toda persona, actuando por sí o a través de su representante legal o mandatario, según corresponda, tiene derecho de acceso, rectificación, supresión, oposición, portabilidad y bloqueo de sus datos personales, de conformidad a la presente ley.
+Tales derechos son personales, intransferibles e irrenunciables y no pueden limitarse por ningún acto o convención.
+En caso de fallecimiento del titular de datos, los derechos que reconoce esta ley pueden ser ejercidos por sus herederos.
+Con todo, los herederos no podrán acceder a los datos del causante, ni solicitar su rectificación o supresión, cuando la persona fallecida lo hubiese prohibido expresamente o así lo establezca una ley.
+
+Artículo 16 bis.- Datos personales sensibles relativos a la salud y al perfil biológico humano. [...] Sólo se podrán tratar los datos personales sensibles relativos a la salud del titular y a su perfil biológico, sin contar con su consentimiento, respetando los principios y reglas establecidos en la presente ley, en los siguientes casos:
+c) Cuando sean utilizados con fines históricos, estadísticos o científicos, para estudios o investigaciones que atiendan fines de interés público o vayan en beneficio de la salud humana, o para el desarrollo de productos o insumos médicos que no podrían desarrollarse de otra manera.

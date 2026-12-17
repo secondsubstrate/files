@@ -1,0 +1,85 @@
+id,fetched_on,method,used_url,chars
+C01,2026-12-07,failed live=200 archive=429,https://osf.io/preprints/psyarxiv/keq7w_v1,0
+C02,2026-12-07,live,https://neurobiology.substack.com/p/how-likely-is-brain-preservation,12453
+C03,2026-12-07,failed live=403 archive=429,https://www.theguardian.com/science/2024/dec/01/with-brain-preservation-nobody-has-to-die-meet-the-neuroscientist-who-believes-life-could-be-eternal,0
+C04,2026-12-07,failed live=200 archive=429,https://www.psychologytoday.com/us/blog/your-internet-brain/202412/we-still-dont-know-what-memories-are-made-of,0
+C05,2026-12-07,failed live=202 archive=429,https://www.iflscience.com/can-we-live-forever-how-digitizing-the-connectome-could-preserve-us-indefinitely-77130,0
+C06,2026-12-07,failed live=200 archive=429,https://www.thetimes.com/uk/science/article/should-you-freeze-your-brain-these-scientists-think-its-worth-a-shot-2tlr6sd7r,0
+C07,2026-12-07,live,https://preservinghope.substack.com/p/the-memory-decoding-challenge,14174
+C08,2026-12-07,failed live=202 archive=429,https://www.iflscience.com/can-a-brain-be-preserved-and-uploaded-neuroscientist-survey-reveals-surprising-40-percent-probability-that-yes-it-could-79775,0
+C09,2026-12-07,live,https://futurism.com/neoscope/neuroscientists-memories-dead-brains,6286
+C10,2026-12-07,failed live=403 archive=429,https://gizmodo.com/this-survey-asked-neuroscientists-if-memories-can-be-extracted-from-the-dead-heres-what-they-said-2000622267,0
+C11,2026-12-07,failed live=403 archive=429,https://medicalxpress.com/news/2025-06-neuroscientists-steadfastly-uncertain-brain-encodes.html,0
+C12,2026-12-07,live,https://sciencenewstoday.org/what-are-memories-made-of-if-even-neuroscientists-cant-agree,9993
+C13,2026-12-07,live,https://www.lesswrong.com/posts/57RHfyshWcJnPmgcv/neuroscientist-survey-says-p-brain-preservation-works-is,2481
+C14,2026-12-07,live,https://www.news-medical.net/news/20250821/Neuroscientists-split-on-whether-memories-can-be-extracted-from-preserved-brains.aspx,20086
+C15,2026-12-07,live,https://preservinghope.substack.com/p/according-to-doctors-how-feasible,15393
+C16,2026-12-07,live,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0348216,49140
+C17,2026-12-07,live,https://www.popularmechanics.com/science/a69989900/upload-your-brain,10903
+C18,2026-12-07,live,https://kantenna.com/topic/whole-brain-emulation-memory-after-death-eternal-life,21083
+C19,2026-12-07,failed live=404 archive=429,https://arxiv.org/html/2510.15745,0
+C20,2026-12-07,live,https://press.asimov.com/articles/brains,40778
+C21,2026-12-07,live,https://alleninstitute.org/news/how-far-are-we-from-a-human-brain-simulation-and-what-does-that-mean-for-science,13733
+C22,2026-12-07,failed live=403 archive=429,https://gizmodo.com/neurosurgeons-are-weirdly-optimistic-about-cryonics-for-life-extension-survey-finds-2000761355,0
+C23,2026-12-07,failed live=500 archive=429,https://www.epocrates.com/online/article/1-in-4-doctors-say-brain-preservation-after-death-could-work,0
+C24,2026-12-07,live,https://www.lesswrong.com/posts/nhL92v8hpfFpbyb3q/brain-preservation-as-existential-risk-reduction,14994
+C25,2026-12-07,failed live=0 archive=429,https://cryonicssociety.org/could-cryonics-reduce-the-danger-of-ai,0
+C26,2026-12-07,live,https://mcgovern.mit.edu/2026/09/02/can-and-should-consciousness-be-uploaded-to-a-machine,14462
+C27,2026-12-07,failed live=403 archive=429,https://newhumanist.org.uk/articles/afterlife-freeze-and-upload,0
+C28,2026-12-07,failed live=202 archive=429,https://www.iflscience.com/could-a-human-brain-be-preserved-and-brought-back-in-the-future-us-doctor-survey-estimates-a-255-percent-probability-it-could-work-85137,0
+C29,2026-12-07,live,https://talkred.com/2026/11/could-preserved-human-brains-one-day-return-u-s-doctors-put-the-odds-at-a-stunning-25-5,6493
+C30,2026-12-07,failed live=202 archive=429,https://www.discovermagazine.com/reviving-a-preserved-human-brain-may-sound-far-fetched-but-doctors-estimate-a-25-5-percent-chance-49980,0
+C31,2026-12-07,live,https://wisevoter.com/world/us/2026/11/19/physicians-doubt-brain-preservation-revival-survey,5871
+C32,2026-12-07,live,https://thequietbreakthrough.com/articles/doctors-put-the-odds-that-a-preserved-brain-could-be-revived-at-one,5170
+C33,2026-12-07,failed live=0 archive=429,http://cryonicssociety.org/futurenews?p=29,0
+C34,2026-12-07,live,https://www.nature.com/articles/s44287-026-00320-8,41791
+C35,2026-12-07,failed live=200 archive=429,https://link.springer.com/article/10.1186/s12910-026-01586-1,0
+C36,2026-12-07,failed live=404 archive=429,https://arxiv.org/html/2507.17274,0
+C37,2026-12-07,live,https://arxiv.org/abs/2611.00186,5409
+C38,2026-12-07,failed live=403 archive=429,https://www.mdpi.com/2673-6756/5/2/16/htm,0
+C39,2026-12-07,failed live=403 archive=429,https://doi.org/10.1073/pnas.2610776123,0
+C40,2026-12-07,failed live=403 archive=429,https://www.mdpi.com/1422-0067/27/13/6090/htm,0
+C41,2026-12-07,live,https://www.lesswrong.com/posts/3i5GMhpGbDwef9Rns/nectome-all-that-i-know,120746
+C42,2026-12-07,failed live=403 archive=429,https://medrxiv.org/content/10.64898/2025.12.03.25341583v1.full,0
+C03,2026-12-07,keenable,https://www.theguardian.com/science/2024/dec/01/with-brain-preservation-nobody-has-to-die-meet-the-neuroscientist-who-believes-life-could-be-eternal,14000
+C04,2026-12-07,keenable,https://www.psychologytoday.com/us/blog/your-internet-brain/202412/we-still-dont-know-what-memories-are-made-of,7780
+C05,2026-12-07,keenable,https://www.iflscience.com/can-we-live-forever-how-digitizing-the-connectome-could-preserve-us-indefinitely-77130,7847
+C08,2026-12-07,keenable,https://www.iflscience.com/can-a-brain-be-preserved-and-uploaded-neuroscientist-survey-reveals-surprising-40-percent-probability-that-yes-it-could-79775,7853
+C10,2026-12-07,keenable,https://gizmodo.com/this-survey-asked-neuroscientists-if-memories-can-be-extracted-from-the-dead-heres-what-they-said-2000622267,4913
+C11,2026-12-07,keenable,https://medicalxpress.com/news/2025-06-neuroscientists-steadfastly-uncertain-brain-encodes.html,9325
+C22,2026-12-07,keenable,https://gizmodo.com/neurosurgeons-are-weirdly-optimistic-about-cryonics-for-life-extension-survey-finds-2000761355,5852
+C23,2026-12-07,keenable,https://www.epocrates.com/online/article/1-in-4-doctors-say-brain-preservation-after-death-could-work,3787
+C25,2026-12-07,keenable,https://cryonicssociety.org/could-cryonics-reduce-the-danger-of-ai/,1385
+C27,2026-12-07,keenable,https://newhumanist.org.uk/articles/afterlife-freeze-and-upload/,14000
+C28,2026-12-07,keenable,https://www.iflscience.com/could-a-human-brain-be-preserved-and-brought-back-in-the-future-us-doctor-survey-estimates-a-255-percent-probability-it-could-work-85137,7084
+C30,2026-12-07,keenable,https://www.discovermagazine.com/reviving-a-preserved-human-brain-may-sound-far-fetched-but-doctors-estimate-a-25-5-percent-chance-49980,6788
+C35,2026-12-07,keenable,https://link.springer.com/article/10.1186/s12910-026-01586-1,30000
+C42,2026-12-07,keenable,https://www.medrxiv.org/content/10.64898/2025.12.03.25341583v1.full,25743
+C03,2026-12-07,keenable,https://www.theguardian.com/science/2024/dec/01/with-brain-preservation-nobody-has-to-die-meet-the-neuroscientist-who-believes-life-could-be-eternal,17672
+C19,2026-12-07,keenable,https://arxiv.org/pdf/2510.15745,60000
+C36,2026-12-07,keenable,https://arxiv.org/pdf/2507.17274,60000
+C33,2026-12-07,keenable,https://cryonicssociety.org/futurenews/,60000
+C38,2026-12-07,keenable,https://mdpi.com/2673-6756/5/2/16,1442
+C40,2026-12-07,keenable,https://www.mdpi.com/1422-0067/27/13/6090,60000
+C01,2026-12-07,keenable,https://www.psyarxiv.org/preprint/keq7w/v1,2389
+C01,2026-12-07,osf-pdf,https://osf.io/download/672d2ce9f6ab5b8a520ddee2/,0
+C19,2026-12-07,arxiv-pdf,https://arxiv.org/pdf/2510.15745v3,0
+C36,2026-12-07,arxiv-pdf,https://arxiv.org/pdf/2507.17274,0
+C37,2026-12-07,arxiv-pdf,https://arxiv.org/pdf/2611.00186,0
+C43,2026-12-07,live,https://preservinghope.substack.com/p/id-accepted-losing-my-husband-until,11798
+C44,2026-12-07,live,https://mintresearch.org/newsletters/yinai/2026-08-28/,120795
+C45,2026-12-07,live,https://www.cryodao.org/project/neuroscience-of-learning-and-memory-study-for-brain-preservation,11399
+C46,2026-12-07,failed live=403 archive=429,https://www.taipeitimes.com/News/feat/archives/2024/12/03/2003827865,0
+C47,2026-12-07,live,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/,67737
+C48,2026-12-07,live,https://www.lesswrong.com/posts/Ek4Qk6iyKv9MNF8QD/i-d-accepted-losing-my-husband-until-others-started-getting,13499
+C38,2026-12-07,keenable,https://www.mdpi.com/2673-6756/5/2/16/pdf?version=1744887187,60000
+C46,2026-12-07,keenable,https://www.taipeitimes.com/News/feat/archives/2024/12/03/2003827865,20792
+C38,2026-12-07,keenable,https://mdpi.com/2673-6756/5/2/16,1442
+C47,2026-12-07,keenable,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/,60000
+C38,2026-12-07,keenable,https://www.mdpi.com/2673-6756/5/2/16/pdf?version=1744887187,60000
+C47,2026-12-07,live,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/,67737
+C27,2026-12-07,keenable,https://newhumanist.org.uk/articles/afterlife-freeze-and-upload/,15920
+C35,2026-12-07,keenable,https://link.springer.com/article/10.1186/s12910-026-01586-1,82407
+C38,2026-12-07,keenable,https://www.mdpi.com/2673-6756/5/2/16,131011
+C40,2026-12-07,keenable,https://www.mdpi.com/1422-0067/27/13/6090,267899
+C33,2026-12-07,keenable,https://web.archive.org/web/20260813053519/https://cryonicssociety.org/futurenews/,97633

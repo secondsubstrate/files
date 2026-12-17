@@ -1,0 +1,44 @@
+Q-043 analysis, 2026-12-08T11:18:34+00:00, commit 3bdd4d6fd2d1a230b5b17b0aba7654bf0acfb3bf
+types: 106, positives: 14, negatives: 92
+connectome: {'neurons': 127400, 'rows': 14687178, 'nonzero': 14687178, 'contacts': 52793639}
+linear: {'l3_scale_a': 0.00023375033333477047, 'spectral_radius_U': 2139.0343828255186, 'l3_terms': 33, 'gain_K': 0.009821428571428571, 'K_times_radius': 21.008373402750628}
+L2: negative for 45 types, zero for 11; Spearman with P2 0.8554, with the model's rates 0.3345
+ranks of the positive types (1 = highest; ties share the average rank), model / L2 / P2:
+  roundup           1.0    2.0    1.0
+  diatom            3.0    8.0   12.0
+  sink_sync         4.0   10.0    4.0
+  G2N_1             6.0    5.0   10.0
+  clavicle          8.0   42.0   32.0
+  Fdg               5.0   21.0   16.0
+  bract             2.0   11.0   98.0
+  rattle            9.0   96.0   97.0
+  FMIn             11.0   17.0   15.0
+  TH_VUM           10.0   35.0    3.0
+  marge            60.0   93.0   91.0
+  phantom          60.0   36.0   71.0
+  tentacular       60.0    7.0    9.0
+  usnea            60.0   46.0   40.0
+
+point metrics (AP / AUROC / precision among top 11):
+  model              0.7215  0.8494  0.9091
+  L1                 0.3664  0.6658  0.4129
+  L2                 0.3579  0.7484  0.5455
+  L2_gain_quarter    0.4309  0.7694  0.5455
+  L2_gain_x4         0.3412  0.7057  0.4545
+  L3                 0.5772  0.8098  0.4545
+  two_step_only      0.3263  0.7019  0.4545
+  P2                 0.4231  0.6941  0.4545
+
+paired stratified bootstrap, 10000 replicates, seed 20261211, 95% percentile intervals:
+  model - L2 (primary): dAP +0.3637 [+0.0680, +0.5489]  dAUROC +0.1009 [-0.0606, +0.2776]
+  model - L1 (secondary): dAP +0.3551 [+0.1335, +0.5854]  dAUROC +0.1836 [+0.0606, +0.3075]
+  model - L3 (secondary): dAP +0.1443 [-0.1046, +0.3673]  dAUROC +0.0396 [-0.1254, +0.2267]
+  L2 - P2 (secondary): dAP -0.0652 [-0.2154, +0.1240]  dAUROC +0.0543 [-0.0598, +0.2104]
+  model - L2_gain_quarter (descriptive): dAP +0.2906 [+0.0284, +0.4889]  dAUROC +0.0800 [-0.0761, +0.2554]
+  model - L2_gain_x4 (descriptive): dAP +0.3803 [+0.0792, +0.5704]  dAUROC +0.1436 [-0.0400, +0.3463]
+  model - two_step_only (descriptive): dAP +0.3953 [+0.1044, +0.5787]  dAUROC +0.1475 [-0.0380, +0.3540]
+
+delta = 0.1
+verdict AP: model better
+verdict AUROC: not distinguishable on this sample
+overall verdict (model vs L2): not distinguishable on this sample

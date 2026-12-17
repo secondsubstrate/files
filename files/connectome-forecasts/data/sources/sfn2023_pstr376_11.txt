@@ -1,0 +1,41 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2023/Abstracts/Abstract-PDFs/SFN23_Abstracts-PDF-Posters_TUE_AM.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout, blank lines removed; poster PSTR376.11; not a row of maps.csv: later than the preprint of 27 June 2023; saved because the page quotes it)
+---
+Poster
+PSTR376. Connectomics: Other Nervous Systems
+Location: WCC Halls A-C
+Time: Tuesday, November 14, 2023, 8:00 AM - 12:00 PM
+Program #/Poster #: PSTR376.11/WW55
+Topic: I.03. Anatomical Methods
+Support:              NIH BRAIN Initiative MH117815
+                      HHMI
+                      Simons Foundation
+                      NSF PHY-1734030
+Title: Structural properties of the whole-brain connectome of Drosophila
+Authors: *A. LIN1, R. YANG2, S. DORKENWALD2, A. MATSLIAH1, A. STERLING1, P.
+SCHLEGEL3, S.-C. YU1, C. MCKELLAR1, M. COSTA3, K. EICHLER3, G. JEFFERIS3, S.
+SEUNG2, M. MURTHY2;
+2
+  Princeton Univ., 1Princeton Univ., Princeton, NJ; 3Univ. of Cambridge, Cambridge, United
+Kingdom
+Abstract: Characterizing the network properties of animal brains may lead to a better
+understanding of computation and information flow in these complex organs. However, to date,
+very few whole-brain neuron-level reconstructions have been completed across organisms. The
+FlyWire project has completed the proofreading of a connectome for a Drosophila female brain
+(FAFB) which contains both hemispheres of the central brain in addition to both optic lobes,
+totaling roughly 130,000 neurons and over 130 million synapses. Here, we dissect this network
+and determine its topological properties, examine recurrence by computing the prevalence of
+two- and three-node network motifs, and compare these topological metrics with wiring
+diagrams of other animals. We further examine the strength and neurotransmitter composition of
+motifs. We find that despite its sparsity, the fly brain is robustly interconnected and highly
+clustered when compared to random null models. We identify a “rich club” population of highly-
+connected neurons, and examine subsets of these neurons which may act as integrators or
+broadcasters of signals. We further divided the brain into subnetworks based on 78 anatomically
+defined brain regions, or neuropils. For each region we computed reciprocity, motif frequency,
+and other properties, finding significant differences which may correlate with differences in
+biological function. These results highlight the dense interconnectivity of the connectome of the
+adult fly, and serve as a foundation for models and experiments comparing neural activity with
+anatomical structure.
+Disclosures: A. Lin: None. R. Yang: None. S. Dorkenwald: None. A. Matsliah: None. A.
+Sterling: None. P. Schlegel: None. S. Yu: None. C. McKellar: None. M. Costa: None. K.
+Eichler: None. G. Jefferis: None. S. Seung: None. M. Murthy: None.

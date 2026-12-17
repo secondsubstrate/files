@@ -1,0 +1,45 @@
+URL: https://www.fens.org/wp-content/uploads/2026/09/FENS2026_Full_Programme-Part-3_compressed.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; posters PS06-09PM-394 and 395 (session of Thursday, July 9, 2026), found by the second model)
+---
+PS06-09PM-394 RECURRENT NETWORKS ACROSS INTER- AND INTRA- REGIONS IN THE WHOLE BRAIN VERTEBRATE CONNECTOME
+Poster Presenter: Yasuko Isoe (Cambridge, United States)
+Y. Isoe1, A. Chen1,2, M. Petkova1, M. Januszewski3, N. Iyer2, J.-M. Lueckmann4, R. Schalek1, J.-C. Tapia1, Y. Wu1, A. Immer4, T. Blakely4,
+A. Dev2, G. Ihrke2, W. Park2, A. Petruncio2, S. Narayan2, B. Selip1, A. Weigel2, S. Berg2, W. Korff2, J. Lichtmann1, V. Jain4, F. Engert1, M.
+Ahrens2
+1Harvard University, Molecular Cellular Biology, Cambridge, United States, 2HHMI Janelia Research Campus, Ashburn, United States,
+3Google Research, Zurich, Switzerland, 4Google Research, Mountain View, United States
+
+Increasing evidence highlights the importance of information processing with long time constants, or attractor states, which are
+thought to underlie cognitive functions, such as integration, working memory, decision-making, and prediction. In the vertebrate
+brain, recurrent networks are observed locally and globally by labeling subsets of neurons, genetically and chemically. However,
+characterizing synaptic-level recurrence across single neurons and populations remains challenging, due to technical limitations in
+achieving whole-brain, high-resolution reconstructions in the big brains.
+Zebrafish larvae already lend themselves to neuroscience research, for their transparency, small size of the body and small number
+of neurons in the brain. In our dataset, Fish 2.03, a single fish was exposed to a repertoire of visual stimuli while neural functional
+recording and muscle output recording were performed, followed by whole-brain reconstruction using electron microscopy.
+Extensive automated segmentation and manual proofreading enabled synapse-level annotation across the entire nervous system.
+Using this dataset, we identified recurrent circuits at multiple scales, including both local intra-regional and long-range inter-regional
+loops. At the local level, we uncovered recurrent motifs within descending motor command circuits in the hindbrain, and show how
+these loops may contribute to the coordination of motor outputs using matched functional recordings. At the global level, we
+identified long-range recurrent connections between the preglomerular complex in the diencephalon and the pallium in the
+telencephalon, which might represent a teleost homolog of mammalian thalamocortical circuits. Our results provide new insights
+into how recurrent circuit architectures support the emergence of long time constants in sensorimotor integration and cognitive
+processing.
+
+PS06-09PM-395 CONNECTIVITY AND DYNAMICS ACROSS AN ENTIRE VERTEBRATE BRAIN
+Poster Presenter: Alex Chen (Cambridge, United States)
+A. Chen1,2, N. Iyer2, M. Petkova1, M. Januszewski3, L. Tao2, V. Jain3, J. Lichtman1, F. Engert1, M. Ahrens2
+1Harvard University, Molecular and Cellular Biology, Cambridge, United States, 2Howard Hughes Medical Institute, Ashburn, United
+
+States, 3Google Research, San Francisco, United States
+A fundamental idea in systems neuroscience is that the functional response properties of neurons depend in large part on their
+synaptic connections, but testing these hypotheses has been challenging. Ideally, one would want a dataset consisting of both
+synaptic resolution connectivity, acquired with volumetric electron microscopy (EM), for a circuit, as well as the activity, acquired
+using functional calcium or voltage imaging, of all its constituent neurons. For much of the history of neuroscience, such an
+experiment was technically infeasible, as expressed in 1979 by Francis Crick, writing that “It is no use asking for the impossible, such
+
+
+                                                                                                                                       160
+as, say, the exact wiring diagram for a cubic millimetre of brain tissue and the way all its neurons are firing”. Here, we bridge neuronal
+activity and connectivity in an entire larval zebrafish brain. We first performed whole-brain functional imaging using light-sheet
+microscopy in a larval zebrafish performing various visuomotor tasks, including the optomotor response, gain adaptation, light- and

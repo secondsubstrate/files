@@ -1,0 +1,33 @@
+{
+ "cells": 110,
+ "works": 22,
+ "exact_agreement": 0.773,
+ "cohen_kappa": 0.652,
+ "silent_vs_not_agreement": 0.918,
+ "silent_vs_not_kappa": 0.813,
+ "coder_a_counts": {
+  "narrower_or_broader": 56,
+  "same": 9,
+  "silent": 36,
+  "contradicts": 9
+ },
+ "coder_b_counts": {
+  "contradicts": 20,
+  "narrower_or_broader": 48,
+  "same": 7,
+  "silent": 35
+ },
+ "confusion": {
+  "contradicts|contradicts": 8,
+  "contradicts|silent": 1,
+  "narrower_or_broader|contradicts": 10,
+  "narrower_or_broader|narrower_or_broader": 41,
+  "narrower_or_broader|same": 2,
+  "narrower_or_broader|silent": 3,
+  "same|contradicts": 2,
+  "same|narrower_or_broader": 2,
+  "same|same": 5,
+  "silent|narrower_or_broader": 5,
+  "silent|silent": 31
+ }
+}

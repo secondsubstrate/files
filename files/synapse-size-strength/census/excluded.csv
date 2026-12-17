@@ -1,0 +1,18 @@
+id,first_author,year,doi,rule,reason
+scholl2021,Scholl,2021,10.1038/s41586-020-03044-3,E2,"In vivo visual responses of spines with EM of the same spines (ferret V1); the functional measure is a sensory response, not transmission per spike (abstract: 'Using electron microscopy reconstruction of individual synapses as a metric of strength')"
+cheetham2014,Cheetham,2014,10.1093/cercor/bhs334,E1/E3,Contact size of recorded pairs from confocal light microscopy; EM calibration of contact size against PSD area in other animals
+rollenhagen2018,Rollenhagen,2018,10.3389/fnsyn.2018.00024,E3,EM of boutons and quantal analysis of connections in separate samples
+eltes2017,Éltes,2017,10.1523/JNEUROSCI.2024-16.2017,I3,Presynaptic Ca2+ influx with EM of the same boutons; release probability not measured per bouton
+rebola2019,Rebola,2019,10.1016/j.neuron.2019.08.014,E3,Calcium-channel counts (freeze-fracture immunogold) and function on separate samples
+liu2022,Liu,2022,10.1016/j.cub.2021.11.056,E3,Fly: synapse counts from one EM volume (hemibrain) against recordings from other flies
+tobin2017,Tobin,2017,10.7554/eLife.24838,E3,Fly: synapse counts in EM against strengths from earlier recordings in other flies
+matsuzaki2001,Matsuzaki,2001,10.1038/nn736,E1,Spine volume by two-photon light microscopy against uncaging current
+beique2006,Béïque,2006,10.1073/pnas.0608492103,E1,Uncaging current against spine size in light microscopy
+bosch2014,Bosch,2014,10.1016/j.neuron.2014.03.021,E3,EM of potentiated spines; current measured in separate experiments
+meyer2014,Meyer,2014,10.1016/j.neuron.2014.02.031,E3,EM of enlarged spines (structure against structure); current not measured on the reconstructed spines
+walker2017,Walker,2017,PMID 28209776,E3,Spine Ca2+ responses and SBEM in separate samples
+bartol2015,Bartol,2015,10.7554/eLife.10778,E3,EM only; strength taken from other work
+molnar2016,Molnár,2016,10.7554/eLife.18167,E3,Quantal analysis of recorded pairs; active zones and docked vesicles in EM from a separate sample of boutons
+triller1982,Triller,1982,10.1152/jn.1982.48.3.708,not counted,"EM study of terminals in the preparation of Korn et al. 1981; no abstract in PubMed and the text was not read, so whether it pairs counts with binomial n per cell is not known to us"
+holler2019preprint,Holler-Rickauer,2019,10.1101/2019.12.13.875971,E4,bioRxiv preprint of Holler et al. 2021; same data
+chen2024,Chen,2024,10.1016/j.neuron.2023.12.002,E3/E1,"Paired basket cell -> Purkinje cell recordings; boutons per connection counted in light microscopy; EM and freeze-fracture replica labelling in separately perfusion-fixed mice (full text, CC BY, ISTA repository)"

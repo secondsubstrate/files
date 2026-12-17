@@ -1,0 +1,68 @@
+{
+  "item_texts": {
+    "p15": "Advances in neuroscience will allow us to read human minds by recording their brain activity",
+    "p16": "Advances in neuroscience will achieve “mental uploading,” meaning that a human’s mental activity can be transferred to a synthetic device"
+  },
+  "items": {
+    "p15": {
+      "agree_3_4": 1003,
+      "counts": {
+        "0": 322,
+        "1": 656,
+        "2": 635,
+        "3": 784,
+        "4": 219
+      },
+      "mean": 1.97,
+      "n_blank": 41,
+      "n_valid": 2616,
+      "published_share_agree": 38.34,
+      "reproduced": {
+        "share_agree_all_rows": false,
+        "share_agree_valid": true
+      },
+      "share_agree_all_rows": 37.75,
+      "share_agree_valid": 38.34,
+      "share_by_point": {
+        "0": 12.31,
+        "1": 25.08,
+        "2": 24.27,
+        "3": 29.97,
+        "4": 8.37
+      },
+      "share_disagree_0_1": 37.39,
+      "share_neutral_2": 24.27
+    },
+    "p16": {
+      "agree_3_4": 572,
+      "counts": {
+        "0": 624,
+        "1": 730,
+        "2": 691,
+        "3": 473,
+        "4": 99
+      },
+      "mean": 1.501,
+      "n_blank": 40,
+      "n_valid": 2617,
+      "published_share_agree": 21.85,
+      "reproduced": {
+        "share_agree_all_rows": false,
+        "share_agree_valid": true
+      },
+      "share_agree_all_rows": 21.53,
+      "share_agree_valid": 21.86,
+      "share_by_point": {
+        "0": 23.84,
+        "1": 27.89,
+        "2": 26.4,
+        "3": 18.07,
+        "4": 3.78
+      },
+      "share_disagree_0_1": 51.74,
+      "share_neutral_2": 26.4
+    }
+  },
+  "rows": 2657,
+  "tolerance_pp": 0.05
+}

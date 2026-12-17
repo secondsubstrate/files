@@ -1,0 +1,94 @@
+{
+  "cells": 182,
+  "cells_agreed": 159,
+  "cells_decided_by_author": 23,
+  "cells_overridden_after_review": 2,
+  "coder_counts": {
+    "coder_a": {
+      "exact": 7,
+      "human_not_animal": 7,
+      "mean_not_median": 3,
+      "principle_or_conditions_lost": 14,
+      "revival_not_emulation": 11,
+      "share_not_median": 4,
+      "wrong_question": 2
+    },
+    "coder_b": {
+      "exact": 4,
+      "human_not_animal": 8,
+      "mean_not_median": 3,
+      "principle_or_conditions_lost": 19,
+      "revival_not_emulation": 11,
+      "share_not_median": 4,
+      "wrong_question": 14
+    }
+  },
+  "final_counts": {
+    "exact": 4,
+    "human_not_animal": 8,
+    "mean_not_median": 3,
+    "principle_or_conditions_lost": 19,
+    "revival_not_emulation": 11,
+    "share_not_median": 3,
+    "wrong_question": 14
+  },
+  "per_code": {
+    "exact": {
+      "agree": 23,
+      "coder_a_count": 7,
+      "coder_b_count": 4,
+      "kappa": 0.661,
+      "n": 26,
+      "percent_agreement": 88.5
+    },
+    "human_not_animal": {
+      "agree": 23,
+      "coder_a_count": 7,
+      "coder_b_count": 8,
+      "kappa": 0.719,
+      "n": 26,
+      "percent_agreement": 88.5
+    },
+    "mean_not_median": {
+      "agree": 26,
+      "coder_a_count": 3,
+      "coder_b_count": 3,
+      "kappa": 1.0,
+      "n": 26,
+      "percent_agreement": 100.0
+    },
+    "principle_or_conditions_lost": {
+      "agree": 21,
+      "coder_a_count": 14,
+      "coder_b_count": 19,
+      "kappa": 0.601,
+      "n": 26,
+      "percent_agreement": 80.8
+    },
+    "revival_not_emulation": {
+      "agree": 26,
+      "coder_a_count": 11,
+      "coder_b_count": 11,
+      "kappa": 1.0,
+      "n": 26,
+      "percent_agreement": 100.0
+    },
+    "share_not_median": {
+      "agree": 26,
+      "coder_a_count": 4,
+      "coder_b_count": 4,
+      "kappa": 1.0,
+      "n": 26,
+      "percent_agreement": 100.0
+    },
+    "wrong_question": {
+      "agree": 14,
+      "coder_a_count": 2,
+      "coder_b_count": 14,
+      "kappa": 0.133,
+      "n": 26,
+      "percent_agreement": 53.8
+    }
+  },
+  "rows": 26
+}

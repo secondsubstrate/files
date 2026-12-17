@@ -1,0 +1,11 @@
+# C02 — target (fixed before the run, 2026-12-06)
+
+**Work:** Shibusawa R., *Approximate graph-fibration symmetry in connectome-constrained neural networks: cell-type quotients, equivariance, and behavioural bias*, Zenodo 10.5281/zenodo.22846181 (code: github.com/r-shibusawa/connectome-fibration-symmetry, MIT, commit f502d938642d; manuscript `paper/main.tex`).
+
+**Target number.** First result number in the manuscript abstract: the bias "decomposes into unequal photoreceptor census and unequal fibre size (seven versus five neurons) on one pathway with symmetric block totals" (MeVP9: 7 left, 5 right; lamina→MeVP9 synapses 931/946, MeVP9→DNp20 444/451, per main text). The counts before it (166,700 neurons, 25.6 million edges) are inputs. This is a structural count from `static_asym.py`, so we also record a second, dynamic number, chosen now: "Across eleven weight matrices the turn follows the defect of the readout's input tree (r=0.86)" (`bridge.py`, `bridge_perturb.py`, after the LIF runs they need). The verdict is given for the first number; the second is reported alongside.
+
+**Data:** MaleCNS v1.0 flat files from the public bucket, checked against `experiments/data_checksums.sha256`. Tolerance: counts exact; r within 5 % relative (no interval reported).
+
+**Note added before the run (2026-12-06, after reading the scripts, before running any):** no script in the repository writes the "seven versus five" count (it is stated in the manuscript text, not in a results file; `results/fibre_size_asym.json` holds whole-network statistics). Protocol §4 says that in this case the target is the first number the code claims to regenerate, which is **r = 0.86** (`bridge_perturb.py` writes `corr_all.eps_local_DNp20` to `results/bridge_perturb.json`; authors' value 0.86, Spearman 0.84). The verdict is given for r. We still count MeVP9 neurons per side from the loaded connectome and report it.
+
+Pipeline (from `experiments/README.md`): `connectome_full.py`; `run_lamina.py --full --input white_eq --T 5200 --warm 200` with `--conds orig,mirror_pn --tag full_white_eq`, `--conds mirror --tag full_white_eq_blk`, and `--conds mirror_pn --lam L --tag lamL` for L = 0.25, 0.5, 0.75 (from `run_batch1.sh`); then `bridge.py` and `bridge_perturb.py`.

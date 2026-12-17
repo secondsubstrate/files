@@ -1,0 +1,13 @@
+id,at,date,best_sim,best_neurons,best_species,best_extent,fraction_of_target_neurons
+M06b,deadline,2011-02-01,S02,1e+04,rat,microcircuit,0.000181
+M06b,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.163
+M09,deadline,2019-07-22,S05a,1.024e+06,generic,network,1.19e-05
+M09,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.000105
+SA12,deadline,2019-12-31,S05a,1.024e+06,generic,network,1.19e-05
+SA12,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.000105
+HBPm,deadline,2020-12-31,S05a,1.024e+06,generic,network,0.0146
+HBPm,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.129
+HBPh,deadline,2024-12-31,S09,4.2e+06,rat,region,4.88e-05
+HBPh,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.000105
+BBP22,deadline,2024-12-31,S09,4.2e+06,rat,region,0.042
+BBP22,now,2026-12-07,S11,9e+06,mouse,whole_cortex,0.09

@@ -1,0 +1,18 @@
+id,coder_a,coder_b,final,detail_not_in_source,reason
+W03,supported,differs:overstated,supported,yes,The paper says uploading 'is often associated with transhumanism' and treats immortality and life extension as central themes; it does not say what futurists treat as important. Main assertion supported loosely; detail flagged.
+W09,supported,differs:overstated,supported,yes,Source: LCOL approaches 'attempt to characterize whole person or body behavior'; the article says 'characterize and copy a brain's mental contents'. Wording differs; coded on the main assertion (a set of approaches called LCOL using self-reports and life-logs).
+W10,unsourced,differs:overstated,unsourced,no,"Inherited references; neither speaks about journaling or 'digital selves'. Deviation 3: unsourced, not differs."
+W12,supported,unsourced,unsourced,no,Second coder's reading accepted: the inherited reference (the roadmap) has no figure combining the estimates with both TOP500 extremes and a $1000 PC; the caption describes the article's own figure.
+W14,supported,differs:overstated,supported,yes,The note r28 quotes the roadmap sentence behind the second half. The roadmap lists Kurzweil's computing estimate at the neuron level but does not state his belief about uploading.
+W24,supported,differs:not_in_source,supported,yes,"Chalmers supports serial sectioning of a frozen brain, layer by layer. The clause 'requires a cryo-ultramicrotome' is in neither r31 nor r32 (both read in full). [Note added at review: when this was written our copy of r31 had been cut at 60,000 characters; the full text, fetched during the review, gives the same result.]"
+W31,supported,differs:overstated,supported,yes,"The review covers simulation of neurons, microcircuits and brain regions and asks about 'the reconstruction and simulation of the entire brain' as a future question; 'whole simulations of some animals' is not in it."
+W35,supported,differs:overstated,supported,yes,The FAQ supports a digital replica of the neocortical column that will 'greatly accelerate the pace of research'; 'synthetic brain' and 'reverse-engineering mammalian brain circuitry' are not its words (the BBC piece r45 has 'reverse engineer the mammalian brain').
+W39,supported / na,supported / yes,supported / na,no,Past tense ('planned to operate'): not a statement about the present under section 4.B; 'no' over 'yes'. The move to Oregon is carried by the correction line of W38.
+W48,supported,differs:overstated,supported,yes,"Hanson: with computing power last, 'first only expensive ems are available, and then they slowly take over jobs as their costs fall'. He says expensive, not slower."
+W55,supported,differs:overstated,supported,yes,"The report lists considerations (progress in understanding the brain; emulated neurons come before a full emulation); the article turns them into requirements. Loose paraphrase; coded supported under Deviation 8, flagged."
+W54,differs:overstated,differs:attribution,differs:attribution,no,Both coders: differs. Kind set to attribution (one participant combined the others' opinions); the condition 'from pushing on WBE-related tech' goes in the note.
+W06,supported / na,supported / no,supported / na,yes,B only (na against no): no effect on the code. 'Weak superintelligence' is not in r9.
+W15,unsourced / no,unsourced / na,unsourced / no,no,B only: no effect on the code.
+W16,supported / na,supported / no,supported / na,no,B only: no effect on the code.
+W30,supported / na,supported / no,supported / na,no,B only: no effect on the code.
+W45,uncheckable / na,uncheckable / no,uncheckable / na,no,B only: no effect on the code.

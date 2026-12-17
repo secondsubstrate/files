@@ -1,0 +1,3 @@
+id,pmcid,file,sha256,bytes,url,fetched_on
+holderith2012,PMC3386897,sources/holderith2012_fulltext.xml,36b966d0a2dfb9c79c39df46747454c39d027918c5cf4fe046df73439e5dae70,140687,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3386897/fullTextXML,2026-12-09
+chen2024,"(ISTA repository, CC BY 4.0)",sources/chen2024_fulltext.pdf,c74a4fdeb0a3d0fe1e28dd91ec320c7a9bb5ddb3d0fbca72114250eae1bfce12,8192355,https://research-explorer.ista.ac.at/download/14843/19614/2024_Neuron_Chen.pdf,2026-12-09

@@ -1,0 +1,4 @@
+id,q1_object,q2_deceased,q3_derivative,q4_consent,q5_gift_scope,q6_after_death,q6_data,reason
+UAGA-2006,,,,,,,,"q6_after_death left unsettled and shown: both readers agree that for an adult donor 'a person other than the donor is barred from making, amending, or revoking' the gift (reader A: donor-binds); reader B codes others-may because 'If a donor who is an unemancipated minor dies, a parent of the donor' may revoke or amend it, and the case does not fix the donor's age. The rules do not decide which reading of the case governs."
+OR,,,,,,,,"q6_after_death left unsettled and shown, for the same reason as UAGA-2006 (ORS 97.959(1) versus (7))."
+CA,,,,,,,,"q6_after_death left unsettled and shown, for the same reason as UAGA-2006 (Health & Saf. Code 7150.35(a) versus (g))."

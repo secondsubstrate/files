@@ -1,0 +1,93 @@
+Sun Dec  6 22:30:29 +03 2026
+neurons kept 166700
+sign: exc 107438 inh 59262 unclear->+ 3177
+edge table columns ['body_pre', 'body_post', 'weight'] rows 151856684
+edges kept 25582938 synapses 124177616 single-synapse edges 10299701
+cached <scratch>/connectome-fibration-symmetry/experiments/data/malecns_full.npz
+N 166700 edges 25582938 synapses 124177616
+side {np.str_('?'): 550, np.str_('L'): 81823, np.str_('R'): 83935, np.str_('M'): 392}
+R1-R6    n= 3377 L= 1112 R= 2265 hex=    0
+R7p      n=  332 L=  173 R=  159 hex=    0
+R8p      n=  330 L=  172 R=  158 hex=    0
+L1       n= 1776 L=  884 R=  892 hex= 1767
+L2       n= 1779 L=  886 R=  893 hex= 1767
+DNp20    n=    2 L=    1 R=    1 hex=    0
+DNa02    n=    2 L=    1 R=    1 hex=    0
+DNpe017  n=    2 L=    1 R=    1 hex=    0
+driving 7114 lamina neurons (L=3539, R=3575) with 12.0 mV
+white screen: driving R1-R6 L=1112 R=1112 with 29.4 mV
+[orig seed 0] 38s spikes=2,578,756 active=0.051 mean L=3.08 R=2.91 Hz | DN pairs 2 R>L 1.0 median asym 0.4299932523616734
+     DNp20    L=  12.4 R=  33.2 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=  12.4 R=  29.2 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+[mirror_pn seed 0] 37s spikes=2,583,888 active=0.051 mean L=3.06 R=2.94 Hz | DN pairs 2 R>L 1.0 median asym 0.037037037037036986
+     DNp20    L=  20.8 R=  22.4 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=  20.8 R=  22.4 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+driving 7114 lamina neurons (L=3539, R=3575) with 12.0 mV
+white screen: driving R1-R6 L=1112 R=1112 with 29.4 mV
+[mirror seed 0] 41s spikes=2,583,295 active=0.051 mean L=3.06 R=2.94 Hz | DN pairs 2 R>L 1.0 median asym 0.5639575805921824
+     DNp20    L=   9.0 R=  33.2 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=   9.0 R=  31.4 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+driving 7114 lamina neurons (L=3539, R=3575) with 12.0 mV
+white screen: driving R1-R6 L=1112 R=1112 with 29.4 mV
+[mirror_pn seed 0] 33s spikes=2,579,338 active=0.051 mean L=3.07 R=2.92 Hz | DN pairs 2 R>L 1.0 median asym 0.32221025420077554
+     DNp20    L=  14.6 R=  29.4 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=  14.6 R=  27.6 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+driving 7114 lamina neurons (L=3539, R=3575) with 12.0 mV
+white screen: driving R1-R6 L=1112 R=1112 with 29.4 mV
+[mirror_pn seed 0] 37s spikes=2,579,985 active=0.051 mean L=3.07 R=2.92 Hz | DN pairs 2 R>L 1.0 median asym 0.21311043833092008
+     DNp20    L=  16.8 R=  26.0 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=  16.8 R=  25.8 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+driving 7114 lamina neurons (L=3539, R=3575) with 12.0 mV
+white screen: driving R1-R6 L=1112 R=1112 with 29.4 mV
+[mirror_pn seed 0] 41s spikes=2,581,673 active=0.051 mean L=3.06 R=2.93 Hz | DN pairs 2 R>L 1.0 median asym 0.11415525114155252
+     DNp20    L=  19.4 R=  24.4 Hz
+     DNa02    L=   0.0 R=   0.0 Hz
+     DNp09    L=   0.0 R=   0.0 Hz
+     DNpe017  L=  19.4 R=  24.4 Hz
+     DNa01    L=   0.0 R=   0.0 Hz
+     DNb01    L=   0.0 R=   0.0 Hz
+     DNg100   L=   0.0 R=   0.0 Hz
+     MDN      L=   0.0 R=   0.0 Hz
+{'lam': 0.0, 'eps_blk': 0.1784, 'eps_pn': 0.2253, 'eps_local_DNp20': 0.1872, 'eps_dyn': 0.15, 'eps_dyn_DN': 0.795, 'turn': 2.496, 'DNp20_L': 12.4, 'DNp20_R': 33.2}
+{'lam': 0.25, 'eps_blk': 0.1397, 'eps_pn': 0.1747, 'eps_local_DNp20': 0.1438, 'eps_dyn': 0.137, 'eps_dyn_DN': 0.6149, 'turn': 1.776, 'DNp20_L': 14.6, 'DNp20_R': 29.4}
+{'lam': 0.5, 'eps_blk': 0.1019, 'eps_pn': 0.1237, 'eps_local_DNp20': 0.0989, 'eps_dyn': 0.1286, 'eps_dyn_DN': 0.4169, 'turn': 1.104, 'DNp20_L': 16.8, 'DNp20_R': 26.0}
+{'lam': 0.75, 'eps_blk': 0.0661, 'eps_pn': 0.0722, 'eps_local_DNp20': 0.0529, 'eps_dyn': 0.1187, 'eps_dyn_DN': 0.2268, 'turn': 0.6, 'DNp20_L': 19.4, 'DNp20_R': 24.4}
+{'lam': 1.0, 'eps_blk': 0.0352, 'eps_pn': 0.0201, 'eps_local_DNp20': 0.0061, 'eps_dyn': 0.1158, 'eps_dyn_DN': 0.074, 'turn': 0.192, 'DNp20_L': 20.8, 'DNp20_R': 22.4}
+{'lam': 'blk', 'eps_blk': 0.0111, 'eps_pn': 0.0355, 'eps_local_DNp20': 0.1538, 'eps_dyn': 0.1533, 'eps_dyn_DN': 0.9831, 'turn': 2.904, 'DNp20_L': 9.0, 'DNp20_R': 33.2}
+{'name': 'path', 'frac_edges_symmetrised': 0.0003, 'symmetrises_L5_to_MeVP9': True, 'eps_blk': 0.1785, 'eps_pn': 0.2252, 'eps_local_DNp20': 0.0627, 'eps_dyn': 0.1481, 'eps_dyn_DN': 0.2201, 'turn': -0.624, 'DNp20_L': 25.2, 'DNp20_R': 20.0, 'frac_active': 0.0505, 'wall_s': 31.2872}
+{'name': 'complement', 'frac_edges_symmetrised': 0.9997, 'symmetrises_L5_to_MeVP9': False, 'eps_blk': 0.0351, 'eps_pn': 0.0201, 'eps_local_DNp20': 0.1359, 'eps_dyn': 0.1196, 'eps_dyn_DN': 1.1471, 'turn': 3.72, 'DNp20_L': 6.2, 'DNp20_R': 37.2, 'frac_active': 0.051, 'wall_s': 29.3597}
+{'name': 'half0', 'frac_edges_symmetrised': 0.4931, 'symmetrises_L5_to_MeVP9': False, 'eps_blk': 0.107, 'eps_pn': 0.1237, 'eps_local_DNp20': 0.1844, 'eps_dyn': 0.142, 'eps_dyn_DN': 1.1542, 'turn': 3.816, 'DNp20_L': 6.0, 'DNp20_R': 37.8, 'frac_active': 0.0508, 'wall_s': 34.1037}
+{'name': 'half1', 'frac_edges_symmetrised': 0.4951, 'symmetrises_L5_to_MeVP9': True, 'eps_blk': 0.1073, 'eps_pn': 0.124, 'eps_local_DNp20': 0.0465, 'eps_dyn': 0.123, 'eps_dyn_DN': 0.3348, 'turn': -0.864, 'DNp20_L': 24.8, 'DNp20_R': 17.6, 'frac_active': 0.051, 'wall_s': 35.8234}
+{'name': 'half2', 'frac_edges_symmetrised': 0.4882, 'symmetrises_L5_to_MeVP9': True, 'eps_blk': 0.1073, 'eps_pn': 0.1234, 'eps_local_DNp20': 0.0448, 'eps_dyn': 0.1213, 'eps_dyn_DN': 0.3355, 'turn': -0.888, 'DNp20_L': 25.2, 'DNp20_R': 17.8, 'frac_active': 0.051, 'wall_s': 38.1728}
+corr with turn, all matrices: {'eps_local_DNp20': 0.8633510722556254, 'eps_pn': -0.22329646054394126, 'eps_blk': -0.25896719287976966} | off-line only: {'eps_local_DNp20': 0.9643298978241749, 'eps_pn': -0.6664826473869039, 'eps_blk': -0.6532240758485045} | slope through origin: 15.74
+Sun Dec  6 22:39:01 +03 2026

@@ -1,0 +1,52 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2021/Abstracts/Abstract-PDFs/SFN21_Abstract-PDFs---Posters_Wed_PM.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout, blank lines removed; poster P565.07, found by our search of the volume, Q-064)
+---
+Poster
+P565. Motor Systems: Connectivity of CPGS
+Location: Virtual Only
+Time: Wednesday, November 10, 2021, 1:45 PM - 2:45 PM
+Program #/Poster #: P565.07
+Topic: E.07. Rhythmic Motor Pattern Generation
+Support:       NIH grant MH117808
+Title: A seventeen lab collaboration to reconstruct the connectome of the adult Drosophila
+ventral nerve cord
+Authors: *J. S. PHELPS1, R. LU2, N. KENMITZ2, K. LEE2, B. MARK3, A. HALAGERI2, M.
+CASTRO2, D. IH2, M. TAMMAM2, S. GERHARD4, S. DORKENWALD5, F. C. COLLMAN6,
+C. M. SCHNEIDER-MIZELL6, D. BRITTAIN6, C. S. JORDAN5, T. MACRINA2, J. C.
+TUTHILL3, H. SEUNG2, W.-C. A. LEE1;
+1
+  Harvard Med. Sch., Boston, MA; 2Zetta AI, Princeton, NJ; 3Physiol. and Biophysics, Univ. of
+Washington, Seattle, WA; 4UniDesign Solutions GmbH, Zurich, Switzerland; 5Princeton
+Neurosci. Inst., Princeton Univ., Princeton, NJ; 6Allen Inst. for Brain Sci., Seattle, WA
+Abstract: The invertebrate ventral nerve cord (VNC), homologous to the vertebrate spinal cord,
+integrates sensory signals from the body with commands from the brain in order to control
+movements. Mapping the morphology and connectivity of each of the VNC’s neurons is a
+crucial step toward understanding and reverse-engineering animals’ motor control algorithms.
+We recently reported a synapse-resolution electron microscopy (EM) dataset of the VNC of an
+adult female fruit fly, a species that can flexibly and precisely coordinate its six legs and two
+wings to accomplish a wide variety of behaviors. Here, we automatically segmented cells and
+predicted synaptic partners across the entire EM dataset to accelerate reconstruction of the
+~15,000 neurons in the adult fruit fly’s VNC. Manual proofreading of the reconstructed neurons
+is often necessary, but this takes between a few minutes to an hour per neuron. At this speed,
+proofreading particular neurons-of-interest and their upstream and downstream partners can be
+accomplished in days to weeks. To facilitate the community’s access to this dataset, we oversee a
+collaborative effort where members of seventeen (and counting) different labs are proofreading
+distinct circuits. Importantly, this open collaboration provided opportunities for remote work for
+students and researchers affected by lab shutdowns brought on by the pandemic. All
+proofreading occurs within one unified dataset, so each lab’s efforts contribute to the broader
+goal of obtaining a fully proofread VNC connectome. Furthermore, we are building
+computational tools to allow users to easily annotate and query the connectome data, facilitating
+exploration and analysis even by users with limited programming experience. This collaborative
+approach to connectome proofreading is bringing VNC researchers together behind a common
+goal, while allowing each researcher to quickly map the structure and connectivity of the neurons
+they care most about.
+Disclosures: J.S. Phelps: None. R. Lu: A. Employment/Salary (full or part-time):; Zetta AI. N.
+Kenmitz: A. Employment/Salary (full or part-time):; Zetta AI. K. Lee: A. Employment/Salary
+(full or part-time):; Zetta AI. B. Mark: None. A. Halageri: A. Employment/Salary (full or part-
+time):; Zetta AI. M. Castro: A. Employment/Salary (full or part-time):; Zetta AI. D. Ih: A.
+Employment/Salary (full or part-time):; Zetta AI. M. Tammam: A. Employment/Salary (full or
+part-time):; Zetta AI. S. Gerhard: A. Employment/Salary (full or part-time):; UniDesign
+Solutions GmbH. S. Dorkenwald: None. F.C. Collman: None. C.M. Schneider-Mizell:
+None. D. Brittain: None. C.S. Jordan: None. T. Macrina: A. Employment/Salary (full or part-
+time):; Zetta AI. J.C. Tuthill: None. H. Seung: A. Employment/Salary (full or part-time):; Zetta
+AI. W.A. Lee: None.

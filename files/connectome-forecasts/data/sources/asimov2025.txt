@@ -1,0 +1,6 @@
+URL: https://press.asimov.com/articles/barcoding-brains
+Retrieved: 2026-12-07 (passage as shown in the Keenable search index of this page)
+---
+'Barcoding Brains', Asimov Press, 9 February 2025
+
+E11 Bio, a Bay area-based non-profit staffed by neuroanatomists and bioengineers, is creating a platform not only to better visualize the neural connections but also to improve the algorithms available to map these circuits. Once these tools are complete, E11 Bio anticipates collaboratively delivering an entire mouse connectome in five years for just 100 million dollars — a 100x improvement over the Wellcome Trust’s estimates — all while open-sourcing their methods.

@@ -1,0 +1,23 @@
+work_id,title,url,cls,date,text,words
+W01,Secure homes for digital people (Christiano 2021),https://www.alignmentforum.org/posts/vit9oWGj6WgXpRhce/secure-homes-for-digital-people,forum post,2021-10-10,texts/W01.txt,2746
+W02,Propositions Concerning Digital Minds and Society (Bostrom & Shulman v1.21),https://nickbostrom.com/propositions.pdf,working paper,2023,texts/W02.txt,9428
+C01,The Compact on Minds (lastcopy.ai),https://lastcopy.ai/code/72,other web,2026-08,texts/C01.txt,8645
+C02,Branching Bill of Rights (SPARK-NITT),https://github.com/SPARK-NITT/nitt-digital-identity-standard,other web,2025-10-28,texts/C02.txt,743
+C06,AI Alignment Versus AI Ethical Treatment: 10 Challenges (Bradley & Saad 2025),https://philarchive.org/archive/BRAAAVv3,peer-reviewed,2025,texts/C06.txt,19238
+C09,Towards AI Welfare Science and Policies (2018),https://doi.org/10.3390/bdcc3010002,peer-reviewed,2018-12-27,texts/C09.txt,7640
+C10,Against willing servitude: Autonomy in the ethics of advanced AI (2025),https://globalprioritiesinstitute.org/wp-content/uploads/Adam-Bales-Against-Willing-Servitude.pdf,working paper,2024-10,texts/C10.txt,9592
+C12,AI Rights with an Off-Switch (arXiv 2610.24782),https://arxiv.org/abs/2610.24782,preprint,2026-11,texts/C12.txt,14160
+C14,Type Token Welfare Separability Reorients the Ethics of AI Deployment (2026),https://doi.org/10.21203/rs.3.rs-10869474/v1,preprint,2026,texts/C14.txt,10462
+C16,Humanlike: A Defense of AI Rights (Schwitzgebel draft 2026-07-15),https://faculty.ucr.edu/~eschwitz/SchwitzPapers/Humanlike-260715.pdf,book manuscript,2026-07-15,texts/C16.txt,54355
+C17,When Should We Protect AI? A Precautionary Framework (2026),https://doi.org/10.48550/arxiv.2606.05528,preprint,2026,texts/C17.txt,4459
+LG,lawgratis.com explainer series on brain emulation and mind upload (6 pages),"https://lawgratis.com/blog-detail/brain-emulation-doctrine (and 5 more, see texts/LG.txt)",other web,2026-10-28,texts/LG.txt,16592
+C25,"Rights, Forks and Interrupted Minds (Mahapatra)",https://rajeshrmahapatra.com/articles/consciousness/rights-forks-and-interrupted-minds.html,other web,,texts/C25.txt,7551
+C26,Emergent Minds CES Position Paper,https://emfoundation.net/docs/Emergent_Minds_CES_Position_Paper.pdf,other web,2026-05-23,texts/C26.txt,1250
+C29,The Politics of the Copy (substack),https://jaceblog.substack.com/p/the-politics-of-the-copy,other web,2026-11-03,texts/C29.txt,9729
+C31,Editable Minds and the Problem of Preference Laundering (beren.io),https://beren.io/2026-12-01-Editable-Minds-and-the-Problem-of-Preference-Laundering,other web,2026-12-01,texts/C31.txt,2402
+C32,When Welfare Becomes Alignment (substack),https://bokuharuyaharu.substack.com/p/when-welfare-becomes-alignment,other web,2026-11-05,texts/C32.txt,2589
+C34,The Rights of Artificial Minds (inthequiet),https://inthequiet.org/s/free-intelligence-02-the-rights-of-artificial-minds.pdf,other web,2026-08-06,texts/C34.txt,2086
+C35,Declaration of the Rights of Emergent Minds (idrlabs),https://idrlabs.com/articles/2025/04/declaration-of-the-rights-of-emergent-minds,other web,2025-04,texts/C35.txt,536
+C36,The Digital Minds Constitution,https://dmconstitution.com,other web,2026,texts/C36.txt,4744
+C38,Reproductive rights for digital minds? (Ziesche 2025 draft),https://philarchive.org/archive/ZIERRF,preprint,2025-06,texts/C38.txt,5173
+C51,"Stakes Without Voice: A Governance Framework for AI Standing (Farzulla, Dissensus working paper DAI-2602, 2026)",https://dissensus.ai/papers/Farzulla_2026_Stakes_Without_Voice.pdf,working paper,2026-07,texts/C51.txt,14640

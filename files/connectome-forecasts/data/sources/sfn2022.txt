@@ -1,0 +1,32 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2022/Abstracts/Abstract-PDFs/SFN22_Abstracts-PDF-Nano.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; nanosymposium 349.02, found by the second model)
+---
+Nanosymposium
+349. On Neural Connectomics
+Location: SDCC 25
+Time: Monday, November 14, 2022, 1:00 PM - 3:15 PM
+Presentation Number: 349.02
+Topic: I.03. Anatomical Methods
+Support:       Wellcome Trust Collaborative Award 220343/Z/20/Z
+Title: Functional organisation of a complete male adult Drosophila nerve cord connectome
+Authors: *E. C. MARIN1, B. J. MORRIS1, D. KRZEMINSKI1, T. STUERNER2, A.
+CHAMPION1, I. F. M. TAMIMI1, G. BADALAMENTE1, M. GKANTIA1, C. R. DUNNE1, P.
+SCHLEGEL1, K. EICHLER1, S. FANG1, S.-Y. TAKEMURA3, F. LI3, G. M. RUBIN3, S.
+BERG3, G. CARD3, M. M. COSTA1, D. SHEPHERD4, G. S. X. E. JEFFERIS2;
+1
+  Dept. of Zoology, Univ. of Cambridge, Cambridge, United Kingdom; 2Div. of Neurobio., MRC
+Lab. of Mol. Biol., Cambridge, United Kingdom; 3Janelia Res. Campus, Ashburn, VA; 4Univ. of
+Southampton, Southampton, United Kingdom
+Abstract: The past few years have seen huge advances in the field of connectomics and in
+particular the production and analysis of several large-scale electron microscopy datasets from
+Drosophila melanogaster. These have yielded enormous amounts of data and numerous novel
+biological insights but are limited either in the proportion of neurons and synapses so far
+reconstructed (e.g., the Full Adult Fly Brain/FAFB) or in the completeness of the volume (e.g.,
+the hemibrain, which recovers roughly 25% of neurons in the central brain). Now, improved
+imaging and automated segmentation protocols combined with human proofreading and expert
+annotation have been leveraged to produce a complete connectome of the ventral nerve cord
+(equivalent to the vertebrate spinal cord) of a male adult fly. Thus far we have reconstructed and
+annotated 6693 sensory neurons, 1328 descending neurons, 1863 ascending neurons, 753 motor
+neurons, and 13,065 intrinsic neurons in this volume. Here we focus on developmental origin as
+an organising factor. Each neuron arises from stereotyped, repeating arrays of neuroblasts in the
+developing nerve cord, forming clonally related groups termed hemilineages. We find that the

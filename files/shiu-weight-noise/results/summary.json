@@ -1,0 +1,357 @@
+{
+ "task": "Q-080",
+ "sigma": 0.71319096944036,
+ "sigma_fly_addendum": {
+  "F": 1.1231389555073723,
+  "H": 0.892141415064111
+ },
+ "draws": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7",
+  "A8",
+  "B1",
+  "B2",
+  "B3",
+  "C1",
+  "C2",
+  "C3",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "H1",
+  "H2",
+  "H3",
+  "H4"
+ ],
+ "incomplete": false,
+ "reference": {
+  "2": {
+   "flips": 0,
+   "lost": 0,
+   "gained": 0,
+   "predicted": 11,
+   "correct": 101
+  },
+  "1": {
+   "flips": 0,
+   "lost": 0,
+   "gained": 0,
+   "predicted": 12,
+   "correct": 100
+  },
+  "60": {
+   "flips": 0,
+   "lost": 0,
+   "gained": 0,
+   "predicted": 10,
+   "correct": 100
+  }
+ },
+ "by_threshold": {
+  "2": {
+   "arms": {
+    "A": {
+     "draws": 8,
+     "flips_median": 3.5,
+     "flips_min": 1,
+     "flips_max": 10,
+     "lost_median": 1.0,
+     "gained_median": 2.0,
+     "correct_median": 97.5,
+     "correct_min": 91,
+     "correct_max": 100
+    },
+    "B": {
+     "draws": 3,
+     "flips_median": 1,
+     "flips_min": 0,
+     "flips_max": 1,
+     "lost_median": 0,
+     "gained_median": 1,
+     "correct_median": 100,
+     "correct_min": 100,
+     "correct_max": 101
+    },
+    "C": {
+     "draws": 3,
+     "flips_median": 0,
+     "flips_min": 0,
+     "flips_max": 2,
+     "lost_median": 0,
+     "gained_median": 0,
+     "correct_median": 101,
+     "correct_min": 99,
+     "correct_max": 101
+    },
+    "F": {
+     "draws": 4,
+     "flips_median": 6.0,
+     "flips_min": 0,
+     "flips_max": 7,
+     "lost_median": 1.0,
+     "gained_median": 5.0,
+     "correct_median": 95.0,
+     "correct_min": 94,
+     "correct_max": 101
+    },
+    "H": {
+     "draws": 4,
+     "flips_median": 6.0,
+     "flips_min": 2,
+     "flips_max": 10,
+     "lost_median": 0.5,
+     "gained_median": 5.5,
+     "correct_median": 95.0,
+     "correct_min": 93,
+     "correct_max": 99
+    }
+   },
+   "stable_flips_A": [],
+   "reading": [
+    "Arm A: weight noise of this size changes about 3.5 of the 106 predictions; a rerun with new random input changes at most 2. It falls to the constant answer in 1 of the 8 draws.",
+    "Arm B: weight noise of this size changes no more predictions than a rerun with new random input does (median 1 flips; a rerun: at most 2). The model stays ahead of the constant answer in every draw.",
+    "Arm F: weight noise of this size changes about 6 of the 106 predictions; a rerun with new random input changes at most 2. The model stays ahead of the constant answer in every draw.",
+    "Arm H: weight noise of this size changes about 6 of the 106 predictions; a rerun with new random input changes at most 2. The model stays ahead of the constant answer in every draw."
+   ]
+  },
+  "1": {
+   "arms": {
+    "A": {
+     "draws": 8,
+     "flips_median": 4.5,
+     "flips_min": 2,
+     "flips_max": 9,
+     "lost_median": 2.0,
+     "gained_median": 2.0,
+     "correct_median": 97.5,
+     "correct_min": 91,
+     "correct_max": 100
+    },
+    "B": {
+     "draws": 3,
+     "flips_median": 2,
+     "flips_min": 1,
+     "flips_max": 2,
+     "lost_median": 0,
+     "gained_median": 2,
+     "correct_median": 98,
+     "correct_min": 98,
+     "correct_max": 101
+    },
+    "C": {
+     "draws": 3,
+     "flips_median": 2,
+     "flips_min": 1,
+     "flips_max": 3,
+     "lost_median": 1,
+     "gained_median": 1,
+     "correct_median": 99,
+     "correct_min": 99,
+     "correct_max": 100
+    },
+    "F": {
+     "draws": 4,
+     "flips_median": 7.0,
+     "flips_min": 1,
+     "flips_max": 9,
+     "lost_median": 1.5,
+     "gained_median": 5.5,
+     "correct_median": 94.0,
+     "correct_min": 93,
+     "correct_max": 101
+    },
+    "H": {
+     "draws": 4,
+     "flips_median": 7.0,
+     "flips_min": 3,
+     "flips_max": 9,
+     "lost_median": 1.5,
+     "gained_median": 5.5,
+     "correct_median": 94.0,
+     "correct_min": 93,
+     "correct_max": 99
+    }
+   },
+   "stable_flips_A": [],
+   "reading": [
+    "Arm A: weight noise of this size changes about 4.5 of the 106 predictions; a rerun with new random input changes at most 3. It falls to the constant answer in 1 of the 8 draws.",
+    "Arm B: weight noise of this size changes no more predictions than a rerun with new random input does (median 2 flips; a rerun: at most 3). The model stays ahead of the constant answer in every draw.",
+    "Arm F: weight noise of this size changes about 7 of the 106 predictions; a rerun with new random input changes at most 3. The model stays ahead of the constant answer in every draw.",
+    "Arm H: weight noise of this size changes about 7 of the 106 predictions; a rerun with new random input changes at most 3. The model stays ahead of the constant answer in every draw."
+   ]
+  },
+  "60": {
+   "arms": {
+    "A": {
+     "draws": 8,
+     "flips_median": 3.0,
+     "flips_min": 0,
+     "flips_max": 7,
+     "lost_median": 2.0,
+     "gained_median": 1.5,
+     "correct_median": 98.0,
+     "correct_min": 94,
+     "correct_max": 100
+    },
+    "B": {
+     "draws": 3,
+     "flips_median": 0,
+     "flips_min": 0,
+     "flips_max": 0,
+     "lost_median": 0,
+     "gained_median": 0,
+     "correct_median": 100,
+     "correct_min": 100,
+     "correct_max": 100
+    },
+    "C": {
+     "draws": 3,
+     "flips_median": 0,
+     "flips_min": 0,
+     "flips_max": 0,
+     "lost_median": 0,
+     "gained_median": 0,
+     "correct_median": 100,
+     "correct_min": 100,
+     "correct_max": 100
+    },
+    "F": {
+     "draws": 4,
+     "flips_median": 4.0,
+     "flips_min": 1,
+     "flips_max": 7,
+     "lost_median": 2.0,
+     "gained_median": 2.0,
+     "correct_median": 97.5,
+     "correct_min": 96,
+     "correct_max": 101
+    },
+    "H": {
+     "draws": 4,
+     "flips_median": 5.5,
+     "flips_min": 1,
+     "flips_max": 9,
+     "lost_median": 2.0,
+     "gained_median": 3.5,
+     "correct_median": 96.5,
+     "correct_min": 95,
+     "correct_max": 101
+    }
+   },
+   "stable_flips_A": [],
+   "reading": [
+    "Arm A: weight noise of this size changes about 3 of the 106 predictions; a rerun with new random input changes at most 0. The model stays ahead of the constant answer in every draw.",
+    "Arm B: weight noise of this size changes no more predictions than a rerun with new random input does (median 0 flips; a rerun: at most 0). The model stays ahead of the constant answer in every draw.",
+    "Arm F: weight noise of this size changes about 4 of the 106 predictions; a rerun with new random input changes at most 0. The model stays ahead of the constant answer in every draw.",
+    "Arm H: weight noise of this size changes about 5.5 of the 106 predictions; a rerun with new random input changes at most 0. The model stays ahead of the constant answer in every draw."
+   ]
+  }
+ },
+ "description": {
+  "reference_positive_types": [
+   "roundup",
+   "diatom",
+   "sink_sync",
+   "G2N_1",
+   "clavicle",
+   "Fdg",
+   "bract",
+   "rattle",
+   "FMIn",
+   "TH_VUM",
+   "kitty"
+  ],
+  "by_arm": {
+   "A": {
+    "spearman_median": 0.8243139433695721,
+    "spearman_min": 0.6798762492384522,
+    "spearman_max": 0.9234143499250874,
+    "pos_pairs": 88,
+    "pos_off_twofold": 49,
+    "pos_zero": 8,
+    "pos_ratio_median": 0.6033062302181322
+   },
+   "B": {
+    "spearman_median": 0.9326186783650658,
+    "spearman_min": 0.9325875493109728,
+    "spearman_max": 0.9620136669744926,
+    "pos_pairs": 33,
+    "pos_off_twofold": 2,
+    "pos_zero": 0,
+    "pos_ratio_median": 1.0353159851301115
+   },
+   "C": {
+    "spearman_median": 0.9247794240053271,
+    "spearman_min": 0.8921958349401929,
+    "spearman_max": 0.9647016629071202,
+    "pos_pairs": 33,
+    "pos_off_twofold": 0,
+    "pos_zero": 0,
+    "pos_ratio_median": 1.035928143712575
+   },
+   "F": {
+    "spearman_median": 0.7499787369443802,
+    "spearman_min": 0.7086120968646972,
+    "spearman_max": 0.9598335248489367,
+    "pos_pairs": 44,
+    "pos_off_twofold": 27,
+    "pos_zero": 3,
+    "pos_ratio_median": 0.5748744794260705
+   },
+   "H": {
+    "spearman_median": 0.7671389131113395,
+    "spearman_min": 0.6575692483732237,
+    "spearman_max": 0.8904300604942431,
+    "pos_pairs": 44,
+    "pos_off_twofold": 26,
+    "pos_zero": 4,
+    "pos_ratio_median": 0.7276046617183746
+   }
+  },
+  "flipped_any_A": [
+   "FMIn",
+   "TH_VUM",
+   "TPN4",
+   "aster",
+   "clavicle",
+   "diatom",
+   "fudog",
+   "gallinule",
+   "gazebo",
+   "hound",
+   "mime",
+   "mist",
+   "peacock",
+   "peahen",
+   "puddle",
+   "rattle",
+   "sullivan",
+   "vice"
+  ],
+  "ryan_positive": [
+   "FMIn",
+   "fudog",
+   "mist",
+   "peacock",
+   "peahen",
+   "puddle",
+   "seagull",
+   "vice"
+  ],
+  "both": [
+   "FMIn",
+   "fudog",
+   "mist",
+   "peacock",
+   "peahen",
+   "puddle",
+   "vice"
+  ]
+ }
+}

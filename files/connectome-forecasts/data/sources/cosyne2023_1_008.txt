@@ -1,0 +1,28 @@
+URL: https://www.cosyne.org/s/Cosyne2023_program_book.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout, blank lines removed; abstract 1-008 on page 51 of the program book; the first line is the heading of the poster list on an earlier page, which gives the day of Poster Session 1; found by our search of the volume, Q-064)
+---
+Poster Session 1                                                               Thursday 09 March, 2023
+[...]
+     1-008. Characterizing network properties of the whole-brain Drosophila con-
+     nectome
+     Albert Lin1,2                                                                           ALBERTL @ PRINCETON . EDU
+     Runzhe Yang1                                                                           RUNZHEY @ PRINCETON . EDU
+     Sven Dorkenwald1                                                                        SVENMD @ PRINCETON . EDU
+     Arie Matsliah1                                                                             ARIE @ PRINCETON . EDU
+     David Deutsch1                                                                        DDEUTSCH @ PRINCETON . EDU
+     Sebastian Seung1                                                                        SSEUNG @ PRINCETON . EDU
+     Mala Murthy1                                                                           MMURTHY @ PRINCETON . EDU
+     1 Princeton University
+     2 Princeton Neuroscience Institute
+     Characterizing the network properties of animal brains may lead to a better understanding of computation and
+     information ﬂow in these complex organs. However, to date very few whole-brain neuron-level reconstructions
+     have been completed across organisms. The collaborative Flywire project1-2 has completed the proofreading
+     of a connectome for a Drosophila female brain which contains both complete hemispheres of the central brain
+     and includes neurons that receive inputs in the optic lobes. Here, we dissect the network properties of the
+     complete central brain of the fruit ﬂy. We characterized the distributions of synaptic connection weights and
+     network motifs in 75 anatomically deﬁned brain regions, or neuropils, and found that different neuropils have
+     different network statistics. We constructed a projectome describing how connected these neuropils are to each
+     other, and identiﬁed the dominant neurotransmitters exchanged between each neuropil pair. To group neurons
+     by connectivity rather than by anatomy, we employed spectral clustering to sort neurons into modules. We found
+     that many of these modules correspond to neuron classes with known biological functions. Finally, we identiﬁed
+     groups of neurons which project across the midline, a population which likely plays a critical role in sending signals

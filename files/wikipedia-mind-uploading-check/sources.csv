@@ -1,0 +1,48 @@
+id,what,urls
+r1,Bamford 2012 IJMC,https://sim.me.uk/neural/JournalArticles/Bamford2012IJMC.pdf
+r3,Sotala & Valpola 2012,http://kajsotala.fi/Papers/CoalescingMinds.pdf
+r4,Fan & Markram 2019 Front Neuroinform,https://pmc.ncbi.nlm.nih.gov/articles/PMC6513977/ https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2019.00032/full
+r5,Kay et al. 2008 Nature,https://pmc.ncbi.nlm.nih.gov/articles/PMC3556484/
+r6,Cave 2020 chapter abstract,https://academic.oup.com/book/36637/chapter-abstract/321633382
+r7,Sandberg & Bostrom 2008 Roadmap,https://www.futureofhumanityinstitute.org/s/2008-3.pdf https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf https://www.fhi.ox.ac.uk/reports/2008-3.pdf https://web.archive.org/web/20250805201148/https://www.fhi.ox.ac.uk/reports/2008-3.pdf
+r8,Thornton et al. 2024 JEET,https://jeet.ieet.org/index.php/home/article/download/140/131 https://jeet.ieet.org/index.php/home/article/view/140
+r10,SFE Upload,https://sf-encyclopedia.com/entry/upload
+r22,Caruso 2023 Harvard Medical School news,https://hms.harvard.edu/news/new-field-neuroscience-aims-map-connections-brain
+r24,Carboncopies Substrate-Independent Minds (archived 2014),https://web.archive.org/web/20140103135545/http://www.carboncopies.org/substrate-independent-minds
+r25,The Verge Replika interview,https://on.theverge.com/24216748/replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcast-interview
+r26,Reuters 2023 Character.AI,https://www.reuters.com/technology/ai-chatbot-characterai-with-no-revenue-raises-150-mln-led-by-andreessen-horowitz-2023-03-23/
+r27,Mind Upload app,https://www.mindupload.app/
+r29,Stanford Medicine news (2010/11 URL),http://med.stanford.edu/news/all-news/2010/11/new-imaging-method-developed-at-stanford-reveals-stunning-details-of-brain-connections.html
+r30,Sandberg 2013 Feasibility of WBE,https://link.springer.com/content/pdf/10.1007/978-3-642-31674-6_19.pdf https://link.springer.com/chapter/10.1007/978-3-642-31674-6_19 https://doi.org/10.1007/978-3-642-31674-6_19 https://www.aleph.se/papers/Feasibility%20of%20whole%20brain%20emulation.pdf
+r31,Merkle 1989,https://www.merkle.com/merkleDir/brainAnalysis.html https://web.archive.org/web/20120204045807/http://www.merkle.com/merkleDir/brainAnalysis.html
+r32,Chalmers 2014 Uploading,https://consc.net/papers/uploading.pdf
+r33,ATLUM project page (archived 2008),https://web.archive.org/web/20080201055512/http://www.mcb.harvard.edu/lichtman/ATLUM/ATLUM_web.htm
+r34,Wong 2024 Nature news,https://www.nature.com/articles/d41586-024-01387-9
+r35,Peddie et al. 2022 Volume EM primer,https://www.nature.com/articles/s43586-022-00131-9 https://pmc.ncbi.nlm.nih.gov/articles/PMC7614724/
+r36,Hagmann et al. 2008 PLoS Biol,https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060159
+r37,Glover & Bowtell 2009 Nature,https://www.nature.com/articles/457971a
+r38,Musk & Neuralink 2019 JMIR,https://pmc.ncbi.nlm.nih.gov/articles/PMC6914248/ https://www.jmir.org/2019/10/e16194/
+r39,Nature news 2024 Neuralink,https://www.nature.com/articles/d41586-024-00304-4
+r40,Reuters 2024 Neuralink,https://www.reuters.com/technology/neuralink-implants-brain-chip-first-human-musk-says-2024-01-29/
+r41,Niebur & Erdos 1993 (abstract),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8260760&rettype=abstract&retmode=text https://pubmed.ncbi.nlm.nih.gov/8260760/
+r42,Arena et al. 2010 IJCNN (abstract),https://ieeexplore.ieee.org/document/5596513
+r43,BBC 2007 Mouse brain simulated,https://news.bbc.co.uk/2/hi/technology/6600965.stm
+r44,Blue Brain FAQ (archived 2006),https://web.archive.org/web/20060114070312/http://bluebrainproject.epfl.ch/FAQs.htm
+r45,BBC 2009 Artificial brain 10 years away,https://news.bbc.co.uk/2/hi/8164060.stm
+r46,Epstein 2016 Aeon,https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer
+r47,Theil 2015 Scientific American,https://www.scientificamerican.com/article/why-the-human-brain-project-went-wrong-and-how-to-fix-it/
+r48,Regalado 2018 MIT Technology Review,https://www.technologyreview.com/2018/03/13/144721/a-startup-is-pitching-a-mind-uploading-service-that-is-100-percent-fatal/
+r49,Turchin Multilevel Strategy (PhilPapers),https://philpapers.org/rec/TURMSF-2 https://philpapers.org/archive/TURMSF-2.pdf
+r77,Eckersley & Sandberg 2013 JAGI,https://sciendo.com/pdf/10.2478/jagi-2013-0011 https://intelligence.org/files/IsBrainEmulationDangerous.pdf
+r84,Miller 2015 NYT,https://www.nytimes.com/2015/10/11/opinion/sunday/will-you-ever-be-able-to-upload-your-brain.html
+r85,Shulman & Sandberg 2010,http://intelligence.org/files/SoftwareLimited.pdf
+r86,Hanson 2009 Bad Emulation Advance,https://www.overcomingbias.com/p/bad-emulation-advancehtml http://www.overcomingbias.com/2009/11/bad-emulation-advance.html
+r87,Muehlhauser & Salamon 2012 IE-EI,http://intelligence.org/files/IE-EI.pdf
+r88,Salamon & Muehlhauser 2012 SS11 workshop report,https://intelligence.org/files/SS11Workshop.pdf
+r9,Goertzel 2007 Artificial Intelligence (author's draft),http://goertzel.org/AI_Journal_Singularity_Draft.pdf https://www.sciencedirect.com/science/article/pii/S0004370207001464 https://goertzel.org/dynapsyc/2007/GoertzelSingularity.pdf
+L1,Kasthuri et al. 2015 Cell (PubMed abstract),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26232230&rettype=abstract&retmode=text
+L2,Shapson-Coe et al. 2024 Science (PubMed abstract),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38723085&rettype=abstract&retmode=text
+L3,Nectome 2026 retrospective (3 Nov 2026),https://articles.nectome.com/p/nectome-2026-retrospective
+L4,MICrONS Consortium 2025 Nature (PubMed abstract),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40205214&rettype=abstract&retmode=text
+L5,Dorkenwald et al. 2024 Nature (PubMed abstract),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39358518&rettype=abstract&retmode=text
+L6,Shapson-Coe et al. 2024 Science full text (PMC),https://pmc.ncbi.nlm.nih.gov/articles/PMC11718559/

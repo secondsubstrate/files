@@ -1,0 +1,299 @@
+# Oregon Administrative Rules, chapter 830 (Mortuary and Cemetery Board), division 11 (General Information), current rules
+# Source: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3722
+# Retrieved 2026-12-07 by curl from the Secretary of State site; HTML converted to text, rule text unchanged.
+
+Skip to main content.
+ Oregon Secretary of State
+ Home
+ Business
+ Voting
+ Elections
+ State Archives
+ Audits
+ OARD Home
+ Search Current Rules
+ Search Filings
+ Access the Oregon Bulletin
+ Access the Annual Compilation
+ FAQ
+ Rules Coordinator / Rules Writer Login
+ Mortuary and Cemetery Board
+ Chapter 830
+ Division 11
+GENERAL INFORMATION
+ 830-011-0000
+Definitions
+ (1) “Alkaline hydrolysis” is the alternative disposition process that uses water, alkaline chemicals, heat, and sometimes pressure and agitation to accelerate the conversion of human remains until bone fragments and a neutral liquid (effluent) remain.
+(2) “Alternative Disposition” is a Board-authorized method of final disposition for human remains other than burial, entombment, burial at sea, cremation, or removal from the state, and includes dissolution and natural organic reduction.
+(3) “Alternative Disposition Facility” is a location containing equipment designed for the final disposition of human remains through alternative methods authorized by the Board including, but not limited to, dissolution and natural organic reduction.
+(4) “Alternative Disposition Facility Authority” is an Alternative Disposition Facility with a Certificate of Authority to operate a dissolution chamber, natural organic reduction chamber, or other alternative disposition equipment as authorized by Board rule.
+(5) “Apprentice” has the same meaning as “Trainee” as used in ORS Chapter 692 and either term may be used interchangeably by Board licensees, applicants and registrants.
+(6) “At Need” means arrangements entered into after a death has occurred – at the time of need.
+(7) “Authorizing Agent” is a person legally authorized to make arrangements and direct final disposition of human remains, cremated remains, and alternative disposition remains.
+(8) “Burial Vault” is a lined and sealed burial receptacle – often constructed from concrete – which performs all of the functions of a grave liner, and in addition is designed and constructed using one or more lining and sealing materials to increase the overall tensile strength of the finished unit and to reduce the risk of intrusion of exterior elements.
+(9) “Certificate of Authority” is a document, equivalent to a license, which grants an entity authority to operate a cemetery, crematory, or alternative disposition facility.
+(10) “Cremated Remains” and “Alternative Disposition Remains” are the remaining bone fragments after the act of cremation or alternative disposition is complete.
+(11) “Cremated Remains Container” and “Alternative Disposition Remains Container” are containers in which processed cremated remains or processed alternative disposition remains can be placed and stored.
+(12) “Cremation” is the technical heating process that reduces human remains to ash and bone fragments.
+(13) “Cremation Chamber” is the enclosed space in which the cremation process takes place.
+(14) “Cremation Container” is the enclosure, if any, in which the human remains are placed for a
+cremation.
+(15) “Crematory Authority” is a crematory with a Certificate of Authority to operate a cremation chamber as authorized by Board rule.
+(16) “Crematory” or “Crematorium” is an enclosed location containing equipment designed for the final disposition of human remains through cremation.
+(17) “Death Care Consultant” is a person who, for payment, provides consultations related to funeral or final disposition arrangements to the person or persons who are acting as a funeral service practitioner under ORS Chapter 432. The consultations may include any conference,
+information, guidance or advice either at the time of death or when the death is imminent.
+(18) “Death Care Industry” means funeral service and final disposition practitioners and facilities.
+(19) “Disinfectant Solution” is a chemical agent used to destroy, inactivate, or significantly reduce the concentration of pathogens.
+(20) “Dissolution” includes, but is not limited to, alkaline hydrolysis.
+(21) “Dissolution Chamber” is an industry-specific vessel that meets industry and commercial standards and is enclosed and sealed when human remains are placed inside and the dissolution process takes place.
+(22) “Dissolution Container” is the enclosure, if any, in which human remains are placed for the purpose of placement in the dissolution chamber.
+(23) “Effluent” is the sterile, neutral liquid containing salts, sugars, amino acids, and peptides, resulting from the alkaline hydrolysis process.
+(24) “Embalming” is the process of chemically treating human remains to reduce the presence and growth of microorganisms, delay organic decomposition, and restore a decedent’s physical appearance.
+(25) “Final Disposition” is the burial, entombment, burial at sea, cremation, removal from the state, dissolution, natural organic reduction, or other alternative disposition as authorized by Board rule.
+(26) “Final Processing” is the reduction of identifiable bone fragments after the completion of cremation, dissolution, natural organic reduction, or other form of alternative disposition, and processing to granulated particles by manual or mechanical means.
+(27) “Grave Liner” is a burial receptacle placed in the ground in a cemetery. It may be of either sectional, dome, or box form, and is designed and built to support the weight of the earth covering a grave, in addition to any standard cemetery maintenance equipment, in order to prevent the grave from collapsing.
+(28) “Holder of a Certificate of Registration” means the same as “Certified Provider” as defined in ORS 97.923(2).
+(29) “Holding Room” is a room constructed in accordance with OAR 830-040-0020(2), (4) and (5), which licensed funeral establishments use for the care, storage, or holding of human remains prior to effecting final disposition. This room must be of sufficient size to accommodate at least one table for a casketed remains and an attendant. The room may be used by the funeral establishment to care for or repair remains in those facilities that do not offer on premises embalmings. This room would be other than a chapel, viewing or visitation room, office supply room, closet or a room normally open to the public.
+(30) “Human Remains” mean the body of a deceased person.
+(31) “Identification Viewing” is the viewing of human remains for the purpose of identifying the remains, whether they have been washed or otherwise prepared.
+(32) “Identifying Metal Disc” is a metal disc approximately one inch in diameter with a number assigned by the State Registrar’s Office, each with a different number, for the purpose of accompanying human remains throughout the final disposition process and to serve as a means of
+permanent identification of those remains.
+(33) “Intern Apprentice”, “Intern” or “Intern Trainee” is any student enrolled in an accredited funeral service education program who is serving their three-month internship under the supervision of a combination-licensed funeral service practitioner/embalmer at a participating funeral
+establishment.
+(34) “Licensed Facility” is any licensed entity governed by ORS Chapter 692.
+(35) “Licensee” is any person or facility licensed under ORS Chapter 692 and any preneed salesperson registered under ORS 97.931.
+(36) “Minimum Preparation of Human Remains” means the human remains are washed as defined in this section.
+(37) “Natural Organic Reduction” is the controlled and contained accelerated conversion of human remains to soil.
+(38) “Natural Organic Reduction Chamber” is an enclosed space in which the natural organic reduction process takes place.
+(39) “Offensive Treatment of Human Remains” is treatment offensive to the generally accepted standards of the community and may result in the revocation, suspension, or refusal to issue or renew a license, in accordance with ORS 692.180.
+(40) “Prearrangement” and “Preneed” have the same meaning as used in ORS 97.923.
+(41) “Principal” Principal means a person who has controlling authority over the licensed facility, including but not limited to:
+(a) Managers or other persons who have decision-making authority and whose primary duties include control over the operation of the licensed facility;
+(b) Officers or directors who have some degree of responsibility for the operation of the licensed facility;
+(c) General Partners, limited and joint ventures;
+(d) Sole proprietors;
+(e) Stockholders holding a majority of outstanding shares of stock; and
+(f) Members of a Limited Liability Company.
+(41) “Preneed Funds” are specified amounts paid for funeral, cemetery, cremation or alternative disposition goods and/or services that are sold in advance of need but not yet delivered.
+(42) “Preneed Salesperson” means a person registered under ORS 97.931 and OAR 830-011-0070 and employed by a certified provider authorized by the Department of Consumer & Business Services to engage in the sale of prearrangement or preconstruction sales contracts on behalf of the certified provider.
+(43) “Preparation Room” is a room in a funeral establishment where human remains are prepared – either washed or washed and embalmed. The preparation room must comply with all requirements set forth in OAR 830-040-0020.
+(44) “Principal” means a person who has controlling authority over a licensed facility, including, but not limited to:
+(a) Managers or other persons who have decision-making authority and whose primary duties include control over the operation of the licensed facility;
+(b) Officers or directors who have some degree of responsibility for the operation of the licensed facility;
+(c) General partners, limited and joint ventures;
+(d) Sole proprietors;
+(e) Stockholders holding a majority of outstanding shares of stock; and(f) Members of a limited liability company.
+(45) “Processed Cremated Remains” and “Processed Alternative Disposition Remains” are the result of the reduction of identifiable bone fragments after the completion of cremation, dissolution, natural organic reduction, or other form of alternative disposition and processed to granulated particles by manual or mechanical means.
+(46) “Public Viewing” means the human remains have, at a minimum, been washed, as defined in this section, and the remains are placed in a viewing room, church, chapel or other suitable place for viewing.
+(47) “Receptacle” is a container for human remains including, but not limited to, a casket, alternative container, or cloth or plastic container.
+(48) “Reduction” means the accelerated conversion of human remains into bone fragments, essential elements, or soil by cremation, natural organic reduction, or other form of alternative disposition.
+(49) “Refrigeration Unit” is a commercial or industrial grade refrigeration unit that is located in a hospital or funeral establishment, which may only be used by licensed facilities for the purpose of storing human remains at or below 36 degrees Fahrenheit until final disposition.
+(50) “Visitation” Visitation means a specific time and place to gather where the human remains are present, except for graveside service.
+(51) “Washed” Human remains are considered washed and brought to a sanitary condition when the entire surface of the human remains has been bathed with a disinfectant solution and the mouth, nose, and other body orifices have been washed and, when necessary, packed with cotton saturated with a disinfectant solution.
+(50) “Registration” means either:
+(a) The required registration of an exempt operating cemetery as defined in ORS 692.010(3), or
+(b) The required registration of preneed salespersons with the Board.
+(51) “Sanitary Condition” means that the appropriate level of cleaning has taken place and is verifiable. Meeting the appropriate level of sanitation includes, but is not limited to, cleaning, disinfecting, and eliminating dirt, foreign particles, bloodborne pathogens and other potentially infectious materials, offensive and hazardous odors, and any organism that spreads disease, causes destruction or is otherwise a nuisance.
+(52) “Solicitation” means the act of endeavoring to obtain business or clientele through means such as:
+(a) telephone,
+(b) email,
+(c) social media, or
+(d) personal contact.
+(53) “Visitation” is a scheduled time and place for people to gather where the human remains are present, except for graveside service.
+(54) “Washed” Human remains are considered washed and brought to a sanitary condition when the entire surface of the human remains has been bathed with a disinfectant solution and the mouth, nose, and other body orifices have been washed and, when necessary, packed with cotton that has been saturated with a disinfectant solution
+ Statutory/Other Authority: ORS 97.931, 692.320 & 2015 HB 2471
+ Statutes/Other Implemented: ORS 97.931, 692.320 & 2015 HB 2471
+ History:
+ MCB 1-2022, amend filed 06/30/2022, effective 07/01/2022
+ MCB 1-2015, f. 12-31-15, cert. ef. 1-1-16
+ MCB 1-2012, f. 3-27-12, cert. ef. 4-1-12
+MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+MCB 2-2010, f. 9-23-10, cert. ef. 9-24-10
+MCB 1-2010(Temp), f. & cert. ef. 4-1-10 thru 9-27-10
+MCB 1-2009, f. & cert. ef. 7-1-09
+MCB 1-2002, f. 5-30-02, cert. ef. 6-30-02
+MCB 1-2001(Temp), f. 12-12-01, cert. ef. 1-1-02 thru 6-29-02
+MCB 1-1998, f. & cert. ef. 6-22-98
+MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+MCB 1-1994, f. 6-28-94, cert. ef. 8-1-94
+MCB 1-1993, f. 4-14-93, cert. ef. 4-16-93
+MCB 1-1989, f. & cert. ef. 2-6-89, Renumbered from 830-030-0010(1)(a) - (k) & 830-030-0020
+MCB 1-1988, f. & cert. ef. 2-10-88
+MCB 1-1986, f. & cert. ef. 10-21-86
+ 830-011-0010
+Employees, Meetings, Officers of the Board
+ (1) The Board shall employ an executive director, investigator, inspector and other office personnel to maintain the office of the Board, answer correspondence, and perform those duties necessary in carrying out the provisions of the law and of these rules.
+(2) The Board shall meet at least six times per year, at a date, time, and place determined by the Board. Special meetings may be called by the president as deemed applicable.
+(3) The Board, at its regular meeting in January of each year, shall elect from its members a president, a vice-president, and a secretary-treasurer to serve until the next election. Special elections may be held at the discretion of the Board. The president, or, in his absence, the vice-president, shall preside at all meetings, appoint all committees, and perform all functions incidental to the president of the Board.
+(4) The executive director shall act under instruction of the president of the Board, and in his/her absence the vice-president and shall be responsible for supervising and monitoring the activities of the Board’s office and staff. The executive director is authorized by the Board to sign correspondence, legal documents and other necessary papers to carry out Board mandates.
+ Statutory/Other Authority: ORS 692.300, 692.310 & 692.320
+ Statutes/Other Implemented: ORS 676.300, 676.306, 692.300, 692.310 & 692.320
+ History:
+ MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+ MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+MCB 1-1993, f. 4-14-93, cert. ef. 4-16-93
+MCB 1-1989, f. & cert. ef. 2-6-89
+MCB 2-1988, f. & cert. ef. 9-9-88
+MCB 1-1986, f. & cert. ef. 10-21-86, Renumbered from 830-010-0005
+SMB 1-1984, f. & cert. ef. 10-22-84
+FDB 16, f. & cert. ef. 6-30-77
+FDB 13, f. 9-9-74, cert. ef. 3-1-75
+ 830-011-0020
+Trainee (Apprenticeship) — Generally
+ (1) Apprenticeship for embalmer, funeral service practitioner, or intern apprentice must be served under persons who are and have been licensed and working in Oregon for at least one aggregate year within the last ten years.
+(a) A funeral service practitioner may supervise up to three apprentices at a time and an embalmer may supervise up to three apprentices at a time.
+(b) Notwithstanding (a), a combination embalmer/funeral service practitioner may supervise no more than three persons with any combination of trainee (apprentice) licenses.
+(c) Notwithstanding (a), a funeral service practitioner, an embalmer or a combination embalmer/funeral service practitioner may serve as preceptor for intern apprentices from an accredited funeral service education provider in addition to any trainee (apprentice) embalmers or funeral service practitioners; if that individual’s license meets the requirements for the internship program as identified by the educational institution; however, no licensee may have more than a total of three trainees (apprentices) or interns at any one time.
+(2) To qualify for a license as an embalmer, in addition to meeting the time and competency requirements, an apprentice embalmer must be directly involved in the following during the apprenticeship period under the supervision of a licensed embalmer:
+(a) Perform at least 35 arterial embalmings.
+(b) For the purpose of this section, "supervision" means that each task shall be performed by an apprentice embalmer only after receiving direction from a licensed embalmer.
+(c) An apprentice embalmer must maintain a log book containing entries of the clearly identifiable completed 35 arterial embalmings. Such log book shall be located at the facility where the apprentice is supervised and the apprentice and the apprentice's supervisor must furnish this record to the Board upon request. The apprentice may use a supplemental page to document any of the 35 required arterial embalmings performed at an alternate facility as directed by their supervisor. All supplemental pages must be included in the log book. The log book must be retained for a period of one year after licensure as an embalmer, or, if not licensed as an embalmer, for six years after the last log entry and must include the following:
+(A) Name of the deceased;
+(B) Date of death;
+(C) Date and location where embalming was completed;
+(D) Description of required embalming competency completed;
+(E) Number of hours worked per week and total hours at the completion of apprenticeship;
+(F) Supervisor's written confirmation for each embalming performed by their apprentice; and
+(G) Name of licensed facility making the embalming arrangements.
+(3) To qualify for a license as a funeral service practitioner, in addition to meeting the time and competency requirements, an apprentice funeral service practitioner must be directly involved in the following during the apprenticeship period under the supervision of a licensed funeral service practitioner:
+(a) At least 25 arrangements that include tasks listed in OAR 830-030-0004.
+(b) For the purpose of this section, "arrangement" means funeral services or final dispositions for at need persons, fully from the initial contact through the disposition of remains.
+(c) For the purpose of this section, "supervision" means that each arrangement shall be performed by an apprentice funeral service practitioner only after receiving direction from a licensed funeral service practitioner.
+(d) An apprentice funeral service practitioner must maintain a log book containing entries of the clearly identifiable completed 25 arrangements. Such log book shall be located at the facility where the apprentice is supervised and the apprentice and apprentice's supervisor must furnish this record to the Board upon request. The apprentice may use a supplemental page to document any of the arrangements or other competencies performed at an alternative facility as directed by their supervisor. All supplemental pages must be included in the log book. The log book must be retained for a period of one year after licensure as a funeral service practitioner, or, if not licensed as a funeral service practitioner, for six years from the last log entry, and must include the following:
+(A) Name of the deceased;
+(B) Date of death;
+(C) Date and location arrangements were made;
+(D) Description of apprentice’s direct participation with at need persons;
+(E) Number of hours worked per week and total hours at the completion of apprenticeship;
+(F) Supervisor’s written confirmation for each arrangement made by their apprentice; and
+(G) Name of the licensed facility responsible for the final disposition arrangements.
+(4) Intern apprentices must serve their apprenticeships in accordance with the internship guidelines established by an accredited funeral service education program and as recognized and approved by the Board. A copy of the guidelines is available from the Board upon request.
+(5) Applicants for an apprenticeship certificate must submit an application in accordance with ORS Chapter 692. The application must be submitted on the most current form provided by the Board and be accompanied by:
+(a) The fee listed in OAR 830-020-0040;
+(b) A copy of the applicant's birth certificate;
+(c) A valid US federal or state-issued photo ID; and
+(d) Satisfactory proof of high school graduation or equivalency.
+(e) If an applicant for an apprentice certificate is unable to provide a high school diploma, one of the following must be submitted:
+(A) Satisfactory evidence that the applicant has passed a high school equivalency test (General Education Development Test); or
+(B) A copy of transcripts from a college or university accredited by an agency recognized by the US Department of Education or equivalent.
+(6) Prior to becoming licensed as a funeral service practitioner, apprentices must provide a certified copy of transcripts from a college or university accredited by an agency recognized by the US Department of Education or equivalent that illustrates completion of an associate degree or higher. Prior to becoming licensed as an embalmer, apprentices must provide proof of completion of an accredited course of funeral service education.
+(7) The effective date of the apprenticeship will be the date the completed application, fee, and the required certificates are received and validated in the office of the Board and the application is approved by the Board. A letter will be sent notifying the apprentice of the status of their apprenticeship or application.
+(8) The certificate of apprenticeship must be issued to the applicant as a trainee (apprentice) to a specified licensee in good standing. If the apprentice intends to change the licensee to whom apprenticed, the apprentice must immediately file a request for approval of the transfer with the Board and pay the required fee. A certificate must be reissued upon payment of an administrative charge. When an apprentice ceases to work under a specific licensee, the apprenticeship certificate becomes null and void. It is the responsibility of the supervising licensee to notify the Board's office of any termination in employment or supervision of the apprentice.
+(9) Trainee (Apprentice) funeral service practitioner and embalmer certificates will not be granted to any person for a period longer than 48 aggregate months. When an apprentice has completed their apprenticeship, they will no longer be licensed as an apprentice, but must qualify either as a licensed embalmer or licensed funeral service practitioner.
+(10) Notwithstanding (9), the Board may consider a request for extension of the apprenticeship period for reasonable and extenuating circumstances beyond the control of the trainee (apprentice).
+(11) Trainee (Apprentice) supervisors are responsible for all assigned activities and any arrangements made by the trainee (apprentice) at any location.
+(12) In lieu of meeting apprenticeship requirements, an applicant for Oregon funeral service practitioner or embalmer licensure is deemed to have satisfied the respective apprenticeship requirement upon submitting satisfactory proof to the Board that the person has practiced, respectively, as a funeral service practitioner or embalmer licensed in good standing in this state or another state identified by the Board to have requirements substantially similar to Oregon for a minimum of one year.
+(13) Embalmer applicants who meet the requirements set forth in section (12) of this rule may be required to demonstrate competency by way of a practical examination at a time and place designated by the Board.
+(14) Funeral service practitioner applicants who meet the requirements set forth in section (12) of this rule must successfully complete a written examination and receive a score of not less than 75 percent, based on the total number of questions.
+(15) An applicant or licensee whose application for license has been denied or revoked or who voluntarily surrendered the license may not reapply for a minimum period of three years unless otherwise specified in a Board order denying, revoking or accepting a voluntarily surrender of the application or license.
+ Statutory/Other Authority: ORS 692.160, 692.320 & 2015 HB 2471
+ Statutes/Other Implemented: ORS 692.045, 692.070, 692.105, 692.130, 692.190 & 2015 HB 2471
+ History:
+ MCB 1-2025, amend filed 02/23/2025, effective 02/25/2025
+ MCB 1-2024, temporary amend filed 06/25/2024, effective 07/01/2024 through 12/27/2024
+ MCB 1-2023, amend filed 08/30/2023, effective 09/27/2023
+ MCB 1-2015, f. 12-31-15, cert. ef. 1-1-16
+ MCB 1-2012, f. 3-27-12, cert. ef. 4-1-12
+MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+MCB 1-2009, f. & cert. ef. 7-1-09
+MCB 1-1998, f. & cert. ef. 6-22-98
+MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+MCB 1-1994, f. 6-28-94, cert. ef. 8-1-94
+MCB 1-1993, f. 4-14-93, cert. ef. 4-16-93
+MCB 1-1992, f. & cert. ef. 2-11-92
+MCB 1-1989, f. & cert. ef. 2-6-89
+MCB 2-1988, f. & cert. ef. 9-9-88
+MCB 1-1986, f. & cert. ef. 10-21-86, Renumbered from 830-010-0050
+SMB 1-1984, f. & cert. ef. 10-22-84
+FDB 13, f. 9-9-74, cert. ef. 3-1-75
+ 830-011-0040
+Completion of Funeral Service Practitioner and Embalmer Apprenticeship and Examination
+ (1) Once an apprenticeship has been completed and verified by the Board, the individual may sit for the applicable exam. An FSP trainee (apprentice) may choose to take the exam before completion and certification of their apprenticeship, but may not apply for license as a funeral service practitioner until both the exam is successfully passed and their apprenticeship completed and verified by the Board.
+(2) An embalmer trainee (apprentice) may either take the Oregon embalmer examination or he may submit to the Board proof of passing the National Board Examination written by the Conference of Funeral Service Examining Boards of the United States, Inc. in lieu of the Oregon embalmer examination. In either case an average score of at least 75 percent as described in OAR 830-020-0000(2)(b) will be required for passing. An embalmer trainee (apprentice) may either take the Oregon embalmer examination or he may submit to the Board proof of passing the National Board Examination written by the Conference of Funeral Service Examining Boards of the United States, Inc. in lieu of the Oregon embalmer examination. In either case an average score of at least 75 percent as described in OAR 830-020-0000(2)(b) will be required for passing.
+ Statutory/Other Authority: ORS 183.341, 183.545, 692.160, 692.320 & 2015 HB 2471
+ Statutes/Other Implemented: ORS 692.105, 692.045, 692.190 & 2015 HB 2471
+ History:
+ MCB 1-2015, f. 12-31-15, cert. ef. 1-1-16
+ MCB 1-2009, f. & cert. ef. 7-1-09
+MCB 1-1998, f. & cert. ef. 6-22-98
+MCB 1-1993, f. 4-14-93, cert. ef. 4-16-93
+MCB 1-1986, f. & cert. ef. 10-21-86, Renumbered from 830-010-0060
+SMB 1-1984, f. & cert. ef. 10-22-84
+FDB 1-1978, f. & cert. ef. 6-30-78
+ 830-011-0050
+Background Investigation Required Prior to Oregon Licensure
+ (1) All applicants for individual or facility licenses and principals of facilities seeking or holding a license must submit to a background investigation. The background investigation may include, but is not limited to, information solicited from the Law Enforcement Data Systems, other government agencies or courts, personal references, former employers, and credit checks. The Board may require the applicant or principal to furnish any information necessary to perform a background investigation.
+(2) The Board may deny, suspend or refuse to issue or renew a license or certificate when a condition exists in relation to any principal of a licensed facility which constitutes grounds for refusing to issue or renew a license or certificate or for suspension of a license.
+ Statutory/Other Authority: ORS 692.320
+ Statutes/Other Implemented: ORS 692.025
+ History:
+ MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+ MCB 2-2010, f. 9-23-10, cert. ef. 9-24-10
+ MCB 1-2010(Temp), f. & cert. ef. 4-1-10 thru 9-27-10
+ MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+ MCB 1-1994, f. 6-28-94, cert. ef. 8-1-94
+ MCB 1-1988, f. & cert. ef. 2-10-88
+ MCB 1-1986, f. & ef. 10-21-86
+ 830-011-0065
+Temporary Burial Permit
+ (1) The Oregon Mortuary and Cemetery Board (Board) may grant a temporary burial permit authorizing interment in a cemetery that does not hold a current, valid license or registration for the sole purpose of facilitating an at-need burial in accordance with ORS 692.025, Sec. 1, and only when the normal procedures for licensing or registration of a cemetery authority cannot be completed before burial must take place.
+(2) The burial permit request must be made on the most current application form provided by the Board and must include copies of all pre-qualifying pre-arrangement documents as well as evidence of the verification of plot location to be considered. A permit will not be granted when pre-arrangements or plot location cannot be produced or verified or when such documents are disputed.
+(a) Applicants must be directly associated with the cemetery authority, with a licensed party to the pre-arrangements, or with another qualifying person in accordance with ORS 692.025, Sec. 1, and
+(b) Must be working on behalf of person(s) requesting burial.
+(c) The application must also include the specific details of the planned burial and evidence that it will be performed by persons qualified to do so, and
+(d) All paperwork will be kept with the permit that was issued for the burial and filed at the OMCB with the copy of the permit until a permanent place can be decided upon. If the cemetery authority is not a party to the interment, the Board will maintain the records and provide to the appropriate party identified by the Board on the permit.
+(3) Permit holder shall only be responsible for any issues related to the permitted interment and not for any pre-existing conditions, contract terms or document errors made by the Cemetery Authority, nor for the condition of and continuing maintenance of the plot after closing.
+(4) Sections (1) and (2) shall be repealed on January 1, 2018.
+ Statutory/Other Authority: ORS 692.025
+ Statutes/Other Implemented: ORS 692.025
+ History:
+ MCB 4-2017, f. 7-13-17, cert. ef. 8-1-17
+ MCB 1-2017, f. & cert. ef. 1-12-17
+ Reverted to MCB 2-2015, f. 12-31-15, cert. ef. 1-1-16
+ MCB 1-2016(Temp), f. & cert. ef. 7-6-16 thru 1-1-17
+ MCB 2-2015, f. 12-31-15, cert. ef. 1-1-16
+ 830-011-0070
+Registration of Preneed Salespersons and Endowment Care Cemetery Salespersons
+ (1) Applicants for registration as a preneed salesperson must apply on the most current form provided by the Board, pay the preneed salesperson fees set forth in OAR 830-020-0040 and submit to a background investigation. The background investigation may include, but is not limited to, information solicited from the Department of State Police, Law Enforcement Data System, Oregon Department of Motor Vehicles, other government agencies including local law enforcement agencies, the courts and prior employers.
+(2) A certificate of registration will be issued to an approved preneed salesperson applicant. An applicant may not make preneed sales or engage in preneed sales activity, including, but not limited to, marketing and participating in sales presentations, other than as an observer, until a certificate of registration has been issued to the applicant by the Board. It is the responsibility of the salesperson to provide written notice to the Board of any address changes within 30 days of the change.
+(3) All preneed salesperson certificates of registration will expire on March 1 in even-numbered years unless renewed as provided in this section.
+(4) On or before December 31 of each odd numbered year, the Board will mail to each registered preneed salesperson a form containing notice that the renewal fee is due and payable. The renewal form will be mailed to the most current address filed with the Board by the preneed salesperson. If the renewal form is not returned and the renewal fee is not paid by the renewal date the certificate of registration will lapse.
+(5) Upon lapse of a preneed salesperson certificate of registration, the Board will send notice of the lapse by registered or certified mail to the most current address filed with the Board by the preneed salesperson.
+(6) The Board may reinstate a certificate of registration if the preneed salesperson applies for reinstatement on a form provided by the Board not later than the 90th day after the lapse and pays the renewal fee as well as the reinstatement fee established in OAR 830-020-0040.
+(7) The Board will not issue or renew the registration for a preneed salesperson that owes outstanding civil penalties to the Board.
+ Statutory/Other Authority: ORS 97.931
+ Statutes/Other Implemented: ORS 97.931
+ History:
+ MCB 1-2012, f. 3-27-12, cert. ef. 4-1-12
+ MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+ MCB 1-2002, f. 5-30-02, cert. ef. 6-30-02
+ MCB 1-2001(Temp), f. 12-12-01, cert. ef. 1-1-02 thru 6-29-02
+ MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+ MCB 1-1994, f. 6-28-94, cert. ef. 8-1-94
+ 830-011-0080
+Grounds for Civil Penalty, Revocation, Suspension or Refusal to Issue or Renew a Preneed Salespersons Registration
+ (1) In accordance with ORS 97.933(5), the Holder of a Certificate of Registration is responsible for the conduct of their preneed salespersons. Therefore, the Board may take disciplinary action against a licensee that is the Holder of the Certificate of Registration for the misconduct of their preneed salespersons. It is the responsibility of the Holder of the Certificate of Registration to insure that sound sales and business practices are used in the training and supervision of their preneed salespersons.
+(2) Upon complaint or upon its own motion, the Board may investigate any complaint concerning a preneed salesperson, a preneed salesperson applicant or an individual engaged in preneed sales activity without registration. For any of the causes described in ORS 692.180(1) or OAR 830-050-0050, or upon a determination that a registered preneed salesperson, applicant or unregistered individual has not complied with the provisions of ORS 97.923 to 97.949 or ORS Chapter 692 or any rules adopted thereunder, the Board may impose a civil penalty of up to $1000 per violation or suspend, revoke or refuse to issue or renew a registration.
+ Statutory/Other Authority: ORS 97.931 & 692.320
+ Statutes/Other Implemented: ORS 97.931
+ History:
+ MCB 1-2011, f. 7-29-11, cert. ef. 8-1-11
+ MCB 1-2002, f. 5-30-02, cert. ef. 6-30-02
+ MCB 1-2001(Temp), f. 12-12-01, cert. ef. 1-1-02 thru 6-29-02
+ MCB 1-1998, f. & cert. ef. 6-22-98
+ MCB 1-1997, f. 6-18-97, cert. ef. 7-1-97
+ MCB 1-1994, f. 6-28-94, cert. ef. 8-1-94
+ v2.1.8
+ System Requirements
+ Privacy Policy
+ Accessibility Policy
+ Oregon Veterans
+ Oregon.gov
+ Oregon State Archives • 
+ 800 Summer Street NE • 
+ Salem, OR 97310
+ Phone: 503-373-0701 • 
+ Fax: 503-373-0953 • 
+ Adminrules.Archives@sos.oregon.gov
+ © 2026 Oregon Secretary of State
+All Rights Reserved

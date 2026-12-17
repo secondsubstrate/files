@@ -1,0 +1,7 @@
+measure,outcome,rho,p_rho
+sugar_inh,P2_ratio,0.0482295,0.810772
+sugar_inh,P3_ratio,0.160562,0.422926
+sugar_inh,sugar_rel_R0,0.222222,0.263737
+sugar_exc,P2_ratio,-0.262515,0.185098
+sugar_exc,P3_ratio,-0.26862,0.172268
+sugar_exc,sugar_rel_R0,-0.15812,0.428186

@@ -1,0 +1,21 @@
+{
+  "response":{
+    "numFound":1,
+    "start":0,
+    "maxScore":5.9592977,
+    "numFoundExact":true,
+    "docs":[{
+      "title_s":["Personalized whole brain modeling of status epilepticus"],
+      "journalTitle_s":"Epilepsy & Behavior",
+      "authFullName_s":["Borana Dollomaja","Julia Makhalova","Huifang Wang","Fabrice Bartolomei","Viktor Jirsa","Christophe Bernard"],
+      "halId_s":"hal-05088658",
+      "docType_s":"ART",
+      "modifiedDate_s":"2026-07-02 10:02:41",
+      "submittedDate_s":"2025-05-28 14:40:38",
+      "releasedDate_s":"2025-05-28 16:55:09",
+      "producedDate_s":"2023-05",
+      "publicationDate_s":"2023-05",
+      "fileMain_s":"https://hal.science/hal-05088658/document"
+    }]
+  }
+}

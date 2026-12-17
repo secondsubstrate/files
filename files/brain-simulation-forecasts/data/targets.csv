@@ -1,0 +1,21 @@
+id,reading,species,extent,structure,detail,neurons_nominal,neurons_min,synapses_nominal,synapses_min,rtf_max,team,needs_validation,note
+BB05,main,rat,microcircuit,neocortex,detailed,10000,9000,,,,,,"one neocortical column, about 10,000 neurons"
+BB05,loose,rat,microcircuit,neocortex,any,10000,9000,,,,,,"any built and simulated column model, level of detail not required"
+M06a,main,rat,microcircuit,neocortex,detailed,10000,9000,,,,,yes,calibrated column model: a report that the model was compared with experimental data (accuracy as claimed by the team)
+M06b,main,rat,whole_cortex,neocortex,detailed,5.52e+07,4.968e+07,,,,,,"whole rat neocortex, cellular level"
+M06b,loose,mammal,whole_cortex,neocortex,detailed,0,0,,,,,,"whole neocortex of any mammal, cellular level"
+M06c,main,mammal,whole_brain,any,detailed,0,0,,,,,,"whole brain of any mammal, cellular level"
+M09,main,human,whole_brain,any,detailed,8.6e+10,7.74e+10,,,,,,detailed model of the human brain
+M09,loose,human,whole_brain,any,point,8.6e+10,7.74e+10,,,,,,any neuron-by-neuron simulation of the whole human brain
+MOD09,main,any,any,any,point,2e+10,1.8e+10,2e+14,1.8e+14,10,,,"human cortex scale, near real time (at most 10x slower)"
+SA12,main,human,whole_brain,any,detailed,8.6e+10,7.74e+10,,,,,,"first simulations of the human brain, cellular level"
+SA12,loose,human,whole_brain,any,point,8.6e+10,7.74e+10,,,,,,any neuron-by-neuron simulation of the whole human brain
+DIE13,main,human,whole_brain,any,point,8.6e+10,7.74e+10,1.04e+15,9.36e+14,,,,every neuron and his 100 x 10.4 trillion synapses
+DIE13,loose,human,whole_brain,any,point,8.6e+10,7.74e+10,,,,,,"every neuron, synapse count not required"
+HBPm,main,mouse,whole_brain,any,detailed,7e+07,6.3e+07,,,,,,"whole mouse brain, cellular level"
+HBPm,loose,mouse,whole_brain,any,point,7e+07,6.3e+07,,,,,,"whole mouse brain, any neuron-by-neuron model"
+HBPh,main,human,whole_brain,any,detailed,8.6e+10,7.74e+10,,,,,,"whole human brain, cellular level"
+HBPh,loose,human,whole_brain,any,point,8.6e+10,7.74e+10,,,,,,any neuron-by-neuron simulation of the whole human brain
+BBP22,main,mouse,whole_brain,any,detailed,1e+08,9e+07,1e+12,5.01e+11,,,,"whole mouse brain: the project's ~100 million neurons, 'most' of the ~1,000 types in morphological detail (not encoded; read as detailed), more than half of ~1 trillion synapses; release of the model or a simulation"
+FENG21,main,human,whole_brain,any,point,1e+11,9e+10,,,,Jianfeng Feng,,his team's model (of his own brain) at the literal 100 billion neurons
+FENG21,loose,human,whole_brain,any,point,8.6e+10,7.74e+10,,,,Jianfeng Feng,,his team's model at the human count of 86 billion neurons

@@ -1,0 +1,26 @@
+id,reading,species,objects,deliverable,own_team,needs_proofread,needs_activity,note
+DENK12,main,mouse,mouse_brain,image,,,,
+DENK12,loose,mouse,mouse_tenth,image,,,,'large parts of' a mouse brain read as at least a tenth of it
+BRAIN14,main,zebrafish,zebrafish_brain,connectome,,,whole,
+BRAIN14,loose,zebrafish,zebrafish_brain,auto,,,part,automated reconstruction; activity recorded in part of the brain of the same animal
+MIC17,main,mouse,mouse_cortex_mm3,connectome,microns,,every,'activity and connectivity of every neuron'
+SEUNG20,main,mouse,mouse_cortex_mm3,auto,microns,,part,'an automated reconstruction of all neurons [...] along with the neurons' synaptic connectivity and calcium-imaged responses'
+MIC17,loose,mouse,mouse_cortex_mm3,auto,microns,,part,"automated dense reconstruction, activity from part of the neurons"
+RUBIN17,main,fly,fly_brain,connectome,,,,
+RUBIN17,strict,fly,fly_brain,connectome,,yes,,
+HHMI20a,main,fly,fly_cns,connectome,flyem,,,
+HHMI20a,strict,fly,fly_cns,connectome,flyem,yes,,
+HHMI20a,loose,fly,fly_brain+fly_vnc,connectome,,,,"brain and nerve cord of the species in separate animals (rule 3), and by anyone (our addition)"
+HHMI20b,main,fly,fly_cns,image,flyem,,,
+WT23,main,fly,fly_brain+fly_vnc,connectome,,yes,,'finished'
+WT23b,main,fly,fly_brain,connectome,flywire,yes,,'finish proofreading'
+JAN23a,main,fly,fly_brain,connectome,,yes,,'complete'
+JAN23b,main,fly,fly_optic_lobe,connectome,flyem,,,
+JAN23b,loose,fly,fly_optic_lobe,connectome,,,,any connectome containing a complete optic lobe
+ECK23,main,fly,fly_brain,connectome,,,,the FAFB volume is the brain mapped by FlyWire
+SEUNG12,main,human,human_brain,connectome,,,,
+NGAI21,main,mouse,mouse_brain,connectome,,,,
+WT23m,main,mouse,mouse_brain,connectome,,,,
+WT23d,main,mouse,mouse_brain,connectome,,,,
+GOOG23,main,mouse,mouse_hippocampus_2pct,connectome,harvard_google,,,
+E11_24,main,mouse,mouse_brain,connectome,e11,,,

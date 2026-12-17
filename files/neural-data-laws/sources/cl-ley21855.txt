@@ -1,0 +1,7 @@
+Source: Ley 21.855, Diario Oficial de la República de Chile, núm. 44.606, lunes 23 de noviembre de 2026, CVE 2907953, https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf
+Retrieved 2026-12-07 through Keenable fetch_page_content. Excerpt, verbatim.
+
+LEY NÚM. 21.855
+MODIFICA LA LEY N° 21.719, QUE REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES, EN EL SENTIDO QUE INDICA
+2. Sustitúyese, en el artículo primero transitorio, la frase “día primero del mes vigésimo cuarto posterior a la publicación de esta ley en el Diario Oficial” por “15 de octubre de 2027”.
+Santiago, 19 de noviembre de 2026.- CLAUDIO ALVARADO ANDRADE, Vicepresidente de la República.

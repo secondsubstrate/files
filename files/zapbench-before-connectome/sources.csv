@@ -1,0 +1,35 @@
+id,url,note
+S01,https://arxiv.org/pdf/2503.02618,benchmark paper (Lueckmann et al.)
+S02,https://arxiv.org/pdf/2503.00073,video model (Immer et al.)
+S03,https://arxiv.org/pdf/2506.14957,POCO
+S04,https://arxiv.org/pdf/2509.06503,AI system for empirical software (Aygun et al.)
+S05,https://arxiv.org/pdf/2511.06309,The Station
+S06,https://arxiv.org/pdf/2602.07040,Aster
+S07,https://arxiv.org/pdf/2602.04492,in-silico zebrafish system identification
+S08,https://raw.githubusercontent.com/wq-will/SimpleTES/main/datasets/zapbench/README.md,SimpleTES ZAPBench task README
+S09,https://raw.githubusercontent.com/wq-will/SimpleTES/main/best_results/README.md,SimpleTES best results README
+S10,https://raw.githubusercontent.com/wq-will/SimpleTES/main/README.md,SimpleTES README
+S11,https://arxiv.org/pdf/2611.40960,LACE (search hit)
+S12,https://arxiv.org/pdf/2612.10921,Mind the Gap (search hit)
+S13,https://arxiv.org/pdf/2510.27366,zebrafish foundation model SBM (search hit)
+S14,https://arxiv.org/pdf/2610.35817,Pretraining Knows What (search hit)
+S15,https://arxiv.org/pdf/2612.07814,Feynman-0 Flash (search hit)
+S16,https://arxiv.org/pdf/2510.18037,probabilistic forecasting on neural activity (search hit)
+S17,https://openreview.net/pdf?id=ZEVeiVFbnm,OpenReview ZEVeiVFbnm (search hit)
+S18,https://arxiv.org/pdf/2604.19341,SimpleTES paper (Structured Scaling of AI Discovery)
+S19,https://arxiv.org/pdf/2610.08927,Station follow-up (open-ended discovery)
+S20,https://arxiv.org/pdf/2601.16175,TTT-Discover (cited by Aster for baselines)
+S21,https://raw.githubusercontent.com/google-research/era/main/era_applications/README.md,ERA applications README
+S22,https://raw.githubusercontent.com/google-research/era/main/README.md,ERA README
+S23,https://arxiv.org/pdf/2507.02264,NLP4Neuro (citing work)
+S24,https://arxiv.org/pdf/2509.21671,Neuroprobe (citing work)
+S25,https://arxiv.org/pdf/2602.13325,GNN simulated neural assemblies (citing work)
+S26,https://arxiv.org/pdf/2603.25713,Compiling molecular ultrastructure (citing work)
+S27,https://arxiv.org/pdf/2604.11178,Autoregressive flow matching (citing work)
+S28,https://arxiv.org/pdf/2604.23903,Integrative neurocybernetic modeling (citing work)
+S29,https://arxiv.org/pdf/2611.10617,NeuroHorizon (citing work)
+S30,https://arxiv.org/pdf/2611.12184,Blind Variation Selective Retention (citing work)
+S31,https://www.biorxiv.org/content/10.64898/2026.10.07.757249v1.full.pdf,Nethobench (citing work)
+S32,https://www.biorxiv.org/content/10.64898/2026.10.11.758231v1.full.pdf,organoid foundation model (citing work)
+S33,https://www.biorxiv.org/content/10.64898/2026.10.14.759119v1.full.pdf,brain-wide functional maturation (citing work)
+S34,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full.pdf,Drosophila connectome-constrained (citing work)

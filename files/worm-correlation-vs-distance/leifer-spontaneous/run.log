@@ -1,0 +1,65 @@
+Tue Dec  8 21:18:25 UTC 2026
+code check {'auc_raw': 0.5673077858602277, 'auc_strat': 0.5605384218729178, 'q084b': 0.5673077858602277, 'q084b_strat': 0.5605384218729178, 'passed': True}
+primary done
+secondary done
+{
+ "code_check": {
+  "auc_raw": 0.5673077858602277,
+  "auc_strat": 0.5605384218729178,
+  "q084b": 0.5673077858602277,
+  "q084b_strat": 0.5605384218729178,
+  "passed": true
+ },
+ "paired": true,
+ "F_matched_two_recordings": {
+  "auc_raw": {
+   "median": 0.5851245089014394,
+   "p2_5": 0.5329867541494597,
+   "p97_5": 0.6285523654144485
+  },
+  "auc_strat": {
+   "median": 0.5749978535245127,
+   "p2_5": 0.5144753650708228,
+   "p97_5": 0.6098608486514344
+  },
+  "raw_minus_strat": {
+   "median": 0.010974883236538668,
+   "p2_5": -0.010748142108362835,
+   "p97_5": 0.026429906670495513
+  },
+  "n_pos_any": {
+   "median": 412.0,
+   "p2_5": 329.75,
+   "p97_5": 494.1
+  }
+ },
+ "verdicts": {
+  "F_matched/any": "3: not distinguishable on these data",
+  "F_matched/chem": "3: not distinguishable on these data",
+  "F_matched/elec": "3: not distinguishable on these data",
+  "L_all_classes/any": "3: not distinguishable on these data",
+  "L_all_classes/chem": "3: not distinguishable on these data",
+  "L_all_classes/elec": "3: not distinguishable on these data",
+  "L_neuron_distance/any": "3: not distinguishable on these data",
+  "L_neuron_distance/chem": "3: not distinguishable on these data",
+  "L_neuron_distance/elec": "3: not distinguishable on these data",
+  "L_primary/any": "3: not distinguishable on these data",
+  "L_primary/chem": "3: not distinguishable on these data",
+  "L_primary/elec": "3: not distinguishable on these data",
+  "L_raw_traces/any": "3: not distinguishable on these data",
+  "L_raw_traces/chem": "3: not distinguishable on these data",
+  "L_raw_traces/elec": "3: not distinguishable on these data",
+  "L_recording_0_only/any": "3: not distinguishable on these data",
+  "L_recording_0_only/chem": "3: not distinguishable on these data",
+  "L_recording_0_only/elec": "3: not distinguishable on these data",
+  "L_strata_10/any": "3: not distinguishable on these data",
+  "L_strata_10/chem": "3: not distinguishable on these data",
+  "L_strata_10/elec": "3: not distinguishable on these data"
+ },
+ "v2": "not distinguishable",
+ "v2_size": null,
+ "n_rows_L": 4970,
+ "spearman_distance_vs_abs_r_unconnected_L": -0.2725292851784735,
+ "spearman_distance_vs_abs_r_unconnected_F": -0.09781151593755401
+}
+Tue Dec  8 21:21:23 UTC 2026

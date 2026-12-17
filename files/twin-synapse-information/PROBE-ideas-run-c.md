@@ -1,0 +1,25 @@
+# Q-086c — probe of the ideas run (2026-12-09, tenth run)
+
+Written by the ideas-run worker before the task exists. **No synapse size was read or computed**: only file structure, counts of rows, of connections and of contacts per connection, and hashes. Everything below is what the task's protocol must list under «what we had seen».
+
+## Question for the task
+
+Q-086 measured the mutual information between the sizes of «twin» synapses (same presynaptic and postsynaptic partner) in rat CA1 (0.76 bits), mouse V1 (0.14) and mouse S1 (0.05). All three are mammalian. Two published analyses say that in the *Drosophila* larva twin synapses do not correlate in size (below), but neither gives the number on the scale of Q-086 (bits, with an interval), and neither uses the control that only the fly's polyadic synapses allow: contacts made by **one presynaptic release site (one T-bar, `connector_id`) onto different postsynaptic neurons**. If size in the fly is set by the release site rather than by the history of a connection, that control shows it.
+
+## Data found (open, no account)
+
+1. **Barnes, Bonnéry, Cardona, *PLoS ONE* 17:e0266064 (2022)**, doi:10.1371/journal.pone.0266064, CC BY 4.0. S1 File: `https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0266064.s001` (zip, 1,777,122 bytes, SHA-256 `84b7ceaa192d8ff074216799bb17a2993f400ccc4acb706af653648cbb7f7eed`, downloaded 2026-12-09). Inside: `Rpackage/inst/data/allmicro.csv` (SHA-256 `10d165249b262110df6f9bb929dd493ebfaca695600c12c9975c4c3c04145126`), one row per postsynaptic contact: `circuit, pre_id, pre_name, pre_side, pre_segment, post_id, post_name, post_side, post_segment, connector_id, synaptic_area`. Seen (counts only): 540 contacts; 80 connections (pre_id, post_id); four circuits (cho-Basin 35 connections, LN-Basin 29, ORN-PN 8, broad-PN 8); contacts per connection 1 (17 connections), 2 (8), 3 (9), 4 (14), … up to 60 and 80; 63 connections with ≥ 2 contacts, 6,483 within-connection pairs; 423 connectors, 91 with ≥ 2 contacts; 49 (connector, post) combinations with more than one contact (one T-bar, several profiles of the same postsynaptic neuron — the protocol must decide whether these are one synapse or several). Published gate: weighted regression of summed area on count, all edges, R² = 0.905, y = 0.014x + 0.002 (paper, Fig 3C).
+2. **Synaptic density and relative connectivity conservation maintain circuit stability across development** (eLife reviewed preprint 108643, 2025; bioRxiv 10.1101/2025.07.26.666968), larval nociceptive circuit mdIV → LN, L1 and L3. Repository `github.com/comp-neural-circuits/circuit-stability-development` (MIT; paper CC BY), commit `8c2482020262f9a3601443d9e75c09253c01a974` at the time of the probe. Files `l1_PSD_areas.pkl` (SHA-256 `d92fdfd623f0c398a855af3332add71e17fadc4cadba53d24784ebe9a175a46e`) and `l3_PSD_areas.pkl` (`ef6f5f5cacb05462fbcedb29f2958e0e36a61e36a5f5e425484e8c8c1b2899eb`): pandas DataFrames; inspected with `pickletools.genops` only (**not unpickled**: a pickle runs code; the task must load them with an allowlist unpickler that admits only pandas/numpy reconstructors, or convert once in an isolated folder). Columns seen in the opcode stream: `pre_skeleton_id, pre_treenode_id, connector_id, post_treenode_id, post_skeleton_id, area, node2_id`. Published gate: twin pairs «same presynaptic neuron, same dendritic branch» — L1 r = 0.15 (n = 37 pairs, p = 0.35), L3 r = 0.18 (n = 172, p < 0.05); shuffled r = 0.00. Their branch definition must be read from the notebooks (`Fig*.ipynb`, read as text, not executed).
+
+## Novelty (Keenable, 2026-12-09)
+
+- eLife RP 108643 (above): «synapses between the same pre- and postsynaptic neurons do not correlate in size» (Pearson r, shuffles; no bits; no same-T-bar control).
+- PNAS letter, «Evaluating traces of Hebbian plasticity in the *Drosophila* antennal lobe» (2023, PubMed 38048452): the antennal-lobe part of the Barnes data (256 synapses, four ORN→PN and four LN→PN connections), median absolute deviation per connection against permutations — no over-similarity; no bits; Basin circuits not analysed; no same-T-bar control.
+- Tobin, Wilson, Lee, *eLife* 2017 (adult ORN→PN): T-bar size weakly correlated with postsynaptic contact area; size variation «averages out» within connections. Not paired twins in bits.
+- Barnes et al. 2022: count vs summed area; per-circuit ranksum comparisons; no within-connection correlation.
+
+So the qualitative fly answer (little or no twin correlation) is published twice; what is not published is the number on Q-086's scale for the Basin and antennal-lobe circuits, the cluster-bootstrap interval, and the same-release-site control. The task is therefore small: rows and a control for the Q-086 section, not a new finding of its own.
+
+## Why it goes into the queue now
+
+*Omitted from the published copy (16 December 2026): this section was about the order of our internal task queue and the timing of the independent check, not about the data.*

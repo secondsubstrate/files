@@ -1,0 +1,15 @@
+form_id,topic,part,quote
+MSSM,derivative,info,"Following autopsy, a neuropathology report is available to the participant’s family and/or designated physicians."
+MSSM,derivative,info,Results of studies using specimens from the NBTR have been published in over 350 peer-reviewed articles in scientific journals
+MSSM,withdraw,consent,I understand that this document is for NBTR information and a declaration of my current intent. I may change my mind at any time.
+BIGGS,derivative,info,"After the brain and spinal cord donation is complete, the tissue donation will undergo a detailed neuropathological examination. POA will be contacted by the Biggs Institute Brain Bank to obtain additional clinical information and provided a full neuropathology report."
+BIGGS,after_death,info,"Immediately prior to or after death, a designated representative (POA, nursing home, hospital staff, etc.) should contact the Biggs Institute Brain Bank at:"
+ADNI3,scope,consent,"These multi-center studies are being conducting by the Alzheimer’s Disease Neuroimaging Initiative (ADNI), a neuroscience consortium of universities and research institutions."
+ADNI3,scope,consent,This will lead us closer to the ultimate goal of identifying causes of and effective treatments for AD.
+ADNI3,withdraw,consent,You may also re-enroll after withdrawing if you change your mind.
+NBTR,derivative,consent,And/or I would like a copy of the final results to be sent to my GP and referring consultant (if appropriate).
+NBTR,future,consent,I agree to the use of the clinical data and tissue in any research agreed by the Management Committee of Newcastle Brain Tissue Resource.
+NBTR,after_death,consent,SECTION 11: CONSENT TO BRAIN DONATION (TO BE COMPLETED AFTER DEATH)
+NBB,object,consent,Please check: Optional (only possible in combination with brain donation): Brain Spinal cord Eyes Cervical lymph nodes
+NBB,derivative,consent,I give permission to share the neuropathological findings with my next-of-kin
+NBB,signer,consent,I hereby declare to be aware of the donor’s decision to register as a brain donor at the Netherlands Brain Bank (NBB).

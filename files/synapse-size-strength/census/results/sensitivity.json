@@ -1,0 +1,110 @@
+{
+ "primary (column 6 of the table = PSD area, by the header order)": {
+  "source": "Zito et al. 2009, Table S1",
+  "n_pairs": 9,
+  "pairs_psd_um2_current_norm": [
+   [
+    0.01,
+    2.07
+   ],
+   [
+    0.05,
+    0.64
+   ],
+   [
+    0.04,
+    0.78
+   ],
+   [
+    0.03,
+    0.46
+   ],
+   [
+    0.03,
+    1.17
+   ],
+   [
+    0.02,
+    0.46
+   ],
+   [
+    0.06,
+    0.94
+   ],
+   [
+    0.01,
+    0.79
+   ],
+   [
+    0.02,
+    0.69
+   ]
+  ],
+  "spearman_psd_current": -0.153,
+  "linear_loo": {
+   "n_nonpositive_predictions": 0,
+   "sigma_log_error": 0.6961,
+   "n_used": 9
+  },
+  "loglog_loo": {
+   "sigma_log_error": 0.6039
+  }
+ },
+ "alternative reading (column 5 = PSD area; the reader's header line is ambiguous)": {
+  "source": "Zito et al. 2009, Table S1",
+  "n_pairs": 9,
+  "pairs_psd_um2_current_norm": [
+   [
+    0.53,
+    2.07
+   ],
+   [
+    0.19,
+    0.64
+   ],
+   [
+    0.07,
+    0.78
+   ],
+   [
+    0.36,
+    0.46
+   ],
+   [
+    0.2,
+    1.17
+   ],
+   [
+    0.18,
+    0.46
+   ],
+   [
+    0.12,
+    0.94
+   ],
+   [
+    0.18,
+    0.79
+   ],
+   [
+    0.13,
+    0.69
+   ]
+  ],
+  "spearman_psd_current": 0.113,
+  "linear_loo": {
+   "n_nonpositive_predictions": 0,
+   "sigma_log_error": 0.8167,
+   "n_used": 9
+  },
+  "loglog_loo": {
+   "sigma_log_error": 0.6853
+  }
+ },
+ "holler_sigma_for_comparison": 0.7132,
+ "caveats": [
+  "PSD areas are printed with two decimals (0.01-0.06 \u00b5m\u00b2): rounding is a large part of their spread",
+  "currents are normalized within each of two cells",
+  "new and persistent spines in organotypic slice culture; uncaging current, not a synaptic response"
+ ]
+}

@@ -1,0 +1,10 @@
+URL: https://www.theverge.com/2019/2/27/18241492/brain-map-supercomputer-mouse-national-lab-chicago-theta
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+Feb 27, 2019, 8:54 PM UTC
+[...]
+A complete connectome is rare; there was one in the late 1980s, of the worm C. elegans, for example. The next complete brain will likely be the fruit fly, a science warhorse; the FlyEM project at Janelia Research Campus aims to have a full connectome of about 1/3 of the fruit fly brain published within a year, Stephen Plaza, project scientist, says by phone.
+
+Kasthuri expects to have his mouse brain finished within five years of the fly’s
+
+Roughly 30 years separate the full connectome of the C. elegans worm from the fruit fly brain; in comparison, Kasthuri expects to have his mouse brain finished within five years of the fly’s, funding pending, of course. The final goal is audacious, even compared to the mouseshot: a full connectome of the human brain. That effort will take more time, and an even larger, more powerful supercomputer, Aurora 21, which is currently being built at Argonne.

@@ -1,0 +1,11 @@
+row,dataset,measure,gate_passed,n_pairs,n_clusters,r,r_ci,I_G,I_G_ci,I_G_null_mean,I_G_corrected,p_perm,distinguishable_from_zero,I_history_model,r_meas_corrected,I_G_meas_corrected,KSG,KSG_null_mean,KSG_corrected,KSG_p_perm
+R1,"Bartol 2015, rat CA1","spine head volume, ten pairs a-j",True,10,10,0.8060,0.3536–0.9881,0.7565,0.0964–2.7034,0.0883,0.6682,0.0030,True,1.1829,0.8066,0.7587,,,,
+R1b,"Bartol 2015, rat CA1","spine head volume, nine pairs (a-j without sy048PM/sy131P) [A1, post hoc]",True,9,9,0.9658,0.7533–0.9917,1.9484,0.6046–2.9570,0.1213,1.8271,0.0005,True,2.4359,,,,,,
+R1a,"Bartol 2015, rat CA1","spine head volume, 13 pairs (a-j + triplet k-m)",True,13,11,0.4287,-0.1741–0.9793,0.1465,0.0000–2.3058,0.0656,0.0809,0.0710,False,0.4038,,,,,,
+R2,"Bartol 2015, rat CA1","control: same axon, different dendrite",True,128,75,-0.0594,-0.2278–0.0783,0.0025,0.0000–0.0044,0.0057,-0.0032,0.7411,False,,,,,,,
+R3,"Dorkenwald 2022, mouse V1 L2/3","spine head volume, 160 dual connections",True,160,160,0.4176,0.2809–0.5368,0.1382,0.0593–0.2452,0.0045,0.1337,0.0005,True,0.3900,,,0.1358,0.0050,0.1309,0.0619
+R3a,"Dorkenwald 2022, mouse V1 L2/3","cleft size, 160 dual connections",True,160,160,0.3530,0.2031–0.4935,0.0960,0.0304–0.2013,0.0046,0.0915,0.0005,True,0.3141,,,,,,
+R3b,"Dorkenwald 2022, mouse V1 L2/3","spine head volume, all 189 connections with >=2 synapses",True,270,189,0.3557,0.2246–0.4830,0.0976,0.0373–0.1916,0.0027,0.0949,0.0005,True,0.3171,,,,,,
+R4,"Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)","PSD size, 124 pairs in 85 groups",True,124,85,0.2640,0.0516–0.4163,0.0521,0.0019–0.1373,0.0060,0.0461,0.0015,True,0.2211,,,0.0607,-0.0023,0.0630,0.2056
+R4a,"Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)","spine volume, 124 pairs in 85 groups",True,124,85,0.4077,0.2439–0.5429,0.1311,0.0442–0.2519,0.0055,0.1256,0.0005,True,0.3778,,,,,,
+R4b,"Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)","PSD size, 72 groups that are exact pairs",True,72,72,0.2109,-0.0361–0.4502,0.0328,0.0000–0.1634,0.0094,0.0234,0.0200,False,0.1709,,,,,,

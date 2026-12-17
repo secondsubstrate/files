@@ -1,0 +1,454 @@
+{
+ "2507.02264": {
+  "latest_version": "2507.02264v1",
+  "published": "2025-07-03T03:14:55Z",
+  "updated": "2025-07-03T03:14:55Z",
+  "title": "NLP4Neuro: Sequence-to-sequence learning for neural population decoding",
+  "authors": [
+   "Jacob J. Morra",
+   "Kaitlyn E. Fouke",
+   "Kexin Hang",
+   "Zichen He",
+   "Owen Traubert",
+   "Timothy W. Dunn",
+   "Eva A. Naumann"
+  ]
+ },
+ "2503.02618": {
+  "latest_version": "2503.02618v1",
+  "published": "2025-03-04T13:38:41Z",
+  "updated": "2025-03-04T13:38:41Z",
+  "title": "ZAPBench: A Benchmark for Whole-Brain Activity Prediction in Zebrafish",
+  "authors": [
+   "Jan-Matthis Lueckmann",
+   "Alexander Immer",
+   "Alex Bo-Yuan Chen",
+   "Peter H. Li",
+   "Mariela D. Petkova",
+   "Nirmala A. Iyer",
+   "Luuk Willem Hesselink",
+   "Aparna Dev",
+   "Gudrun Ihrke",
+   "Woohyun Park",
+   "Alyson Petruncio",
+   "Aubrey Weigel",
+   "Wyatt Korff",
+   "Florian Engert",
+   "Jeff W. Lichtman",
+   "Misha B. Ahrens",
+   "Michał Januszewski",
+   "Viren Jain"
+  ]
+ },
+ "2604.19341": {
+  "latest_version": "2604.19341v2",
+  "published": "2026-04-21T11:24:09Z",
+  "updated": "2026-07-27T20:57:29Z",
+  "title": "Structured Scaling of AI Discovery Across Diverse Scientific Domains",
+  "authors": [
+   "Haotian Ye",
+   "Haowei Lin",
+   "Jingyi Tang",
+   "Yizhen Luo",
+   "Rahul Thapa",
+   "Caiyin Yang",
+   "Chang Su",
+   "Rui Yang",
+   "Ruihua Liu",
+   "Rundao Li",
+   "Zeyu Li",
+   "Pengwei Sun",
+   "Chong Gao",
+   "Dachao Ding",
+   "Guangrong He",
+   "Miaolei Zhang",
+   "Lina Sun",
+   "Wenyang Wang",
+   "Yuchen Zhong",
+   "Zhuohao Shen",
+   "Puheng Li",
+   "Pan Lu",
+   "Bianxiao Cui",
+   "Di He",
+   "Jianzhu Ma",
+   "Junfeng Li",
+   "Hexi Baoyin",
+   "Yejin Choi",
+   "Stefano Ermon",
+   "Xiaowen Chu",
+   "Tongyang Li",
+   "Yuzhi Xu",
+   "James Zou"
+  ]
+ },
+ "2610.35817": {
+  "latest_version": "2610.35817v3",
+  "published": "2026-10-26T17:44:34Z",
+  "updated": "2026-11-03T18:36:32Z",
+  "title": "Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics",
+  "authors": [
+   "Benjamin Pikus",
+   "Daniel Saunders",
+   "Mircea Mironenco",
+   "Salman Mohammadi",
+   "Mathew Mathew",
+   "Sirou Zhu",
+   "Divya Makkar",
+   "Xuhua Huang",
+   "Qinbo Li",
+   "Supreeth Narasimhaswamy",
+   "Siyuan Cen",
+   "Dejia Xu",
+   "Shyamal Buch",
+   "Thomas Neff"
+  ]
+ },
+ "2612.10921": {
+  "latest_version": "2612.10921v1",
+  "published": "2026-12-07T12:13:39Z",
+  "updated": "2026-12-07T12:13:39Z",
+  "title": "Mind the Gap: Isolating, Assessing and Improving Cross-Variate In-Context Learning for Multivariate Time-Series Foundation Models",
+  "authors": [
+   "Xiaokun Zhu",
+   "Felix Loth",
+   "Jens U. Brandt",
+   "Noah C. Pütz",
+   "Marc Hilbert",
+   "Fabien Despinoy",
+   "Rahaf Aljundi"
+  ]
+ },
+ "2602.04492": {
+  "latest_version": "2602.04492v1",
+  "published": "2026-02-04T12:33:29Z",
+  "updated": "2026-02-04T12:33:29Z",
+  "title": "Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish",
+  "authors": [
+   "Jan-Matthis Lueckmann",
+   "Viren Jain",
+   "Michał Januszewski"
+  ]
+ },
+ "2601.16175": {
+  "latest_version": "2601.16175v2",
+  "published": "2026-01-22T18:24:00Z",
+  "updated": "2026-02-05T18:03:03Z",
+  "title": "Learning to Discover at Test Time",
+  "authors": [
+   "Mert Yuksekgonul",
+   "Daniel Koceja",
+   "Xinhao Li",
+   "Federico Bianchi",
+   "Jed McCaleb",
+   "Xiaolong Wang",
+   "Jan Kautz",
+   "Yejin Choi",
+   "James Zou",
+   "Carlos Guestrin",
+   "Yu Sun"
+  ]
+ },
+ "2503.00073": {
+  "latest_version": "2503.00073v1",
+  "published": "2025-02-27T17:54:56Z",
+  "updated": "2025-02-27T17:54:56Z",
+  "title": "Forecasting Whole-Brain Neuronal Activity from Volumetric Video",
+  "authors": [
+   "Alexander Immer",
+   "Jan-Matthis Lueckmann",
+   "Alex Bo-Yuan Chen",
+   "Peter H. Li",
+   "Mariela D. Petkova",
+   "Nirmala A. Iyer",
+   "Aparna Dev",
+   "Gudrun Ihrke",
+   "Woohyun Park",
+   "Alyson Petruncio",
+   "Aubrey Weigel",
+   "Wyatt Korff",
+   "Florian Engert",
+   "Jeff W. Lichtman",
+   "Misha B. Ahrens",
+   "Viren Jain",
+   "Michał Januszewski"
+  ]
+ },
+ "2603.25713": {
+  "latest_version": "2603.25713v1",
+  "published": "2026-03-26T17:54:38Z",
+  "updated": "2026-03-26T17:54:38Z",
+  "title": "Compiling molecular ultrastructure into neural dynamics",
+  "authors": [
+   "Konrad P. Kording",
+   "Anton Arkhipov",
+   "Davy Deng",
+   "Sean Escola",
+   "Seth G. N. Grant",
+   "Gal Haspel",
+   "Michał Januszewski",
+   "Narayanan Kasthuri",
+   "Nina Khera",
+   "Richie E. Kohman",
+   "Grace Lindsay",
+   "Jeantine Lunshof",
+   "Adam Marblestone",
+   "David A. Markowitz",
+   "Jordan Matelsky",
+   "Brett Mensh",
+   "Patrick Mineault",
+   "Andrew Payne",
+   "Joanne Peng",
+   "Xaq Pitkow",
+   "Philip Shiu",
+   "Gregor Schuhknecht",
+   "Sven Truckenbrodt",
+   "Joshua T. Vogelstein",
+   "Edward S. Boyden"
+  ]
+ },
+ "2509.21671": {
+  "latest_version": "2509.21671v2",
+  "published": "2025-09-25T22:38:53Z",
+  "updated": "2026-05-10T21:37:42Z",
+  "title": "Neuroprobe: Evaluating Intracranial Brain Responses to Naturalistic Stimuli",
+  "authors": [
+   "Andrii Zahorodnii",
+   "Christopher Wang",
+   "Geeling Chau",
+   "Bennett Stankovits",
+   "Charikleia Moraitaki",
+   "Eli Gross",
+   "Alexander Brady",
+   "Andrei Barbu",
+   "Boris Katz",
+   "Ila R Fiete"
+  ]
+ },
+ "2509.06503": {
+  "latest_version": "2509.06503v3",
+  "published": "2025-09-08T10:08:36Z",
+  "updated": "2026-05-21T01:47:23Z",
+  "title": "An AI system to help scientists write expert-level empirical software",
+  "authors": [
+   "Eser Aygün",
+   "Anastasiya Belyaeva",
+   "Gheorghe Comanici",
+   "Marc Coram",
+   "Hao Cui",
+   "Jake Garrison",
+   "Renee Johnston Anton Kast",
+   "Cory Y. McLean",
+   "Peter Norgaard",
+   "Zahra Shamsi",
+   "David Smalling",
+   "James Thompson",
+   "Subhashini Venugopalan",
+   "Brian P. Williams",
+   "Chujun He",
+   "Sarah Martinson",
+   "Martyna Plomecka",
+   "Lai Wei",
+   "Yuchen Zhou",
+   "Qian-Ze Zhu",
+   "Matthew Abraham",
+   "Erica Brand",
+   "Anna Bulanova",
+   "Jeffrey A. Cardille",
+   "Chris Co",
+   "Scott Ellsworth",
+   "Grace Joseph",
+   "Malcolm Kane",
+   "Ryan Krueger",
+   "Johan Kartiwa",
+   "Dan Liebling",
+   "Jan-Matthis Lueckmann",
+   "Paul Raccuglia",
+   " Xuefei",
+   " Wang",
+   "Katherine Chou",
+   "James Manyika",
+   "Yossi Matias",
+   "John C. Platt",
+   "Lizzie Dorfman",
+   "Shibl Mourad",
+   "Michael P. Brenner"
+  ]
+ },
+ "2602.07040": {
+  "latest_version": "2602.07040v1",
+  "published": "2026-02-03T19:01:23Z",
+  "updated": "2026-02-03T19:01:23Z",
+  "title": "Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods",
+  "authors": [
+   "Emmett Bicker"
+  ]
+ },
+ "2510.18037": {
+  "latest_version": "2510.18037v2",
+  "published": "2025-10-20T19:19:29Z",
+  "updated": "2025-10-22T02:18:38Z",
+  "title": "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity",
+  "authors": [
+   "Ziyu Lu",
+   "Anna J. Li",
+   "Alexander E. Ladd",
+   "Pascha Matveev",
+   "Aditya Deole",
+   "Eric Shea-Brown",
+   "J. Nathan Kutz",
+   "Nicholas A. Steinmetz"
+  ]
+ },
+ "2511.06309": {
+  "latest_version": "2511.06309v2",
+  "published": "2025-11-09T10:13:00Z",
+  "updated": "2025-12-01T17:00:00Z",
+  "title": "The Station: An Open-World Environment for AI-Driven Discovery",
+  "authors": [
+   "Stephen Chung",
+   "Wenyu Du"
+  ]
+ },
+ "2506.14957": {
+  "latest_version": "2506.14957v2",
+  "published": "2025-06-17T20:15:04Z",
+  "updated": "2025-10-24T00:01:29Z",
+  "title": "POCO: Scalable Neural Forecasting through Population Conditioning",
+  "authors": [
+   "Yu Duan",
+   "Hamza Tahir Chaudhry",
+   "Misha B. Ahrens",
+   "Christopher D Harvey",
+   "Matthew G Perich",
+   "Karl Deisseroth",
+   "Kanaka Rajan"
+  ]
+ },
+ "2604.11178": {
+  "latest_version": "2604.11178v1",
+  "published": "2026-04-13T08:40:15Z",
+  "updated": "2026-04-13T08:40:15Z",
+  "title": "Probabilistic Prediction of Neural Dynamics via Autoregressive Flow Matching",
+  "authors": [
+   "Nicole Rogalla",
+   "Yuzhen Qin",
+   "Mario Senden",
+   "Ahmed El-Gazzar",
+   "Marcel van Gerven"
+  ]
+ },
+ "2610.08927": {
+  "latest_version": "2610.08927v1",
+  "published": "2026-10-06T18:00:39Z",
+  "updated": "2026-10-06T18:00:39Z",
+  "title": "Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station",
+  "authors": [
+   "Wenyu Du",
+   "Stephen Chung"
+  ]
+ },
+ "2604.23903": {
+  "latest_version": "2604.23903v2",
+  "published": "2026-04-26T22:26:28Z",
+  "updated": "2026-10-18T07:53:56Z",
+  "title": "Integrative neurocybernetic modeling in the era of large-scale neuroscience",
+  "authors": [
+   "Il Memming Park",
+   "Gonzalo G. de Polavieja",
+   "Ayesha Vermani",
+   "Juan Álvaro Gallego",
+   "Kathleen Esfahany",
+   "Shreya Saxena",
+   "Guillaume Hennequin",
+   "Michael Orger",
+   "Auke Ijspeert",
+   "Matthew Dowling",
+   "Daniel McNamee",
+   "Srinivas C. Turaga",
+   "Zachary Mainen",
+   "Alfonso Renart",
+   "Joseph J. Paton"
+  ]
+ },
+ "2611.40960": {
+  "latest_version": "2611.40960v1",
+  "published": "2026-11-30T11:39:50Z",
+  "updated": "2026-11-30T11:39:50Z",
+  "title": "LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting",
+  "authors": [
+   "Shusen Ma",
+   "Xudong Zuo",
+   "Yangchun Xie",
+   "Yun-Bo Zhao"
+  ]
+ },
+ "2612.07814": {
+  "latest_version": "2612.07814v2",
+  "published": "2026-12-04T17:00:55Z",
+  "updated": "2026-12-07T05:38:07Z",
+  "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+  "authors": [
+   "Xiangyi Li",
+   "Bingran You",
+   "Bo Liu",
+   "Wenjun Ke",
+   "Shuyi Wang",
+   "Felix Schwarzfischer",
+   "Ria Rosenauer",
+   "Min Chen",
+   "Carrie Chen",
+   "Patrick Butler",
+   "Binxu Li",
+   "Wenbo Chen",
+   "Hanchung Lee"
+  ]
+ },
+ "2602.13325": {
+  "latest_version": "2602.13325v1",
+  "published": "2026-02-11T01:59:27Z",
+  "updated": "2026-02-11T01:59:27Z",
+  "title": "Graph neural networks uncover structure and functions underlying the activity of simulated neural assemblies",
+  "authors": [
+   "Cédric Allier",
+   "Larissa Heinrich",
+   "Magdalena Schneider",
+   "Stephan Saalfeld"
+  ]
+ },
+ "2510.27366": {
+  "latest_version": "2510.27366v1",
+  "published": "2025-10-31T10:56:07Z",
+  "updated": "2025-10-31T10:56:07Z",
+  "title": "A Sensing Whole Brain Zebrafish Foundation Model for Neuron Dynamics and Behavior",
+  "authors": [
+   "Sam Fatehmanesh Vegas",
+   "Matt Thomson",
+   "James Gornet",
+   "David Prober"
+  ]
+ },
+ "2611.10617": {
+  "latest_version": "2611.10617v1",
+  "published": "2026-11-07T09:40:50Z",
+  "updated": "2026-11-07T09:40:50Z",
+  "title": "NeuroHorizon: Long-Horizon Forecasting of Neural Population Activity with Hierarchical Memory",
+  "authors": [
+   "Peng Jiang",
+   "Xiaoxuan Jia"
+  ]
+ },
+ "2611.12184": {
+  "latest_version": "2611.12184v1",
+  "published": "2026-11-09T10:36:38Z",
+  "updated": "2026-11-09T10:36:38Z",
+  "title": "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists",
+  "authors": [
+   "Guowei Xu",
+   "Jiaru Zou",
+   "Mete Erdogan",
+   "Haotian Ye",
+   "Pan Lu",
+   "James Zou"
+  ]
+ }
+}

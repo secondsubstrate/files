@@ -1,0 +1,5 @@
+verdict,count,count_every_due_passage_including_variants
+met,5,5
+met early,0,0
+met late,4,5
+not met,4,7

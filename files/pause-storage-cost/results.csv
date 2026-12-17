@@ -1,0 +1,21 @@
+id,kind,volume_tb_low,volume_tb_high,our_assumption_usd_per_year_low,our_assumption_usd_per_year_high
+S1,memory content,10,100,119,1.19e+03
+S2a,model state (RAM),3e-05,3e-05,0.000356,0.000356
+S2b,model state (RAM),50,50,594,594
+S2c,model state (RAM),8e+03,8e+03,9.5e+04,9.5e+04
+S2d,model state (RAM),1e+04,1e+04,1.19e+05,1.19e+05
+S2e,model state (RAM),1e+06,1e+06,1.19e+07,1.19e+07
+S2f,model state (RAM),1e+07,1e+07,1.19e+08,1.19e+08
+S2g,model state (RAM),1e+08,1e+08,1.19e+09,1.19e+09
+S2h,model state (RAM) / compressed scan,1e+09,1e+09,1.19e+10,1.19e+10
+S2i,model state (RAM),3.1e+14,3.1e+14,3.68e+15,3.68e+15
+S3a,structured connectome,2e+03,2e+03,2.38e+04,2.38e+04
+S3b,model state (RAM),1e+03,5e+03,1.19e+04,5.94e+04
+S3c,compressed scan,1e+07,1e+07,1.19e+08,1.19e+08
+S4a,model state (RAM),1e+03,3e+03,1.19e+04,3.56e+04
+S4b,raw scan,1e+09,1.4e+09,1.19e+10,1.66e+10
+S4c,raw scan,2e+09,2.8e+09,2.38e+10,3.33e+10
+S4d,compressed scan,1e+03,1e+08,1.19e+04,1.19e+09
+S5,full state of an AI system,,,,
+S6,raw scan,2.06e+08,2.06e+08,2.44e+09,2.44e+09
+S7,archive copy (scenario),,,,

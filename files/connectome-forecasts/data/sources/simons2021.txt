@@ -1,0 +1,8 @@
+URL: https://www.simonsfoundation.org/2021/03/22/the-connected-connectome-part-2-beyond-the-fly/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+Written by Sara Reardon March 22, 2021
+[...]
+But even if the mouse connectome project is funded, Ngai estimates it will take at least five years before technology catches up enough to allow scientists to actually start constructing the map. With current technology, he says, “I think we could grind through a whole mouse brain in some way, shape or form, but it would probably take us a decade or two.”
+[...]
+Behind all these discussions looms the intimidating next step: a human connectome. Given that the human brain is around 2,000 times the size of the mouse brain, the data contained in its wiring would number in the zettabytes. That’s approximately the amount of data generated in the world per year. “With EM, don’t hold your breath,” Reid says. “It’ll be several decades because it’s immense.”

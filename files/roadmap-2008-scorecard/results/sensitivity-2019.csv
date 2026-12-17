@@ -1,0 +1,7 @@
+reading,per_1M_end_2019,system_2019,shortfall_factor_2019,per_1M_dec_2026,system_2026,shortfall_factor_2026
+"FP64 HPL, whole system, 2008 USD",8.67e+14,Summit,1.15e+03,3.58e+15,El Capitan (re-measured),279
+"FP64 HPL, whole system, nominal USD",7.43e+14,Summit,1.35e+03,3.02e+15,El Capitan (re-measured),332
+"FP64 peak, GPU chip only, 2008 USD",5.88e+15,AMD Radeon VII,170,7.71e+15,AMD Instinct MI300X,130
+"FP32 peak, GPU chip only, 2008 USD",2.34e+16,AMD Radeon VII,42.7,8.36e+16,AMD Radeon RX 7900 XTX,12
+"16-bit tensor peak, GPU chip only, 2008 USD",1.33e+17,NVIDIA GeForce RTX 2080 Ti 11GB,7.53,2.81e+17,NVIDIA GeForce RTX 4090,3.56
+"8-bit peak, chip only, 2008 USD",,none,,2.75e+17,AMD Instinct MI350X,3.63

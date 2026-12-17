@@ -1,0 +1,14 @@
+row,what,n,estimate,ci_low,ci_high,p_perm,extra
+B1-state,"B1: our mixture on all synapses of the file: I(S1;S2) bias-corrected, bits",160,0.0624,0.0105,0.1444,0.0005,"phi 0.309; counts {'SS': 85, 'LL': 27, 'SL': 48}"
+B1-share,B1: our mixture on all synapses of the file: share of I_G(R3),160,0.4518,0.1117,0.9531,,I_total 0.1382
+B1-analog,"B1: our mixture on all synapses of the file: analog residual, same-state pairs, I_G bits",112,0.0012,0.0000,0.0402,0.3383,"r 0.0412 [-0.1664, 0.2329]; KSG -0.0297 p 0.6128"
+B1a-state,"B1a: threshold and means from Dorkenwald Table 3: I(S1;S2) bias-corrected, bits",160,0.1390,0.0581,0.2463,0.0005,"phi 0.442; counts {'SS': 74, 'LL': 43, 'SL': 43}"
+B1a-share,B1a: threshold and means from Dorkenwald Table 3: share of I_G(R3),160,1.0052,0.5617,1.7551,,I_total 0.1382
+B1a-analog,"B1a: threshold and means from Dorkenwald Table 3: analog residual, same-state pairs, I_G bits",117,0.0032,0.0000,0.0451,0.1609,"r 0.0661 [-0.1280, 0.2462]"
+B1b,latent-state information from Dorkenwald Table 3 (arithmetic),160,0.3126,,,,
+R4c,"PSD size, control: same axon, different dendrite",64,0.0049,0.0000,0.0049,0.7306,"r -0.0826 [-0.3241, 0.0827]; clusters 11; KSG -0.0474 p 0.6507"
+R4cv,"spine volume, control: same axon, different dendrite",64,0.0074,0.0000,0.0940,0.2109,"r 0.1009 [-0.3268, 0.3496]; clusters 11"
+R4d,"PSD size, control: different axon, same dendrite",1751,0.0001,0.0000,0.0002,0.4623,"r -0.0110 [-0.0428, 0.0161]; clusters 15; KSG -0.1047 p 1.0000"
+R4dv,"spine volume, control: different axon, same dendrite",1751,0.0024,0.0000,0.0322,0.0050,"r 0.0580 [-0.0360, 0.2091]; clusters 15"
+B3-psd,"Bartol formula, Kasthuri twins, R=60: bits",124,3.1693,3.0307,3.5354,,median CV 0.2839; random CV 0.3333 -> 2.986 bits; the twins are closer than random pairs
+B3-spine_volume,"Bartol formula, Kasthuri twins, R=60: bits",124,3.4261,3.0980,3.7129,,median CV 0.2283; random CV 0.3144 -> 3.052 bits; the twins are closer than random pairs

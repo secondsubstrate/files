@@ -1,0 +1,8 @@
+work,quantity,convention,H,reported,mean_baseline,stimulus_baseline,last_value_ours,unet_benchmark_paper,best_trace_model_benchmark_paper,best_trace_mae,reported_pct_below_better_naive,reported_pct_below_unet
+The Station,"Station model, average over 32 steps",K4,32,0.026370,0.031885,0.029832,0.034765,0.027546,tsmixer,0.028130,11.605461,4.269076
+The Station,"ERA (LLM-TS) rerun by the Station authors, average over 32 steps",K4,32,0.026620,0.031885,0.029832,0.034765,0.027546,tsmixer,0.028130,10.767439,3.361502
+SimpleTES,"SimpleTES, H = 1",K3,1,0.016500,0.020312,0.030679,0.022958,0.018199,tide,0.019210,18.767127,9.336397
+SimpleTES,"SimpleTES, H = 4",K3,4,0.021100,0.022289,0.030683,0.024777,0.020337,tide,0.021113,5.332851,-3.751705
+SimpleTES,"SimpleTES, H = 8",K3,8,0.023000,0.024382,0.030700,0.027011,0.022172,tide,0.022894,5.669751,-3.735457
+SimpleTES,"SimpleTES, H = 16",K3,16,0.025100,0.027436,0.030733,0.030186,0.024398,tide,0.025207,8.514737,-2.875436
+SimpleTES,"SimpleTES, H = 32",K3,32,0.025900,0.031576,0.030763,0.034430,0.026904,tide,0.027856,15.807635,3.731147

@@ -1,0 +1,9 @@
+quantity,value,source,note
+human_brain_neurons,8.6e+10,https://doi.org/10.1002/cne.21974,Azevedo et al. 2009: 86.1 +/- 8.1 billion neurons in four adult male brains
+mouse_brain_neurons,7e+07,https://medicine.yale.edu/news-article/need-for-speed-yale-researcher-uses-technology-to-scale-brain-mapping,about 70 million (as on our /milestones/ page)
+human_cortex_neurons_modha2009,2e+10,https://doi.org/10.1145/1654059.1654124,"Ananthanarayanan et al. 2009, Table 1 (human: 200 x 10^8 neurons)"
+human_cortex_synapses_modha2009,2e+14,https://doi.org/10.1145/1654059.1654124,"Ananthanarayanan et al. 2009, Table 1 (human: 200 x 10^12 synapses)"
+human_brain_synapses_diesmann2013,1.04e+15,https://www.riken.jp/en/news_pubs/research_news/pr/2013/20130802_1/,"10.4 trillion synapses called 1% of the human brain's network, x 100"
+first_exaflop_machine,1.102e+18,https://top500.org/lists/top500/list/2022/06/,"Frontier, TOP500 June 2022, Rmax 1.102 EFlop/s (first list with an exaflop machine)"
+rat_cortex_neurons,5.52e+07,https://doi.org/10.1145/1654059.1654124,"Ananthanarayanan et al. 2009, endnote 1: the rat cortex has 55.2 x 10^6 neurons"
+top_machine_2019,1.486e+17,https://top500.org/lists/top500/list/2019/11/,"Summit, TOP500 November 2019, Rmax 148.6 PFlop/s"

@@ -1,0 +1,6 @@
+URL: https://grants.nih.gov/grants/guide/rfa-files/RFA-NS-22-048.html
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+This FOA is one of three companion FOAs initiating the BRAIN CONNECTS Network, a coordinated effort aimed at developing the research capacity and technical capabilities to generate wiring diagrams that can span entire brains across multiple scales. The initiating FOAs represent the first phase of an anticipated 10-year program. The overarching objective of the first five years is to develop these capabilities through innovation and iterative engineering of the required technologies, including tissue processing and sample handling, data acquisition, data analysis, dissemination, and application to fundamental questions of nervous system function. The FOAs will support multiple approaches for imaging and reconstructing brain connectivity, which are expected to be complementary to one another, with different technologies suited for different types of research questions and use-cases.
+[...]
+In all cases, the expectation is that technologies and approaches will be sufficiently scalable to enable brain-wide connectivity mapping in a subsequent five-year follow-on period, if not earlier.

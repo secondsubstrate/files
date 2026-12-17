@@ -1,0 +1,44 @@
+id,included,work_id,class,date,reason
+C01,yes,C01,forum post,2026-09-05,Argument that emulation work feeds AI capabilities through partial emulations (priority 1).
+C02,yes,C02,forum post,2026-04-28,Argument that emulation arrives too late to matter and adds almost nothing to AI progress (priority 1).
+C03,yes,C03,other web,2022-09-24,"Lists considerations on both sides, after Bostrom 2014, ch. 14."
+C04,yes,C04,other web,,Short page with arguments on both sides. Undated; read as accessed 2026-12-07.
+C05,yes,C05,report,2019-04-15,Workshop summary; poses the question and gives short arguments each way.
+C06,yes,C06,preprint,2024-11-27 (arXiv v1; other index shows 2025-04-04),Roadmap with a section on detailed brain simulation as a safety path.
+C07,no,,,2020-06-02,"(b) The text argues that brains are hard to understand and does not itself connect this to AI risk; that link is made in H01, C08 and C32, which are included."
+C08,yes,C08,forum post,2023-04-30,Argument that connectomics helps safety more than capabilities; also states the understanding-first objection.
+C09,yes,C09,peer-reviewed,2018-01-04,Peer-reviewed argument that emulation first is safer; names the neuromorphic objection.
+C10,yes,C10,report,2013-02-20 (as indexed),Report of the 2011 workshop: the uploads-first argument (Shulman and Salamon) and the group estimate against accelerating.
+C11,yes,C11,report,2023-12-20,Workshop report: differential development argument and the capability concern.
+C12,no,,,2026-12-05,"(b) Encyclopedia summary of others' arguments; not an argument of its own (and the subject of a separate task, Q-061)."
+C13,yes,C13,other web,2026-03-31,Argues emulation would reduce risk but is too slow.
+C14,yes,C14,forum post,2016-08-17,Uploads-first scenario; states both the human-values argument and the neuromorphic objection.
+C15,no,,,,(b) Economic consequences of uploads; no argument on AI risk.
+C16,no,,,2025-08,(b) Expert survey on digital minds; emulation appears only in participants' listed considerations.
+C17,yes,C17,other web,,Argument that modelling brain parts yields AGI insights first. Undated; read as accessed 2026-12-07.
+C18,no,,,2026-03-19,(b) About restraining AI development; emulation mentioned in passing.
+C19,yes,C19,forum post,2010-03-01,Early statement of the case for emulation as a safer path than Friendly AI.
+C20,yes,C20,forum post,2024-04-06,Short argument that emulation helps alignment only if AI slows.
+C21,no,,,2023-09-29,(b) One-line premises about feasibility; no argument on the question.
+C22,yes,C22,forum post,2023-11-14,Dialogue on an uploading plan; states the safety case and the shared-tech-tree concern.
+C23,yes,C23,forum post,2025-03-11,Emulation as enhanced human labour for safety.
+C24,no,,,2022-01-26,"(b) About brain-like AGI, not emulation work; the relevant argument is in C08, C32, H01."
+C25,yes,C25,forum post,2022-06-10,Argument that digital people lower AI risk; lists the counter-argument.
+C26,no,,,2020-02-13,"(a) The EA Forum answered HTTP 429; from the search snippet, a passing remark."
+C27,no,,,2018,(b) Literature review that cites Eth 2017 (C09) without an argument of its own.
+C28,no,,,2024,(b) One-sentence mention citing the Foresight report (C11).
+C29,no,,,2025-10-17,(b) Technical report; no argument on AI risk. Used as a source for checking.
+C30,no,,,2025-10-16,"(a) HTTP 404; from the abstract, about welfare versus alignment, not this question."
+C31,no,,,2022-08-10,"(a) PhilArchive answered HTTP 403; from the abstract, a feasibility argument."
+C32,yes,C32,forum post,2023-11-04,"Argument that uploading without reverse-engineering is unlikely, so brain-like AGI comes first."
+C33,no,,,2026-01-28,(b) Announcement of the SOBE report; no argument on the question.
+C34,no,,,2026-01-26,(b) Technical essay; no argument on AI risk. Used as a source for checking.
+C35,no,,,2026-02-28,(a) SSRN answered HTTP 403; abstract does not indicate an argument on the question.
+C36,no,,,2026-06-12,(b) Wiki entry that mentions the dispute in one sentence.
+C37,no,,,2026-06-10,"(a) HTTP 403; connectomics review, no AI-risk argument in the snippets."
+C38,no,,,2026-11-28,(b) Off topic (no mention of emulation).
+H01,yes,H01,forum post,2021-08-23,Koene quotation and the inference to AGI-before-emulation.
+H02,no,,,2014,"(a) Not accessible without payment. Its argument enters the table through C03, C04, C09 and C10, which restate it; where a premise says what Bostrom argues, the verdict is no_source."
+H03,no,,,2011,(a) Paper not found; known through the summary in C10.
+O01,no,,,2013,(b) Forecasts bottlenecks to emulation; no argument on AI risk in title or abstract.
+O02,no,,,2012,"(a)/(b) Book chapter, not open; feasibility only by its abstract."

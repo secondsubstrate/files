@@ -1,0 +1,7 @@
+URL: https://www.nature.com/articles/nrn3169
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; abstract)
+---
+- Opinion
+- Published: 22 February 2012
+Nature Reviews Neuroscience volume 13, pages 351–358 (2012) Cite this article
+High-resolution, comprehensive structural information is often the final arbiter between competing mechanistic models of biological processes, and can serve as inspiration for new hypotheses. In molecular biology, definitive structural data at atomic resolution are available for many macromolecules; however, information about the structure of the brain is much less complete, both in scope and resolution. Several technical developments over the past decade, such as serial block-face electron microscopy and trans-synaptic viral tracing, have made the structural biology of neural circuits conceivable: we may be able to obtain the structural information needed to reconstruct the network of cellular connections for large parts of, or even an entire, mouse brain within a decade or so. Given that the brain's algorithms are ultimately encoded by this network, knowing where all of these connections are should, at the very least, provide the data needed to distinguish between models of neural computation.

@@ -1,0 +1,13 @@
+id,author,kind,made,deadline,target,verdict,met_by,met_on,delay_years,verdict_grace_1y,deadline_alt,verdict_deadline_alt
+DENK12,"Winfried Denk, Kevin Briggman, Moritz Helmstaedter",forecast,2012-02-22,2022-02-22,mouse_brain image,not reached,,,,not reached,,
+BRAIN14,NIH BRAIN Working Group (Advisory Committee to the NIH Director),goal,2014-06-05,2020-09-30,zebrafish_brain connectome,late,FFW_ABS,2026-07-09,5.77,late,2019-06-05,late
+MIC17,"Sebastian Seung (Princeton), on the IARPA MICrONS programme",goal,2017-09-11,2021-01-31,mouse_cortex_mm3 connectome (own project),not reached,,,,not reached,,
+SEUNG20,"Sebastian Seung (Princeton), NIH grant abstract",forecast,2020-08-19,2020-12-31,mouse_cortex_mm3 auto (own project),late,MICRONS,2021-07-29,0.57,on time,,
+RUBIN17,Gerald Rubin (HHMI Janelia),forecast,2017-11-03,2022-11-03,fly_brain connectome,late,FLYWIRE,2023-06-27,0.65,on time,,
+HHMI20a,"HHMI Janelia (FlyEM project), news release",forecast,2020-01-22,2022-12-31,fly_cns connectome (own project),late,MALECNS,2025-10-05,2.76,late,,
+HHMI20b,"HHMI Janelia (FlyEM project), news release",forecast,2020-01-22,2020-12-31,fly_cns image (own project),late,MCNS_IMG,2023-11-12,2.86,late,,
+WT23,"Wellcome Trust report (authors include G. Jefferis, M. Costa, P. Schlegel)",forecast,2023-06-21,2024-06-21,fly_brain+fly_vnc connectome,on time,FLYWIRE+MANC (earlier),2023-06-27,-0.99,on time,,
+JAN23a,"HHMI Janelia, news release",forecast,2023-06-06,2023-12-31,fly_brain connectome,on time,FLYWIRE,2023-06-27,-0.51,on time,,
+JAN23b,"HHMI Janelia, news release",forecast,2023-06-06,2023-12-31,fly_optic_lobe connectome (own project),on time,OL_ABS,2023-11-12,-0.13,on time,,
+ECK23,"Nils Eckstein, Alexander Bates and co-authors",forecast,2023-05-10,2024-05-10,fly_brain connectome,on time,FLYWIRE,2023-06-27,-0.87,on time,,
+WT23b,"Wellcome Trust report (authors include G. Jefferis, M. Costa, P. Schlegel)",forecast,2023-06-21,2023-12-31,fly_brain connectome (own project),on time,FLYWIRE,2023-06-27,-0.51,on time,,

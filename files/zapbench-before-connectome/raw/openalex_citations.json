@@ -1,0 +1,128 @@
+{
+ "seed_ids": [
+  "W4415335357",
+  "W4415080853"
+ ],
+ "citing": {
+  "https://openalex.org/W4414757142": [
+   "2026-05-19",
+   "https://doi.org/10.1038/s41586-026-10658-6",
+   "An AI system to help scientists write expert-level empirical software"
+  ],
+  "https://openalex.org/W7128470522": [
+   "2026-02-10",
+   "https://doi.org/10.64898/2026.02.07.704095",
+   "Whole-Brain Co-Mapping of Gene Expression and Neuronal Activity at Cellular Resolution in Behaving Zebrafish"
+  ],
+  "https://openalex.org/W7128491756": [
+   "2026-02-03",
+   "https://doi.org/10.48550/arxiv.2602.07040",
+   "Aster: Autonomous Scientific Discovery over 20x Faster Than Existing Methods"
+  ],
+  "https://openalex.org/W7157141112": [
+   "2026-04-26",
+   "https://doi.org/10.48550/arxiv.2604.23903",
+   "Integrative neurocybernetic modeling in the era of large-scale neuroscience"
+  ],
+  "https://openalex.org/W4404993825": [
+   "2024-11-27",
+   "https://doi.org/10.48550/arxiv.2411.18526",
+   "NeuroAI for AI Safety"
+  ],
+  "https://openalex.org/W7127912629": [
+   "2026-02-04",
+   "https://doi.org/10.48550/arxiv.2602.04492",
+   "Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish"
+  ],
+  "https://openalex.org/W7204274927": [
+   "2026-08-25",
+   "https://doi.org/10.64898/2026.08.21.745055",
+   "Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in Drosophil"
+  ],
+  "https://openalex.org/W7141620449": [
+   "2026-03-26",
+   "https://doi.org/10.48550/arxiv.2603.25713",
+   "Compiling molecular ultrastructure into neural dynamics"
+  ],
+  "https://openalex.org/W7154276995": [
+   "2026-04-13",
+   "https://doi.org/10.48550/arxiv.2604.11178",
+   "Probabilistic Prediction of Neural Dynamics via Autoregressive Flow Matching"
+  ],
+  "https://openalex.org/W4415080853": [
+   "2025-02-27",
+   "https://doi.org/10.48550/arxiv.2503.00073",
+   "Forecasting Whole-Brain Neuronal Activity from Volumetric Video"
+  ],
+  "https://openalex.org/W7105089591": [
+   "2025-11-09",
+   "https://doi.org/10.48550/arxiv.2511.06309",
+   "The Station: An Open-World Environment for AI-Driven Discovery"
+  ],
+  "https://openalex.org/W4414422418": [
+   "2025-01-01",
+   "https://doi.org/10.52202/085713-0798",
+   "POCO: Scalable Neural Forecasting through Population Conditioning"
+  ],
+  "https://openalex.org/W4412435174": [
+   "2025-07-15",
+   "https://doi.org/10.1101/2025.07.14.664689",
+   "Fishexplorer: A multimodal cellular atlas platform for neuronal circuit dissection in larval zebrafish"
+  ],
+  "https://openalex.org/W4415967284": [
+   "2025-10-20",
+   "https://doi.org/10.48550/arxiv.2510.18037",
+   "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity"
+  ],
+  "https://openalex.org/W7130119466": [
+   "2026-02-11",
+   "https://doi.org/10.48550/arxiv.2602.13325",
+   "Graph neural networks uncover structure and functions underlying the activity of simulated neural assemblies"
+  ],
+  "https://openalex.org/W7164164332": [
+   "2026-06-10",
+   "https://doi.org/10.1162/daed.a.977",
+   "From Pixels to Minds: Mapping & Understanding the Brain with AI"
+  ],
+  "https://openalex.org/W7216525719": [
+   "2026-10-01",
+   "https://doi.org/10.64898/2026.09.30.752102",
+   "An atlas of functional ensembles in the zebrafish hindbrain links structural and molecular features to behavio"
+  ],
+  "https://openalex.org/W7221618313": [
+   "2026-10-13",
+   "https://doi.org/10.64898/2026.10.11.758231",
+   "A foundation model for brain organoid network dynamics uncovers intrinsic computation and convergent disease p"
+  ],
+  "https://openalex.org/W7222083983": [
+   "2026-10-14",
+   "https://doi.org/10.64898/2026.10.07.757249",
+   "Nethobench: Forecasting design and conditioning shape the structural realism of generated neural dynamics"
+  ],
+  "https://openalex.org/W7222618747": [
+   "2026-10-16",
+   "https://doi.org/10.64898/2026.10.14.759119",
+   "Signatures of brain-wide functional maturation in larval zebrafish"
+  ],
+  "https://openalex.org/W7225692860": [
+   "2026-11-07",
+   "https://doi.org/10.48550/arxiv.2611.10617",
+   "NeuroHorizon: Long-Horizon Forecasting of Neural Population Activity with Hierarchical Memory"
+  ],
+  "https://openalex.org/W7225751752": [
+   "2026-11-09",
+   "https://doi.org/10.48550/arxiv.2611.12184",
+   "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists"
+  ],
+  "https://openalex.org/W4415335357": [
+   "2025-05-01",
+   "https://doi.org/10.48550/arxiv.2503.02618",
+   "ZAPBench: A Benchmark for Whole-Brain Activity Prediction in Zebrafish"
+  ],
+  "https://openalex.org/W4415923607": [
+   "2025-10-31",
+   "https://doi.org/10.48550/arxiv.2510.27366",
+   "A Sensing Whole Brain Zebrafish Foundation Model for Neuron Dynamics and Behavior"
+  ]
+ }
+}

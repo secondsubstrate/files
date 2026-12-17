@@ -1,0 +1,12 @@
+URL: https://www.nature.com/articles/s41592-022-01621-0
+Retrieved: 2026-12-07 (read through the Keenable fetcher (the site refuses direct download); passage as returned; abstract also from PubMed 36280717)
+---
+Svara F, Förster D, Kubo F, Januszewski M, et al. Automated synapse-level reconstruction of neural circuits in the larval zebrafish brain. Nature Methods 19, 1357-1366 (2022). Published: 24 October 2022
+
+To generate such a resource, we sectioned and imaged a larval zebrafish brain by serial block-face electron microscopy at a voxel size of 14 × 14 × 25 nm3.
+[...]
+We segmented the resulting dataset with the flood-filling network algorithm, automated the detection of chemical synapses and validated the results by comparisons to transmission electron microscopic images and light-microscopic reconstructions.
+[...]
+We reconstructed a network of 208 neurons involved in visual motion processing
+[...]
+Here we provide access to an EM dataset covering the entire zebrafish brain (5 dpf), except for the retinae, allowing the identification of chemical synapses and tracing in all directions.

@@ -1,0 +1,8 @@
+URL: https://www.janelia.org/news/janelia-scientists-and-collaborators-unveil-fruit-fly-nerve-cord-connectome
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+06/06/23 | Janelia scientists and collaborators unveil fruit fly nerve cord connectome
+[...]
+2023 is shaping up to be a busy year for the fly connectome.
+
+Already this year, researchers have released a wiring diagram of the larval fruit fly brain. Connectomes of the complete adult female fly brain and the optic lobe are expected in 2023, with the complete male fly nervous system connectome following soon.

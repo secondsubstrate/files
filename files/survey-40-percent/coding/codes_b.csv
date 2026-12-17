@@ -1,0 +1,23 @@
+id,exact,share_not_median,human_not_animal,revival_not_emulation,principle_or_conditions_lost,mean_not_median,wrong_question,note
+C01,1,0,0,0,0,0,0,The abstract gives the rounded median for theoretical memory extraction and the same estimate for theoretical emulation.
+C02,1,0,0,0,0,0,0,"The 41% median answers the quoted theoretical decoding question, while 10% and 75% describe peaks in the distribution."
+C03,0,1,0,1,1,0,1,The passage turns the median into a share of neuroscientists predicting that preservation and restoration will succeed.
+C04,0,1,0,0,0,0,1,"The wording assigns 40% to agreement with Q5, for which the agreement figure was 45.6%."
+C05,0,0,0,0,1,1,0,The parenthesis calls the median an average and describes what current preservation techniques can achieve without the hypothetical readout conditions.
+C07,0,0,0,1,1,0,1,The typical respondent’s probability is applied to the combined prospect of retaining memories and eventually uploading the brain.
+C08,0,0,1,1,1,0,1,"The decoding estimate retains its theoretical framing, but the emulation estimate is recast as uploading a person’s brain with the prospect of restoring consciousness."
+C09,0,1,1,0,1,0,1,The passage counts respondents predicting future memory extraction from the deceased and extends the question to preserved brain parts despite its whole-brain perfusion assumption.
+C10,0,0,1,0,1,1,0,The passage calls the estimate an average and applies it to the future feasibility of emulating a human brain.
+C11,0,0,0,0,1,0,0,The passage correctly distinguishes the two medians by recording availability but presents 40% as eventual feasibility without specifying Q19’s recordings from other animals.
+C12,0,0,0,0,1,0,0,The passage gives the decoding median and preservation method but omits the assumption that sufficiently advanced readout would be available.
+C13,1,0,0,0,0,0,0,The passage gives the approximately 40% median for theoretical emulation from a preserved brain’s static structure.
+C14,1,0,0,0,0,0,0,The 40% median refers to theoretical emulation under Q19’s assumption of generic knowledge of neuronal subtypes.
+C15,0,0,0,1,1,0,1,The passage uses the typical respondent’s estimate for a combined outcome of memory retention and eventual upload.
+C16,0,0,1,1,0,0,1,The passage retains ideal preservation conditions but assigns the median to compatibility with a potential method for reviving an individual.
+C17,0,1,1,0,1,0,1,"The passage counts respondents and makes successful human brain preservation part of the prediction, although Q14 assumed successful preservation before asking about theoretical decoding."
+C18,0,0,1,1,1,0,1,"The passage assigns the median to eventually recreating a person’s whole mind in a computer, extending Q19 beyond reproducing memory behavior."
+C24,0,0,0,0,1,0,0,The median is given for memory retention in a well-preserved brain with no mention of the hypothetical readout conditions.
+C25,0,0,0,0,1,0,0,The passage gives a median probability for memory persistence but omits the assumed conditions for theoretically decoding those memories.
+C30,0,0,1,1,1,0,1,"In context, “it would work” assigns the neuroscientists’ probability to the practical prospect of bringing patients’ brains back to life."
+C29,0,0,1,1,1,0,1,"“Such an effort” refers to preserving dying patients for future revival, assigning the 40% probability to that clinical outcome."
+C31,0,0,0,1,1,0,1,"The passage assigns 40% to whether brain revival would work, an outcome the survey explicitly excluded."

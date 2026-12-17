@@ -1,0 +1,3 @@
+task,noise,method,k,seed,n_edges,frac_edges,frac_syn,wall_s,sugar100__readout_full,sugar100__readout,sugar100__readout_ratio,sugar100__readout_trial_sd,sugar100__n_active_full,sugar100__n_active,sugar100__jaccard_active,sugar100__pearson_union,sugar100__pearson_fullactive,sugar100__mean_abs_rate_diff
+sugar,0.0,mag,0,0,14687178,1.0,1.0,65,66.0,66.0,1.0,4.96655480858378,367,367,1.0,0.9999999999999998,0.9999999999999998,0.0
+sugar,0.0,mag,10,0,895137,0.06094683403442104,0.40672877275991526,61,66.0,56.0,0.8484848484848485,5.887840577551898,367,268,0.6888297872340425,0.8305955423148317,0.8305165329441784,10.287234042553191

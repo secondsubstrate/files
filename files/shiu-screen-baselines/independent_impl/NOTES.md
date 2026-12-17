@@ -1,0 +1,8 @@
+# Independent implementation notes
+
+- `table_order` is the one-based position among the 106 named types. The workbook header is excluded, so position 1 is roundup on worksheet row 2. The CSV preserves the worksheet spelling and capitalization.
+- The worksheet repeats the left and right 50 Hz headers. The first pair (columns M and N) contains firing rates. The second pair follows the “Standard Deviation” header. Only the first pair enters the model score.
+- The matrix uses completeness-file row positions for integer root IDs and sums normalized duplicate entries during sparse COO-to-CSR conversion. The preregistration specifies normalization before summing duplicates and leaves their floating-point summation algorithm open. Each type uses sequential float64 addition in the supplied list order after averaging the two MN9 entries for each neuron.
+- For P3, the first term is the two target columns of aW. Each later term is a times W applied to the preceding term. The absolute maximum and stopping test cover both columns together. The term that meets the stopping test is included and counted.
+- In the bootstrap JSON, dAP and dAUROC are the differences on the original sample. The limits are percentiles of paired differences. Verdicts use the unrounded primary limits. A small directional difference within the equivalence interval would be named in parentheses for that metric.
+- This run covers the independent comparison requested in TASK.md. The four supplied inputs were checked against the preregistered SHA-256 values. The simulation positive control, cross-implementation agreement check and descriptive 200 Hz and shortest-path analyses belong to the wider study and were outside this run.

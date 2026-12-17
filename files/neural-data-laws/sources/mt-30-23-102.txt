@@ -1,0 +1,64 @@
+
+(function(){
+window.gptS=!!window.gptS;try{(function(){(function(){var O=-1,O={oo:++O,IJ:"false"[O],o:++O,oS:"false"[O],Jo:++O,Sso:"[object Object]"[O],I_:(O[O]+"")[O],OS:++O,i_:"true"[O],so:++O,oO:++O,jJ:"[object Object]"[O],J:++O,iO:++O,JZO:++O,jZO:++O};try{O.Ls=(O.Ls=O+"")[O.oO]+(O.lZ=O.Ls[O.o])+(O.iJ=(O.JZ+"")[O.o])+(!O+"")[O.OS]+(O.LZ=O.Ls[O.J])+(O.JZ="true"[O.o])+(O.J_="true"[O.Jo])+O.Ls[O.oO]+O.LZ+O.lZ+O.JZ,O.iJ=O.JZ+"true"[O.OS]+O.LZ+O.J_+O.JZ+O.iJ,O.JZ=O.oo[O.Ls][O.Ls],O.JZ(O.JZ(O.iJ+'"\\'+O.o+O.oO+O.o+O.IJ+"\\"+O.so+O.oo+"("+O.LZ+"\\"+O.o+O.iO+
+O.o+"\\"+O.o+O.J+O.oo+O.i_+O.lZ+O.IJ+"\\"+O.so+O.oo+"\\"+O.o+O.J+O.iO+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+O.I_+O.lZ+"\\"+O.o+O.J+O.iO+"['\\"+O.o+O.J+O.oo+O.oS+"\\"+O.o+O.iO+O.o+"false"[O.Jo]+O.lZ+O.oS+O.I_+"']\\"+O.so+O.oo+"===\\"+O.so+O.oo+"'\\"+O.o+O.J+O.OS+O.LZ+"\\"+O.o+O.J+O.Jo+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+"\\"+O.o+O.so+O.iO+"')\\"+O.so+O.oo+"{\\"+O.o+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.J+O.J+O.oS+"\\"+O.o+O.J+O.Jo+"\\"+O.so+O.oo+O.i_+O.I_+"\\"+O.o+O.J+O.J+O.jJ+"\\"+O.o+O.iO+O.o+O.J_+"\\"+O.o+
+O.oO+O.Jo+"\\"+O.o+O.oO+O.OS+"\\"+O.o+O.J+O.oo+"\\"+O.so+O.oo+"=\\"+O.so+O.oo+"\\"+O.o+O.J+O.iO+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+O.I_+O.lZ+"\\"+O.o+O.J+O.iO+"['\\"+O.o+O.J+O.oo+O.oS+"\\"+O.o+O.iO+O.o+"false"[O.Jo]+O.lZ+O.oS+O.I_+"'].\\"+O.o+O.J+O.Jo+O.i_+"\\"+O.o+O.J+O.oo+"false"[O.Jo]+O.oS+O.jJ+O.i_+"(/.{"+O.o+","+O.so+"}/\\"+O.o+O.so+O.iO+",\\"+O.so+O.oo+O.IJ+O.J_+"\\"+O.o+O.oO+O.J+O.jJ+O.LZ+"\\"+O.o+O.oO+O.o+O.lZ+"\\"+O.o+O.oO+O.J+"\\"+O.so+O.oo+"(\\"+O.o+O.iO+O.oo+")\\"+O.so+O.oo+"{\\"+O.o+
+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.o+"\\"+O.o+O.o+"\\"+O.o+O.J+O.Jo+O.i_+O.LZ+O.J_+"\\"+O.o+O.J+O.Jo+"\\"+O.o+O.oO+O.J+"\\"+O.so+O.oo+"(\\"+O.o+O.iO+O.oo+"\\"+O.so+O.oo+"+\\"+O.so+O.oo+"\\"+O.o+O.iO+O.oo+").\\"+O.o+O.J+O.OS+O.J_+O.Sso+"\\"+O.o+O.J+O.OS+O.LZ+"\\"+O.o+O.J+O.Jo+"("+O.Jo+",\\"+O.so+O.oo+O.so+")\\"+O.o+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.o+"});\\"+O.o+O.Jo+"}\\"+O.o+O.Jo+'"')())()}catch(Z){O%=5}})();var zo=78;
+try{var Zo,_o,Io=z(984)?0:1;for(var lo=(z(306),0);lo
+lO&&(z(668)?702498:6E5)>O-oz)return sO(!1);var Z=sO(Oz&&!Zz&&oz+_z
+lO&&(z(63)?369384:6E5)>Z-oz?S=sO(!1):(S=sO(Oz&&!Zz&&oz+_z
+O}(function(O){O||setTimeout(function(){var O=setTimeout(function(){},250);for(var S=0;S
+>b>>0};
+})();
+  30-23-102. Definitions, MCA
+Toggle navigation
+MCA Contents
+Search
+Help
+Part Contents
+ Previous Section
+Next Section 
+MCA Contents
+TITLE 30
+CHAPTER 23
+Part 1
+30-23-102 Definitions
+Montana Code Annotated 2025
+      TITLE 30. TRADE AND COMMERCE
+      CHAPTER 23. GENETIC INFORMATION PRIVACY
+      Part 1. Genetic Information Privacy Act
+      Definitions
+30-23-102
+. Definitions.
+ As used in this part, unless the context clearly indicates otherwise, the following definitions apply:
+                (1)	"Biological sample" means any human material known to contain DNA, including tissue, blood, urine, or saliva.
+                (2)	"Consumer" means an individual who is a resident of this state.
+                (3)	"DNA" means deoxyribonucleic acid.
+                (4)	"Entity" means a partnership, corporation, association, or public or private organization of any character that:
+                (a)	offers consumer genetic testing products or services directly to a consumer; or
+                (b)	collects, uses, or analyzes genetic data.
+                (5)	"Express consent" means a consumer's affirmative response to a clear, meaningful, and prominent notice regarding the collection, use, or disclosure of genetic data for a specific purpose.
+                (6)	(a) "Genetic data" means any data, regardless of format, concerning a consumer's genetic characteristics.
+                (b)	The term includes but is not limited to:
+                (i)	raw sequence data that result from sequencing all or a portion of a consumer's extracted DNA;
+                (ii)	genotypic and phenotypic information obtained from analyzing a consumer's raw sequence data; and
+                (iii)	self-reported health information regarding a consumer's health conditions that the consumer provides to an entity that the entity:
+                (A)	uses for scientific research or product development; and
+                (B)	analyzes in connection with the consumer's raw sequence data.
+                (7)	"Genetic testing" means:
+                (a)	a laboratory test of a consumer's complete DNA, regions of DNA, chromosomes, genes, or gene products to determine the presence of genetic characteristics of a consumer; or
+                (b)	an interpretation of a consumer's genetic data.
+                (8)	"Governmental agency" means an executive, legislative, or judicial agency, department, board, commission, authority, institution, or instrumentality of the federal government or of a state or of a county, municipality, or other political subdivision of a state.
+                (9)	"Neurotechnology" means devices capable of recording, interpreting, or altering the response of an individual's central or peripheral nervous system to its internal or external environment and includes mental augmentation, which means improving human cognition and behavior through direct recording or manipulation of neural activity by neurotechnology.
+                (10)	(a) "Neurotechnology data" means information that is captured by neurotechnologies, is generated by measuring the activity of an individual's central or peripheral nervous systems, or is data associated with neural activity, which means the activity of neurons or glial cells in the central or peripheral nervous system, and that is not nonneural information.
+                (b)	The term does not include nonneural information, which means information about the downstream physical effects of neural activity, including by not limited to pupil dilation, motor activity, and breathing rate.
+                (11)	"Person" means an individual, partnership, corporation, association, business, business trust, or legal representative of an organization.
+                (12)	"Processor" means a person that processes genetic data on behalf of an entity pursuant to a contract between the entity and the processor that prohibits the processor from retaining, using, or disclosing the genetic data, or any information regarding the identity of the consumer, including whether that consumer has solicited or received genetic testing, as applicable, for any purpose other than for the specific purpose of performing the services specified in the contract.
+                (13)	"Third party" means a person other than the consumer, entity, or processor.
+History:
+ En. Sec. 2, Ch. 768, L. 2023; amd. Sec. 2, Ch. 345, L. 2025.
+Disclaimer:
+ The Internet version of the
+                    Montana Code Annotated is provided as a research tool to users of the Code. In case of
+                    inconsistencies resulting from omissions or other errors, the printed version will prevail.
+

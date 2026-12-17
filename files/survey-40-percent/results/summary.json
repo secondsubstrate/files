@@ -1,0 +1,193 @@
+{
+  "cohorts": {
+    "ENGRAM": {
+      "Q14_median": 30.0,
+      "Q14_published_median": 30.0,
+      "Q19_median": 30.0,
+      "Q19_n": 25,
+      "rows": 33
+    },
+    "GENERAL": {
+      "Q14_median": 50.0,
+      "Q14_published_median": 50.0,
+      "Q19_median": 40.0,
+      "Q19_n": 198,
+      "rows": 279
+    }
+  },
+  "dip_q14_reproduced": true,
+  "questions": {
+    "Q14_decode": {
+      "dip_probit": {
+        "0.001": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.005": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.01": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.025": {
+          "D": 0.04,
+          "p": 0.0109
+        }
+      },
+      "dip_probit_endpoints_only": {
+        "0.001": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.005": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.01": {
+          "D": 0.04,
+          "p": 0.0109
+        },
+        "0.025": {
+          "D": 0.04,
+          "p": 0.0109
+        }
+      },
+      "mean": 45.63,
+      "median": 41.0,
+      "median_reproduced": true,
+      "n": 226,
+      "n_hundred": 3,
+      "n_zero": 8,
+      "published_median": 41.0,
+      "q1": 20.0,
+      "q3": 75.0,
+      "share_ge_50": 49.12,
+      "share_ge_60": 41.59,
+      "share_gt_50": 45.13,
+      "share_le_10": 18.58
+    },
+    "Q15_others_guess": {
+      "mean": 40.32,
+      "median": 40.0,
+      "n": 226,
+      "n_hundred": 0,
+      "n_zero": 4,
+      "q1": 20.0,
+      "q3": 60.0,
+      "share_ge_50": 42.92,
+      "share_ge_60": 26.55,
+      "share_gt_50": 29.65,
+      "share_le_10": 14.6
+    },
+    "Q18_emulation_with_recordings": {
+      "dip_probit": {
+        "0.001": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.005": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.01": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.025": {
+          "D": 0.0516,
+          "p": 0.0002
+        }
+      },
+      "dip_probit_endpoints_only": {
+        "0.001": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.005": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.01": {
+          "D": 0.0516,
+          "p": 0.0002
+        },
+        "0.025": {
+          "D": 0.0516,
+          "p": 0.0002
+        }
+      },
+      "mean": 58.68,
+      "median": 62.0,
+      "median_reproduced": true,
+      "n": 223,
+      "n_hundred": 10,
+      "n_zero": 3,
+      "published_median": 62.0,
+      "q1": 34.5,
+      "q3": 81.0,
+      "share_ge_50": 69.96,
+      "share_ge_60": 56.95,
+      "share_gt_50": 61.88,
+      "share_le_10": 13.45
+    },
+    "Q19_emulation_without_recordings": {
+      "dip_probit": {
+        "0.001": {
+          "D": 0.0359,
+          "p": 0.0414
+        },
+        "0.005": {
+          "D": 0.0359,
+          "p": 0.0414
+        },
+        "0.01": {
+          "D": 0.0426,
+          "p": 0.0051
+        },
+        "0.025": {
+          "D": 0.0493,
+          "p": 0.0005
+        }
+      },
+      "dip_probit_endpoints_only": {
+        "0.001": {
+          "D": 0.0359,
+          "p": 0.0414
+        },
+        "0.005": {
+          "D": 0.0359,
+          "p": 0.0414
+        },
+        "0.01": {
+          "D": 0.0426,
+          "p": 0.0051
+        },
+        "0.025": {
+          "D": 0.0365,
+          "p": 0.0356
+        }
+      },
+      "mean": 39.09,
+      "median": 40.0,
+      "median_reproduced": true,
+      "n": 223,
+      "n_hundred": 3,
+      "n_zero": 15,
+      "published_median": 40.0,
+      "q1": 10.0,
+      "q3": 60.0,
+      "share_ge_50": 42.6,
+      "share_ge_60": 29.6,
+      "share_gt_50": 34.53,
+      "share_le_10": 26.01
+    }
+  },
+  "source": {
+    "file": "memory_survey_data_public.csv",
+    "osf": "https://osf.io/bas2u",
+    "rows": 312,
+    "sha256": "87f4a1597251d09029f7eea9cd92796c0aa60e1cf424e9d54507321b9b6ddd4d"
+  }
+}

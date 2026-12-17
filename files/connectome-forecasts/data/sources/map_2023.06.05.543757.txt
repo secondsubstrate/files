@@ -1,0 +1,8 @@
+URL: https://doi.org/10.1101/2023.06.05.543757
+Retrieved: 2026-12-07 (api.biorxiv.org/details/biorxiv/10.1101/2023.06.05.543757)
+---
+A Connectome of the Male Drosophila Ventral Nerve Cord
+Versions posted: 2023-06-06
+Published as: NA
+
+Animal behavior is principally expressed through neural control of muscles. Therefore understanding how the brain controls behavior requires mapping neuronal circuits all the way to motor neurons. We have previously established technology to collect large-volume electron microscopy data sets of neural tissue and fully reconstruct the morphology of the neurons and their chemical synaptic connections throughout the volume. Using these tools we generated a dense wiring diagram, or connectome, for a large portion of the Drosophila central brain. However, in most animals, including the fly, the majority of motor neurons are located outside the brain in a neural center closer to the body, i.e. the mammalian spinal cord or insect ventral nerve cord (VNC). In this paper, we extend our effort to map full neural circuits for behavior by generating a connectome of the VNC of a male fly.

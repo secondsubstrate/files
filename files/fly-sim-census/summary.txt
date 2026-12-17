@@ -1,0 +1,16 @@
+Census run 2026-12-06; window 2026-09-01..2026-12-15 (first public version).
+Records screened: 219
+Rows (works included): 74  by claim_type: fly 32, model-check 25, wiring 17
+Applications and demos (counted, not listed as rows): 45
+Excluded records: 74
+Null-wiring comparison (yes/no/not stated): no 15, not stated 27, yes 32
+Comparison with real-fly data (yes/no/not stated): no 18, not stated 31, yes 25
+Both a null-wiring comparison and real-fly data: 9
+Neither: 26
+Preregistration or fixed protocol stated (yes/partly/no/not stated): no 1, not stated 36, partly 6, yes 31
+Rows by code status: not found 27, on request 1, promised 3, public 43
+Rows with GitHub code we could query: 33
+Single-author rows: 59
+Distinct first authors (names normalised): 61
+Most rows per first author: ryan t 7, smarygin a 5, asis d 2
+Rows by server of earliest record: Zenodo 59, arXiv 9, bioRxiv 6

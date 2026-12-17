@@ -1,0 +1,9 @@
+measure,observed,roadmap_year_table9_super_column,roadmap_year_appendix_formula,observed_at,roadmap_year_commodity_formula,roadmap_year_figure32_fit
+"FP64 FLOP/s per 2008 dollar, whole system (El Capitan (re-measured))",3.58e+15 FLOP/s per $1M,2010.0,2017.4,2026-11,,
+"FP64 FLOP/s per 2007 dollar, chip only (AMD Instinct MI300X)",8e+15 FLOP/s per $1M,,,2023-12,2029.5,
+"16-bit tensor FLOP/s per nominal dollar, chip only (NVIDIA GeForce RTX 4090); context, not FP64",2.06e+17 FLOP/s per $1M,,,2022-09,,
+"8-bit FLOP/s per nominal dollar, chip only (AMD Instinct MI350X); context, not FP64",1.84e+17 FLOP/s per $1M,,,2025-06,,
+"RAM TB per 2007 dollar, cheapest recorded (2023)",1.15e+03 TB per $1M,,,2023,,2015.3
+"RAM TB per 2007 dollar, DDR5 16Gb chip (spot)",56.3 TB per $1M,,,2026-12,,2009.0
+"RAM TB per 2007 dollar, DDR5 desktop kits (US retail median asking price)",86.8 TB per $1M,,,2026-12,,2009.9
+"RAM TB per 2007 dollar, DDR4 desktop kits (US retail median asking price)",214 TB per $1M,,,2026-12,,2011.8

@@ -1,0 +1,8 @@
+URL: https://www.nature.com/articles/d41586-019-02208-0
+Retrieved: 2026-12-07 (read through the Keenable fetcher (the site refuses direct download); passage as returned (PDF copy https://media.nature.com/original/magazine-assets/d41586-019-02208-0/d41586-019-02208-0.pdf))
+---
+Sarah DeWeerdt, 'Deep connections' (online: 'How to map the brain'), Nature 571, S6-S8, 24 July 2019
+
+Its progress has led some to predict that the nanoscale connectome of a complete mouse brain — likely to produce around one exabyte (one billion gigabytes) of data — could be mapped in the next decade. “It would require many laboratories,” says Jeff Lichtman, a neuroscientist at Harvard University. “But it’s doable,” he says, “and that’s exciting.”
+[...]
+Plaza manages one such project. Called FlyEM, it aims to produce a connectome of the central nervous system of the fruit fly Drosophila melanogaster. His team expects to release data on roughly one-third of the D. melanogaster brain in early 2020. Plaza expects that the connectome of the entire central nervous system — composed of about 100,000 neurons and 100 million connections in the fly’s brain alone, plus a similar number of neurons and synapses in the ventral nerve cord (roughly equivalent to the spinal cord of vertebrates) — will follow a few years later.

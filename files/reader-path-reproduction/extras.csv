@@ -1,0 +1,359 @@
+bundle,pass,id,compared_with,obtained,how,outcome,note
+/research/q-025/,1,EXTRA-1,19.4,20.4,ran code,differs,630 MN9 at 50 Hz input. Literal comparison at article precision; unseeded rate.
+/research/q-025/,1,EXTRA-2,93.2,93.3,ran code,differs,630 MN9 at 200 Hz input. Literal comparison at article precision; unseeded rate.
+/research/q-025/,1,EXTRA-3,67.0,67.03333333333333,ran code,reproduced,Authors' 630 MN9 rate from the pinned spike parquet; agrees at article precision.
+/research/q-025/,1,EXTRA-4,20,20,ran code,reproduced,Surviving sugar IDs on 783.
+/research/q-025/,1,EXTRA-5,46.9,47.6333,ran code,differs,783 MN9 720575940618238523 at 100 Hz. Literal comparison at article precision; unseeded rate.
+/research/q-025/,1,EXTRA-6,61.4,62.3333,ran code,differs,783 MN9 720575940660219265 at 100 Hz. Literal comparison at article precision; unseeded rate.
+/research/q-025/,1,EXTRA-7,4 of 12,4 of 12,ran code,reproduced,"Corrected secondary_activation_10hz, rescored; case simulations not repeated."
+/research/q-025/,1,EXTRA-8,8 of 12,8 of 12,ran code,reproduced,"Corrected secondary_activation_200hz, rescored; case simulations not repeated."
+/research/q-025/,1,EXTRA-9,6 of 15,6 of 15,ran code,reproduced,"Corrected secondary_readout_gt2hz, rescored; case simulations not repeated."
+/research/q-025/,1,EXTRA-10,6 of 10,6 of 10,ran code,reproduced,"Corrected without_model_guided, rescored; case simulations not repeated."
+/research/q-025/,1,EXTRA-11,6 of 15,6 of 15,ran code,reproduced,"Corrected comparator_direct_wiring, rescored; case simulations not repeated."
+/research/q-025/,1,EXTRA-12,8 of 12,8 of 12,ran code,reproduced,cases always-response comparator.
+/research/q-025/,1,EXTRA-13,62.5%,62.50000%,ran code,reproduced,cases headline balanced accuracy; agrees at page precision.
+/research/q-025/,1,EXTRA-14,56%,56.25000%,ran code,reproduced,cases comparator_direct_wiring balanced accuracy; agrees at page precision.
+/research/q-025/,1,EXTRA-15,11 of 15,11 of 15,ran code,reproduced,cases_corrected always-response comparator.
+/research/q-025/,1,EXTRA-16,73%,72.72727%,ran code,reproduced,cases_corrected headline balanced accuracy; agrees at page precision.
+/research/q-025/,1,EXTRA-17,51%,51.13636%,ran code,reproduced,cases_corrected comparator_direct_wiring balanced accuracy; agrees at page precision.
+/research/q-025/,1,EXTRA-18,5,5,ran code,reproduced,cases: distinct papers.
+/research/q-025/,1,EXTRA-19,2 of 8,2 of 8,ran code,reproduced,cases: responses caught.
+/research/q-025/,1,EXTRA-20,4 of 4,4 of 4,ran code,reproduced,cases: correct silent calls.
+/research/q-025/,1,EXTRA-21,25–75%,25–75%,ran code,reproduced,"cases: wilson95, rounded to whole percent."
+/research/q-025/,1,EXTRA-22,29–67%,29–67%,ran code,reproduced,"cases: paper_bootstrap95, rounded to whole percent."
+/research/q-025/,1,EXTRA-23,7,7,ran code,reproduced,cases_corrected: distinct papers.
+/research/q-025/,1,EXTRA-24,5 of 11,5 of 11,ran code,reproduced,cases_corrected: responses caught.
+/research/q-025/,1,EXTRA-25,4 of 4,4 of 4,ran code,reproduced,cases_corrected: correct silent calls.
+/research/q-025/,1,EXTRA-26,36–80%,36–80%,ran code,reproduced,"cases_corrected: wilson95, rounded to whole percent."
+/research/q-025/,1,EXTRA-27,40–80%,40–80%,ran code,reproduced,"cases_corrected: paper_bootstrap95, rounded to whole percent."
+/research/q-025/,1,EXTRA-28,8 of 14,8 of 14,ran code,reproduced,Corrected regenerated table excluding HUD-1.
+/research/q-025/,1,EXTRA-29,7 of 13,7 of 13,ran code,reproduced,"Corrected regenerated table excluding HUD-1, SAV-4."
+/research/q-025/,1,EXTRA-30,not given,6 identical files,ran code,reproduced,"Two resolved mappings, two case tables and two summaries matched byte for byte."
+/research/q-025/,1,EXTRA-31,not given,35fa73f809762c05da05be5c802167d3653fae5967d0329cc1663ab4320d0235,ran code,differs,baseline.json: regenerated SHA-256; published SHA-256 e582fa999c6e6edaecbf7e0f7c8e5f9883fd4b760bf834e9a6257b02f9cdaa39. Unseeded baseline.
+/research/q-025/,1,EXTRA-32,not given,148b6105bcd3d69ddce9e7752b3b133f9a504dc8323d8a04da726f0885004d9d,ran code,differs,rates/baseline630_sugarR_100Hz.csv: regenerated SHA-256; published SHA-256 0df60c38564678987191041ec6ee116c2f44d7e85b2e2416f89909d8deadaead. Unseeded baseline.
+/research/q-025/,1,EXTRA-33,not given,e7ba23431417ed08f2fece1815b136d81a61ee45ca7c23094ef49e9f0656a5bb,ran code,differs,rates/baseline630_sugarR_150Hz.csv: regenerated SHA-256; published SHA-256 0c3cad4125cd6cec746bd987ae36fd9bc58f88730a537d27fb0f56ae35a3eec8. Unseeded baseline.
+/research/q-025/,1,EXTRA-34,not given,5fd4a690487301ea3351c38887f33ae7f25cd5e673437f0c49fb6b2e32074ea4,ran code,differs,rates/baseline630_sugarR_200Hz.csv: regenerated SHA-256; published SHA-256 e94741a70880880d042f7b0348837afc090a9d8c2bf93db945d3441639be98aa. Unseeded baseline.
+/research/q-025/,1,EXTRA-35,not given,ff3fd8cd8eb3a71424f0d68691c73a05fbab41c3fd681211e72392919698cc3f,ran code,differs,rates/baseline630_sugarR_50Hz.csv: regenerated SHA-256; published SHA-256 f239bc51d42df88bcddc407d9f9d1fb9bb2ac5f2afdc6ad172ae7711bad2fddf. Unseeded baseline.
+/research/q-025/,1,EXTRA-36,not given,9f074a950968f1cea9fdb8f2b8267d5bfba4edffbd419a4459e6199ba3f3b0d9,ran code,differs,rates/baseline783_sugarR_100Hz.csv: regenerated SHA-256; published SHA-256 5dc0b222055ae323b3431fa0f81f6b6bb1a9dfce9d3a905cac6f0b988788a582. Unseeded baseline.
+/research/q-025/,1,EXTRA-37,not given,not repeated,not obtained,not repeated,Primary and secondary simulation stages; used published rates for scoring. Addendum repeat simulations also not repeated.
+/research/q-025/,2,EXTRA-1,all manifest entries; checksums pass (README),87 of 87 fetched and verified,ran code,reproduced,README lines 26–29 run verbatim in empty _get/. The manifest itself was also fetched.
+/research/q-025/,2,EXTRA-2,primary simulations,,not obtained,not repeated,All case scores use the supplied rate files.
+/research/q-025/,2,EXTRA-3,secondary and addendum simulations,,not obtained,not repeated,No alternate-strength case or repeat trials were run.
+/research/q-025/,2,EXTRA-4,"byte-identical mappings, tables and summaries (README)",6 of 6 byte-identical,ran code,reproduced,"Two resolved mappings, two case tables and two summaries."
+/research/q-025/,2,EXTRA-5,published baseline.json,fresh baseline.json differs,ran code,differs,"Five stochastic rates changed; the authors' reference, count of mapped IDs, and all pass flags agree."
+/research/q-025/,2,EXTRA-6,19.4,18.7333 Hz,ran code,differs,results/rates/baseline630_sugarR_50Hz.csv differs in bytes after fresh stochastic simulation.
+/research/q-025/,2,EXTRA-7,66.6,68.2667 Hz,ran code,differs,results/rates/baseline630_sugarR_100Hz.csv differs in bytes after fresh stochastic simulation. Checkpoint reproduced within tolerance.
+/research/q-025/,2,EXTRA-8,84.6667 (published file),83.6667 Hz,ran code,differs,results/rates/baseline630_sugarR_150Hz.csv differs in bytes after fresh stochastic simulation. No 150 Hz point quoted on the page.
+/research/q-025/,2,EXTRA-9,93.2,93.2 Hz,ran code,differs,results/rates/baseline630_sugarR_200Hz.csv differs in bytes after fresh stochastic simulation. Published 93.2333; same at displayed precision.
+/research/q-025/,2,EXTRA-10,61.4 and 46.9,62.3667 and 48.2000 Hz,ran code,differs,results/rates/baseline783_sugarR_100Hz.csv differs in bytes after fresh stochastic simulation. Tracked and other MN9 respectively.
+/research/q-025/,2,EXTRA-11,67.0,67.03333333333333 Hz,ran code,reproduced,Reference recomputed from authors' parquet by the baseline.
+/research/q-025/,2,EXTRA-12,20 of 21,20 of 21,ran code,reproduced,Sugar IDs retained on connectome 783.
+/research/q-025/,2,EXTRA-13,6 of 10,6 of 10,ran code,reproduced,Corrected set without model-guided cases.
+/research/q-025/,2,EXTRA-14,6 of 15,6 of 15,ran code,reproduced,Corrected set at >2 Hz readout.
+/research/q-025/,2,EXTRA-15,4 of 12,4 of 12,ran code,reproduced,10 Hz case scoring from published rates; secondary simulation not repeated.
+/research/q-025/,2,EXTRA-16,8 of 12,8 of 12,ran code,reproduced,200 Hz case scoring from published rates; secondary simulation not repeated.
+/research/q-025/,2,EXTRA-17,6 of 15,6 of 15,ran code,reproduced,"Direct-wiring comparator, corrected set."
+/research/q-025/,2,EXTRA-18,11 of 15,11 of 15,ran code,reproduced,"Always-response comparator, corrected set."
+/research/q-025/,2,EXTRA-19,73% / 51%,72.7273% / 51.1364%,ran code,reproduced,Model and wiring balanced accuracy; round to the page values.
+/files/fly-sim-census/,1,EXTRA-1,219 / 200 / 19,219 / 200 / 19,ran code,reproduced,Records screened / original search / independent check.
+/files/fly-sim-census/,1,EXTRA-2,96 / 49 / 74,96 / 49 / 74,ran code,reproduced,Screening decisions in records.
+/files/fly-sim-census/,1,EXTRA-3,32 / 17 / 25,32 / 17 / 25,ran code,reproduced,Works by claim type: fly / wiring / model-check.
+/files/fly-sim-census/,1,EXTRA-4,45,45,ran code,reproduced,Applications and demos counted as works.
+/files/fly-sim-census/,1,EXTRA-5,32 / 15 / 25 / 18,32 / 15 / 25 / 18,ran code,reproduced,Wiring yes / no; fly data yes / no.
+/files/fly-sim-census/,1,EXTRA-6,9 / 26 / 5,9 / 26 / 5,ran code,reproduced,Both comparisons documented / neither documented / explicit no for both.
+/files/fly-sim-census/,1,EXTRA-7,31 / 6 / 1 / 36,31 / 6 / 1 / 36,ran code,reproduced,Fixed protocol yes / partly / no / not stated.
+/files/fly-sim-census/,1,EXTRA-8,43 / 3 / 1 / 27,43 / 3 / 1 / 27,ran code,reproduced,Code public / promised / on request / not found.
+/files/fly-sim-census/,1,EXTRA-9,27,27,ran code,reproduced,Columns in regenerated census.csv.
+/files/fly-sim-census/,1,EXTRA-10,61 / 7 / 5,61 / 7 / 5,ran code,reproduced,Distinct normalised first authors / two highest work counts.
+/files/fly-sim-census/,1,EXTRA-11,9 / 6,9 / 6,ran code,reproduced,First posted on arXiv / bioRxiv.
+/files/fly-sim-census/,2,EXTRA-1,all manifest files,69 of 69 fetched and SHA-256 OK,ran code,reproduced,README Get the files commands in empty _get. Manifest fetched separately.
+/files/fly-sim-census/,2,EXTRA-2,three byte-identical files (README),3 of 3,ran code,reproduced,"cmp against saved census.csv, screening.csv and summary.txt."
+/files/fly-sim-census/,2,EXTRA-3,74 census table rows,74 census table rows,ran code,reproduced,"Generated Markdown matches HTML header, ordered cell contents and links."
+/files/fly-sim-census/,2,EXTRA-4,219 / 200 / 19,219 / 200 / 19,ran code,reproduced,Screened / original search / independent check.
+/files/fly-sim-census/,2,EXTRA-5,96 / 49 / 74,96 / 49 / 74,ran code,reproduced,Screening decisions: included / application / excluded records.
+/files/fly-sim-census/,2,EXTRA-6,45,45,ran code,reproduced,Application or demo works.
+/files/fly-sim-census/,2,EXTRA-7,32 / 17 / 25,32 / 17 / 25,ran code,reproduced,Works by type: fly / wiring / model-check.
+/files/fly-sim-census/,2,EXTRA-8,61 / 7 / 5,61 / 7 / 5,ran code,reproduced,Distinct first authors / highest / second-highest work counts.
+/files/fly-sim-census/,2,EXTRA-9,9 / 6,9 / 6,ran code,reproduced,First on arXiv / bioRxiv.
+/files/fly-sim-census/,2,EXTRA-10,32 / 15 / 25 / 18,32 / 15 / 25 / 18,ran code,reproduced,"Wiring yes / no, real-fly yes / no."
+/files/fly-sim-census/,2,EXTRA-11,9 / 26 / 5,9 / 26 / 5,ran code,reproduced,Both yes / neither documented / both explicitly no.
+/files/fly-sim-census/,2,EXTRA-12,31 / 6 / 1 / 36,31 / 6 / 1 / 36,ran code,reproduced,Preregistration yes / partly / no / not stated.
+/files/fly-sim-census/,2,EXTRA-13,43 / 3 / 1 / 27,43 / 3 / 1 / 27,ran code,reproduced,Code public / promised / on request / not found.
+/files/fly-sim-census/,2,EXTRA-14,2026-12-06 / 2026-12-15,2026-12-06 / 2026-12-15,ran code,reproduced,Latest included posting / prospective window end (article methods).
+/files/roadmap-2008-scorecard/,1,EXTRA-1,9 result CSVs and 2 figures,11/11 byte-identical,ran code,reproduced,All nine CSVs match in place. Published SVGs are at bundle root and regenerated SVGs are in results/.
+/files/roadmap-2008-scorecard/,1,EXTRA-2,FP64 card records through 2023,7 records; final label 2024.0,ran code,differs,Display only. results/trends.csv:6 rounds the decimal year to one decimal. The underlying MI300X date is 2023-12-06 (data/epoch_ml_hardware_priced.csv:53).
+/files/roadmap-2008-scorecard/,1,EXTRA-3,TOP500 No. 500 roadmap decade time 3.92,3.9 in results/trends.csv:5,ran code,reproduced,scorecard.py:363 supplies 3.92. The CSV formatter prints one decimal.
+/files/roadmap-2008-scorecard/,1,EXTRA-4,2019 shortfalls 1150 / 1350 / 170 / 43 / 7.5 / no priced FP8 card,1150 / 1350 / 170 / 42.7 / 7.53 / none,ran code,reproduced,results/sensitivity-2019.csv:2–7 in page order. Consistent with page rounding.
+/files/roadmap-2008-scorecard/,1,EXTRA-5,Dec 2026 shortfalls 280 / 330 / 130 / 12 / 3.6 / 3.6,279 / 332 / 130 / 12 / 3.56 / 3.63,ran code,reproduced,Same six readings and rows as EXTRA-4.
+/files/roadmap-2008-scorecard/,1,EXTRA-6,around 2040,2040.4,ran code,reproduced,Observed-rate scenario for 1e18 FLOP/s. results/rerun-with-observed-rate.csv:2.
+/files/roadmap-2008-scorecard/,1,EXTRA-7,8/8 commodity dates; 8/9 memory dates; 8/8 supercomputer dates with revised base,8/8; 8/9; 8/8,ran code,reproduced,results/table-reproduction.csv:2–18. The exceptional memory crossing is 2033.996 against printed 2034.
+/files/roadmap-2008-scorecard/,1,EXTRA-8,6.3 / 6.5 years for whole systems; 17.5 / 14.5 for RAM,6.3 / 6.5; 17.5 / 14.5,ran code,reproduced,"Fit / endpoint years per tenfold gain. results/trends.csv:2,8."
+/files/roadmap-2008-scorecard/,1,EXTRA-9,2023 RAM about 1150 TB; Dec 2026 quotes 56–214 TB,1150 TB; 56.3 / 86.8 / 214 TB,ran code,reproduced,Per million 2007 dollars. results/roadmap-equivalent-year.csv:6–9.
+/files/roadmap-2008-scorecard/,1,EXTRA-10,Nov 2026 No. 500 about 1/160 of formula,0.00639 (about 1/156.5),ran code,reproduced,results/versus-roadmap-lines.csv:13. Consistent with the rounded page figure.
+/files/roadmap-2008-scorecard/,2,EXTRA-1,README Get the files: all listed files and valid hashes,24/24 fetched and 24/24 SHA-256 OK,ran code,reproduced,Fresh empty _get/. Manifest downloaded separately and matched the supplied manifest.
+/files/roadmap-2008-scorecard/,2,EXTRA-2,README byte-for-byte reproduction,11 regenerated files identical,ran code,reproduced,9 CSVs and 2 SVGs. Recursive diff also included the unchanged summary.txt. Both root figure copies matched the regenerated figures.
+/files/roadmap-2008-scorecard/,2,EXTRA-3,README saved summary equals stdout,byte-identical,ran code,reproduced,Compared live stdout to results/summary.txt and first-run capture to the preserved summary.
+/files/roadmap-2008-scorecard/,2,EXTRA-4,6.3–6.5 years per tenfold gain in flagship FLOP/s per dollar,6.3 and 6.5,ran code,reproduced,results/trends.csv line 2. Fitted slope and endpoints respectively.
+/files/roadmap-2008-scorecard/,2,EXTRA-5,14.5–17.5 years per tenfold gain in RAM per dollar,17.5 and 14.5,ran code,reproduced,results/trends.csv line 8. Fitted slope and endpoints respectively.
+/files/brain-compute-forecasts/,1,EXTRA-1,1/88 (2019 dense 16-bit),1/87.472067,ran code,differs,Nearest integer denominator is 87. K99c in sensitivity.csv line 38; calculated before CSV rounding.
+/files/brain-compute-forecasts/,1,EXTRA-2,1/644 (2019 nominal FP32),1/644.534413,ran code,differs,Nearest integer denominator is 645. K99c in sensitivity.csv line 37; calculated before CSV rounding.
+/files/brain-compute-forecasts/,1,EXTRA-3,37 consumer cards,37 distinct card names,ran code,reproduced,data/README_sources.md line 11 says 34.
+/files/brain-compute-forecasts/,1,EXTRA-4,5 / 5 / 7 including variants,5 / 5 / 7,ran code,reproduced,"results/tally.csv lines 2–5, last column."
+/files/brain-compute-forecasts/,1,EXTRA-5,All six top-machine forecasts met; four on time,4 on time / 2 late,ran code,reproduced,Six scored TOP500 rows from score_all.
+/files/brain-compute-forecasts/,1,EXTRA-6,Two years of grace change no main verdict,0 changes,ran code,reproduced,Compared verdict columns for scored=yes.
+/files/brain-compute-forecasts/,1,EXTRA-7,about 4.3 years per tenfold gain for fastest machine,4.34,ran code,reproduced,"results/trends.csv line 5, TOP500 Rmax."
+/files/brain-compute-forecasts/,1,EXTRA-8,Five linked CSVs and three linked SVGs,8 of 8 byte-identical,ran code,reproduced,Three figures appear under results/ when regenerated. summary.txt is an additional output without a published baseline (HTTP 404).
+/files/brain-compute-forecasts/,1,EXTRA-9,"FP32 variants 1/321, 1/177, 1/71","1/321.340, 1/177.181, 1/70.852",ran code,reproduced,"K01b2, K05b, K05g in sensitivity.csv. The page uses whole-number denominators."
+/files/brain-compute-forecasts/,1,EXTRA-10,"2019 modelled PC 1/1,449",1/1449.275,ran code,reproduced,K99c constant 1999 dollars; one PC including the allowance for other parts.
+/files/brain-compute-forecasts/,2,EXTRA-1,README Get the files: every listed file passes SHA-256,24/24 downloaded and matched,ran code,reproduced,Fresh empty _get/. The downloaded manifest also matches the supplied manifest byte for byte.
+/files/brain-compute-forecasts/,2,EXTRA-2,README byte-for-byte reproduction,9/9 results identical and 3/3 top-level figure copies identical,ran code,reproduced,Recursive diff and figure comparisons produced no differences. All 24 manifest checks passed again after tests.
+/files/brain-compute-forecasts/,2,EXTRA-3,1/438 and 1/312 and 1/144 and 1/79,1/438 and 1/312 and 1/144 and 1/79,ran code,reproduced,Article FP32 table in forecast order. Reciprocals from score_all rounded to the nearest integer.
+/files/brain-compute-forecasts/,2,EXTRA-4,5 / 5 / 7 including variants,5 / 5 / 7,ran code,reproduced,Every due passage counted separately. Regenerated results/tally.csv lines 2–5 last column.
+/files/brain-simulation-forecasts/,1,EXTRA-1,fig-scale.svg,results/fig-scale.svg,ran code,reproduced,Only path difference in recursive diff. Generated SVG matches the published root SVG byte for byte.
+/files/brain-simulation-forecasts/,1,EXTRA-2,4 result CSVs and summary.txt,5 byte-identical files,ran code,reproduced,Compared regenerated results to the saved published results.
+/files/brain-simulation-forecasts/,1,EXTRA-3,4 input CSVs,4 byte-identical files,ran code,reproduced,Rebuilt from data/build_inputs.py after scoring the original files.
+/files/brain-simulation-forecasts/,1,EXTRA-4,4 / 5 / 3 if the mouse manuscript holds,,not obtained,not repeated,Conditional scenario on the page. The bundle has no simulation row for that manuscript.
+/files/brain-simulation-forecasts/,2,EXTRA-1,Every manifest entry downloads and verifies,16 of 16 fetched and SHA-256 OK,ran code,reproduced,README.md lines 10–13 run verbatim in a new empty _get/. Manifest also fetched and matched the supplied manifest.
+/files/brain-simulation-forecasts/,2,EXTRA-2,Byte-identical results,6 of 6 identical,ran code,reproduced,Recursive diff against saved results was empty. Regenerated SVG also matched the top-level figure.
+/files/brain-simulation-forecasts/,2,EXTRA-3,Byte-identical input tables,4 of 4 identical,ran code,reproduced,data/build_inputs.py regenerated the four CSVs. Recursive data diff was empty.
+/files/brain-simulation-forecasts/,2,EXTRA-4,60 times slower with 5% of Modha's target synapses,60 times slower with 5%,ran code,reproduced,November 2022 simulation S08. Last line of results/summary.txt reports 1e13 / 2e14 = 0.05.
+/files/brain-simulation-forecasts/,2,EXTRA-5,4 / 5 / 3 if the mouse manuscript holds,,not obtained,not repeated,Conditional article scenario. The published scorer prints no tally for this scenario.
+/files/connectome-forecasts/,1,EXTRA-1,7 / 3 / 2,7 / 3 / 2,ran code,reproduced,One year of grace. Regenerated tally.csv line 3.
+/files/connectome-forecasts/,1,EXTRA-2,4 / 6 / 2,4 / 6 / 2,ran code,reproduced,Conference abstracts excluded. Regenerated tally.csv line 7.
+/files/connectome-forecasts/,1,EXTRA-3,5 / 6 / 1,5 / 6 / 1,ran code,reproduced,Loose reading. Regenerated tally.csv line 5.
+/files/connectome-forecasts/,1,EXTRA-4,5 / 4 / 2 / 1,5 / 4 / 2 / 1,ran code,reproduced,Permissive reading. Last category is already existed. Regenerated tally.csv line 6.
+/files/connectome-forecasts/,1,EXTRA-5,18 listed without a score,18,ran code,reproduced,Counted unscored records in regenerated forecasts.csv.
+/files/connectome-forecasts/,1,EXTRA-6,18 map entries,18,ran code,reproduced,Input builder printed 18 maps.
+/files/connectome-forecasts/,1,EXTRA-7,6 to 48 days,6 to 48 days,ran code,reproduced,Four on-time whole-fly-brain forecasts. The fifth on-time forecast concerned the optic lobe and preceded its report by 159 days.
+/files/connectome-forecasts/,1,EXTRA-8,fig-timeline.svg,results/fig-timeline.svg,ran code,differs,Path only. cmp confirmed identical SVG bytes.
+/files/connectome-forecasts/,1,EXTRA-9,8 of 12 due rows about the fruit fly,8 of 12,ran code,reproduced,Four fly_brain plus two fly_cns plus one composite brain and cord plus one optic lobe.
+/files/connectome-forecasts/,2,EXTRA-1,all manifest entries fetched and checksums pass (README),130 of 130 fetched and SHA-256 OK,ran code,reproduced,Used README.md lines 10–13 verbatim in empty _get/. Downloaded manifest also matches the supplied manifest.
+/files/connectome-forecasts/,2,EXTRA-2,byte-identical results (README),7 of 7 identical,ran code,reproduced,diff -r of published and regenerated results/ was empty. Top-level SVG also matched.
+/files/connectome-forecasts/,2,EXTRA-3,byte-identical input tables (README),3 of 3 identical,ran code,reproduced,"data/build_inputs.py regenerated forecasts.csv, targets.csv and maps.csv. Recursive data diff empty."
+/files/connectome-forecasts/,2,EXTRA-4,7 / 3 / 2 with one year of grace,7 / 3 / 2,ran code,reproduced,results/tally.csv line 3.
+/files/connectome-forecasts/,2,EXTRA-5,4 / 6 / 2 without conference abstracts,4 / 6 / 2,ran code,reproduced,results/tally.csv line 7.
+/files/connectome-forecasts/,2,EXTRA-6,5 / 6 / 1 under the loose reading,5 / 6 / 1,ran code,reproduced,results/tally.csv line 5.
+/files/connectome-forecasts/,2,EXTRA-7,5 / 4 / 2 / 1 under the permissive reading,5 / 4 / 2 / 1,ran code,reproduced,results/tally.csv line 6. Final category is already existed.
+/files/connectome-forecasts/,2,EXTRA-8,all five on-time statements in 2023 within six months of report; four whole-fly-brain statements six to 48 days ahead,5 in 2023; 6–159 days overall; 6–48 days for the four,ran code,reproduced,Days from made to met_on in regenerated scorecard.csv. JAN23b (optic lobe) was 159 days.
+/files/connectome-forecasts/,2,EXTRA-9,156 files and 4.4 million lines,156 files and 4382488 lines,ran code,reproduced,979254737 PDF bytes. All 156 local SHA-256 values match the saved published pins. Regenerated abstract_search/files.csv identical.
+/files/connectome-forecasts/,2,EXTRA-10,703 passages,703 passages,ran code,reproduced,156 fresh passage files contain 703 passage headers. Regenerated abstract_search/log.csv is byte-identical (2652 data rows).
+/files/connectome-forecasts/,2,EXTRA-11,4 / 5 / 2 / 1 with the alternative 2022 abstract reading,4 / 5 / 2 / 1,ran code,reproduced,results/tally.csv line 8. One forecast concerns an already reported result.
+/files/worm-wiring-or-proximity/,1,EXTRA-1,Results table (7 distance/total rows),"All counts, model correlations, differences, intervals and train–test correlations agree at displayed precision.",ran code,reproduced,"25–40 µm real r is -0.000276, displayed as 0.000."
+/files/worm-wiring-or-proximity/,1,EXTRA-2,Relative STAM correlations 0.809 / 0.233 / 0.690,0.808877 / 0.232553 / 0.689860,ran code,reproduced,Real / shuffled / fully connected. The page reports the two failed pre-set checks correctly.
+/files/worm-wiring-or-proximity/,1,EXTRA-3,Earlier model far +0.043 (+0.004 to +0.081),+0.042808 (+0.003857 to +0.081213),ran code,reproduced,Exploratory v3 release.
+/files/worm-wiring-or-proximity/,1,EXTRA-4,Activity correlation far +0.075 (+0.035 to +0.113),+0.074873 (+0.035030 to +0.113085),ran code,reproduced,Descriptive interval.
+/files/worm-wiring-or-proximity/,1,EXTRA-5,536 directly wired far pairs; -0.005 (-0.10 to +0.10),536; -0.005420 (-0.102543 to +0.101331),ran code,reproduced,STAMs.
+/files/worm-wiring-or-proximity/,1,EXTRA-6,Direct connections: 22% near; 3% at >=40; shuffled 8–9%,21.608%; 2.9573%; shuffled 8.2902–8.8945%,ran code,reproduced,All ordered off-diagonal pairs in the 154-neuron wiring masks.
+/files/worm-wiring-or-proximity/,1,EXTRA-7,Published analysis outputs,6/6 byte-identical,ran code,reproduced,Five CSVs plus summary.json. The seventh file is an existing timing note and was not regenerated.
+/files/worm-wiring-or-proximity/,2,EXTRA-1,All files listed in MANIFEST.sha256 pass checksum verification,17/17 downloaded and matched,ran code,reproduced,README.md lines 10–13 in empty _get/. Manifest itself fetched separately and identical to supplied manifest.
+/files/worm-wiring-or-proximity/,2,EXTRA-2,Published bundle result files,6/6 regenerated outputs byte-identical,ran code,reproduced,Five CSVs and summary.json. diff -r found no differences across the entire directory.
+/files/worm-wiring-or-proximity/,2,EXTRA-3,214 s per training step,213.8 s,read from published file,read from published results,results/step5_timing.txt line 8. The timing note was unchanged. No refit or timing repeat.
+/files/worm-wiring-or-proximity/,2,EXTRA-4,0.809 / 0.233 / 0.690,0.808877 / 0.232553 / 0.689860,ran code,reproduced,Current STAM relative correlations for real wiring / shuffled / fully connected. The article correctly reports that the first misses the pre-set 0.82 ± 0.01 criterion.
+/files/worm-wiring-or-proximity/,2,EXTRA-5,Earlier release 0.9195 and far +0.043 (+0.004 to +0.081),0.9194929573 and +0.0428081419 (+0.0038566319 to +0.0812132486),ran code,reproduced,Exploratory v3 STAM results in regenerated summary.json.
+/files/worm-wiring-or-proximity/,2,EXTRA-6,Far activity-correlation advantage +0.075 (+0.035 to +0.113),+0.074873 (+0.035030 to +0.113085),ran code,reproduced,Descriptive corr interval. The primary targets use stams.
+/files/worm-wiring-or-proximity/,2,EXTRA-7,Seven distance-table rows,All seven agree at displayed precision,ran code,reproduced,Compared counts and all displayed correlations and cluster interval endpoints from the regenerated STAM rows to the article Results table.
+/files/worm-contact-vs-distance/,1,EXTRA-1,-0.021 to 0.035 and -0.019 to 0.0399,-0.020977 to 0.034907 and -0.019241 to 0.039874,ran code,reproduced,S1 intervals
+/files/worm-contact-vs-distance/,1,EXTRA-2,0.011 (-0.013 to 0.035) and 0.009 (-0.014 to 0.033),0.010651 (-0.013006 to 0.035130) and 0.008961 (-0.014406 to 0.033232),ran code,reproduced,S2 synapse given distance and contact
+/files/worm-contact-vs-distance/,1,EXTRA-3,0.021 (-0.003 to 0.048) both,0.020989 (-0.002966 to 0.047589) both,ran code,reproduced,S2 synapse given distance
+/files/worm-contact-vs-distance/,1,EXTRA-4,0.023 (-0.006 to 0.054) and 0.020 (-0.009 to 0.049),0.023168 (-0.006277 to 0.053523) and 0.019956 (-0.008778 to 0.049454),ran code,reproduced,S3 absolute response
+/files/worm-contact-vs-distance/,1,EXTRA-5,0.021 (-0.010 to 0.051) and 0.025 (-0.006 to 0.055),0.021000 (-0.009689 to 0.051148) and 0.024790 (-0.005592 to 0.055485),ran code,reproduced,S7 any contact
+/files/worm-contact-vs-distance/,1,EXTRA-6,7009 pairs; 0.038 (0.007 to 0.071) and 0.025 (-0.007 to 0.056),7009 pairs; 0.037628 (0.007435 to 0.070816) and 0.024636 (-0.006969 to 0.055592),ran code,reproduced,S5 training split
+/files/worm-contact-vs-distance/,1,EXTRA-7,15681 pairs; 0.032 (0.015 to 0.049) and 0.030 (0.014 to 0.048),15681 pairs; 0.031724 (0.015299 to 0.049490) and 0.030330 (0.013583 to 0.048056),ran code,reproduced,S6 Randi atlas
+/files/worm-contact-vs-distance/,1,EXTRA-8,812 pairs; 0.051 (-0.021 to 0.119) and 0.026 (-0.049 to 0.096),812 pairs; 0.050567 (-0.020979 to 0.119293) and 0.025649 (-0.048718 to 0.095902),ran code,reproduced,S4 under 10 µm
+/files/worm-contact-vs-distance/,1,EXTRA-9,1078 pairs; 0.000 (-0.063 to 0.061) and 0.021 (-0.041 to 0.088),1078 pairs; 0.000266 (-0.063423 to 0.061218) and 0.020992 (-0.041250 to 0.088017),ran code,reproduced,S4 10 to under 15 µm
+/files/worm-contact-vs-distance/,1,EXTRA-10,5246 pairs; 0.015 (-0.018 to 0.049) and 0.020 (-0.013 to 0.055),5246 pairs; 0.014611 (-0.017808 to 0.048534) and 0.020309 (-0.013118 to 0.054649),ran code,reproduced,S4 at least 15 µm
+/files/worm-contact-vs-distance/,1,EXTRA-11,49% and 56%; 22% and 25%,0.486453 and 0.561576; 0.217778 and 0.251111,ran code,reproduced,Contact fractions under 10 and at least 40 µm
+/files/worm-contact-vs-distance/,1,EXTRA-12,-0.18 and -0.17; 0.79; 13%,-0.180498 and -0.174619; 0.788918; 0.130045,ran code,reproduced,Contact vs distance; between-map agreement; direct synapse fraction
+/files/worm-contact-vs-distance/,1,EXTRA-13,126/120/94; 173/158,126/120/94; 173/158,ran code,reproduced,Neuron counts (eligible/contributing/stimulated for primary; eligible/contributing for atlas)
+/files/worm-contact-vs-distance/,1,EXTRA-14,not replicate,not replicated,ran code,reproduced,Protocol verdict in regenerated summary.json.
+/files/worm-contact-vs-distance/,1,EXTRA-15,All-pair upper bounds ≤0.071; within-bin maxima 0.119 under 10 µm and 0.088 for 10–15 µm,0.070816; 0.119293; 0.088017,ran code,reproduced,Maxima in regenerated partial_correlations.csv agree at the displayed precision.
+/files/worm-contact-vs-distance/,2,EXTRA-1,README: fetch and verify every manifest entry,16 of 16 fetched and verified,ran code,reproduced,Ran Get the files verbatim in a newly created _get/. Manifest itself also matches the supplied copy.
+/files/worm-contact-vs-distance/,2,EXTRA-2,published result files,4 of 4 regenerated files byte-identical,ran code,reproduced,Recursive diff was empty. NOTICE.md also matched and is supplied documentation.
+/files/worm-contact-vs-distance/,2,EXTRA-3,0.011 (-0.013 to 0.035); 0.009 (-0.014 to 0.033),0.011 (-0.013 to 0.035); 0.009 (-0.014 to 0.033),ran code,reproduced,Synapse given contact and distance; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-4,0.021 (-0.003 to 0.048); same for adult,0.021 (-0.003 to 0.048) on both maps,ran code,reproduced,Synapse given distance; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-5,0.023 (-0.006 to 0.054); 0.020 (-0.009 to 0.049),0.023 (-0.006 to 0.054); 0.020 (-0.009 to 0.049),ran code,reproduced,Absolute response; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-6,0.021 (-0.010 to 0.051); 0.025 (-0.006 to 0.055),0.021 (-0.010 to 0.051); 0.025 (-0.006 to 0.055),ran code,reproduced,Any contact; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-7,0.038 (0.007 to 0.071); 0.025 (-0.007 to 0.056),0.038 (0.007 to 0.071); 0.025 (-0.007 to 0.056),ran code,reproduced,"Training split, 7009 pairs; regenerated output at article precision where applicable."
+/files/worm-contact-vs-distance/,2,EXTRA-8,0.032 (0.015 to 0.049); 0.030 (0.014 to 0.048),0.032 (0.015 to 0.049); 0.030 (0.014 to 0.048),ran code,reproduced,"Randi atlas, 15681 pairs; regenerated output at article precision where applicable."
+/files/worm-contact-vs-distance/,2,EXTRA-9,0.051 (-0.021 to 0.119); 0.026 (-0.049 to 0.096),0.051 (-0.021 to 0.119); 0.026 (-0.049 to 0.096),ran code,reproduced,"Under 10 µm, 812 pairs; regenerated output at article precision where applicable."
+/files/worm-contact-vs-distance/,2,EXTRA-10,0.000 (-0.063 to 0.061); 0.021 (-0.041 to 0.088),0.000 (-0.063 to 0.061); 0.021 (-0.041 to 0.088),ran code,reproduced,"10 to <15 µm, 1078 pairs; regenerated output at article precision where applicable."
+/files/worm-contact-vs-distance/,2,EXTRA-11,0.015 (-0.018 to 0.049); 0.020 (-0.013 to 0.055),0.015 (-0.018 to 0.049); 0.020 (-0.013 to 0.055),ran code,reproduced,"At least 15 µm, 5246 pairs; regenerated output at article precision where applicable."
+/files/worm-contact-vs-distance/,2,EXTRA-12,-0.021 to 0.035; -0.019 to 0.0399,-0.021 to 0.035; -0.019 to 0.0399,ran code,reproduced,Additional synapse-controlled intervals; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-13,120 and 94,120 and 94,ran code,reproduced,Contributing and stimulated neurons; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-14,173 and 158,173 and 158,ran code,reproduced,Atlas eligible and contributing neurons; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-15,126,126,ran code,reproduced,Primary eligible neurons; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-16,"49%, 56%; 22%, 25%","49%, 56%; 22%, 25%",ran code,reproduced,Contact fractions below 10 µm and at least 40 µm; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-17,-0.18 and -0.17,-0.18 and -0.17,ran code,reproduced,Rank correlation of contact with distance; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-18,0.79,0.79,ran code,reproduced,Rank correlation between contact maps; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-19,13%,13%,ran code,reproduced,Direct synapse fraction; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-20,does not replicate,not replicated,ran code,reproduced,Article's verdict under its pre-registered rule; regenerated output at article precision where applicable.
+/files/worm-contact-vs-distance/,2,EXTRA-21,"about 30 seconds (article, Data and code)",179.57 seconds with fresh downloads,ran code,differs,README conditions its estimate on inputs already downloaded. No cached run timed.
+/files/shiu-screen-baselines/,1,EXTRA-1,18 tests passed,18 passed; 0 failed; 0 errors; 0 skipped,ran code,reproduced,unittest test_q032 ran in the fresh environment.
+/files/shiu-screen-baselines/,1,EXTRA-2,"scores_by_type.csv, metrics.csv, bootstrap.csv and power.csv byte for byte identical",4 of 4 byte-identical,ran code,reproduced,Preserved published results compared with the primary replay.
+/files/shiu-screen-baselines/,1,EXTRA-3,all independent agreement tolerances met,all tolerances met,ran code,reproduced,Ran the independent code and compare_impl.py. Also compared the independent scores CSV and four JSON files.
+/files/shiu-screen-baselines/,1,EXTRA-4,"P2 ranks bract 98th, rattle 97th, tentacular 9th and usnea 40th; P3 ranks bract and rattle the same","98, 97, 9, 40; P3 98, 97",ran code,reproduced,Ranks from regenerated independent scores.
+/files/shiu-screen-baselines/,1,EXTRA-5,47 negative P2; 9 zero; 93 tied at zero in model including 4 positives,"47; 9; 93 including marge, phantom, tentacular and usnea",ran code,reproduced,Counts from regenerated independent scores.
+/files/shiu-screen-baselines/,1,EXTRA-6,10/1/4/91 reconstructed; 10/3/4/89 literal,10/1/4/91; 10/3/4/89,ran code,reproduced,TP/FP/FN/TN from the control replay.
+/files/shiu-screen-baselines/,1,EXTRA-7,P1 0.37/0.67/0.41; P3 0.52/0.72/0.55; 200 Hz 0.73/0.84/0.91; shortest path 0.27/0.77/0.35,P1 0.37/0.67/0.41; P3 0.52/0.72/0.55; 200 Hz 0.73/0.84/0.91; shortest path 0.27/0.77/0.35,ran code,reproduced,AP/AUROC/top-11 precision. Model and P2 top-11 precision also agree at 0.91 and 0.45.
+/files/shiu-screen-baselines/,1,EXTRA-8,"P1 +0.35 [+0.13,+0.59] / +0.18 [+0.06,+0.31]; P3 +0.20 [-0.07,+0.45] / +0.13 [-0.06,+0.34]","P1 +0.35 [+0.13,+0.59] / +0.18 [+0.06,+0.31]; P3 +0.20 [-0.07,+0.45] / +0.13 [-0.06,+0.34]",ran code,reproduced,Secondary model-minus-predictor AP / AUROC. Rounded once from results/bootstrap.csv.
+/files/shiu-screen-baselines/,1,EXTRA-9,median interval widths 0.38–0.51 AP and 0.22–0.30 AUROC; no setting reached 80% AP detection,0.379–0.512 AP; 0.217–0.302 AUROC; maximum AP detection 0.767,ran code,reproduced,Across the 18 synthetic settings of power.py.
+/files/shiu-screen-baselines/,1,EXTRA-10,106 screened types; 14 positive; 92 negative; 106 identical type maps,106; 14; 92; 106 of 106,ran code,reproduced,Table build and cross-check of root-ID sets against the pinned Ryan archive.
+/files/shiu-screen-baselines/,1,EXTRA-11,Published results/summary.txt line 1,New UTC time and commit None,ran code,differs,Only line 1 changed. All scientific values and verdicts match.
+/files/shiu-screen-baselines/,1,EXTRA-12,Published runs/log.jsonl: 285 records,287 records,ran code,differs,The two new records are analysis start and analysis done. The published prefix is intact.
+/files/shiu-screen-baselines/,1,EXTRA-13,No replay rates file in the published results directory,positive_control_rates_replay.csv added,ran code,differs,New filename; contents match the published positive_control_rates.csv byte for byte.
+/files/shiu-screen-baselines/,1,EXTRA-14,REPLAY=1 ./run_all.sh; no manual steps,direct execution denied; sh run_all.sh succeeded,ran code,differs,In the reader download run_all.sh lacked execute permission. The environment's Python was selected with PY.
+/files/shiu-screen-baselines/,2,EXTRA-1,README Get the files: every manifest entry fetched and verified,36/36 fetched; 36/36 OK,ran code,reproduced,Exact download block in empty _get; MANIFEST.sha256 itself fetched separately.
+/files/shiu-screen-baselines/,2,EXTRA-2,18 tests passed,18 ran; 18 passed; 0 failed; 0 skipped,ran code,reproduced,run_all.sh invoked unittest; 21.091 seconds.
+/files/shiu-screen-baselines/,2,EXTRA-3,"scores_by_type.csv, metrics.csv, bootstrap.csv and power.csv byte-identical",4/4 byte-identical,ran code,reproduced,Directory diff against preserved results. Rebuilt data/screen_types.csv and data/input_hashes.txt also matched.
+/files/shiu-screen-baselines/,2,EXTRA-4,README: summary.txt first line changes,Only line 1 differed; both timestamp and commit changed,ran code,reproduced,Git commit is None in the downloaded folder; scientific content is byte-identical.
+/files/shiu-screen-baselines/,2,EXTRA-5,README: two new log records,285 original records preserved; 2 appended,ran code,reproduced,runs/log.jsonl added analysis start and analysis done.
+/files/shiu-screen-baselines/,2,EXTRA-6,README: new replay file matches accepted rates,positive_control_rates_replay.csv byte-identical to accepted rates,ran code,reproduced,cmp against _published_results/positive_control_rates.csv.
+/files/shiu-screen-baselines/,2,EXTRA-7,All independent agreement tolerances met; metric and interval discrepancies at most 3e-16,All passed; largest discrepancies 1.6653345369377348e-16 and 2.8449465006019636e-16 respectively,ran code,reproduced,Reran independent implementation; all 5 outputs and regenerated agreement report byte-identical to their published versions.
+/files/shiu-screen-baselines/,2,EXTRA-8,Results article: six point-metric rows and three interval rows,All entries matched at two decimal places,ran code,reproduced,"Checked AP, AUROC and precision among top 11 for all six predictors; AP and AUROC differences and both bounds for P2, P1 and P3."
+/files/survey-40-percent/,1,EXTRA-1,1 agreed cell changed,2 override entries; 1 changed,ran code,differs,agreement.py counts entries including unchanged C04 exact=0. Page is correct about actual changes.
+/files/survey-40-percent/,1,EXTRA-2,Q19 p about 0.04 moving endpoints only; 0.005 only when 1% answers move,endpoint-only p=0.0051 at clip 0.01,ran code,differs,"Same p for both methods at 0.01. Clipping to [0.01,0.99] leaves 1% answers unchanged."
+/files/survey-40-percent/,1,EXTRA-3,Q14 D=0.04; p=0.011,0.04; 0.0109,ran code,reproduced,Matches at page precision.
+/files/survey-40-percent/,1,EXTRA-4,middle halves 20–75 / 34.5–81 / 10–60,20–75 / 34.5–81 / 10–60,ran code,reproduced,Q14/Q18/Q19.
+/files/survey-40-percent/,1,EXTRA-5,at least 50: 49% / 70% / 43%,49.12% / 69.96% / 42.60%,ran code,reproduced,At page precision.
+/files/survey-40-percent/,1,EXTRA-6,at most 10: 19% / 13% / 26%; Q19 at least 60: 30%,18.58% / 13.45% / 26.01%; 29.60%,ran code,reproduced,At page precision.
+/files/survey-40-percent/,1,EXTRA-7,means 45.6 / 58.7 / 39.1,45.63 / 58.68 / 39.09,ran code,reproduced,At page precision.
+/files/survey-40-percent/,1,EXTRA-8,cohort medians 30 vs 50; 30 vs 40 (25 and 198 answers),30 vs 50; 30 vs 40 (25 and 198 answers),ran code,reproduced,Q14 then Q19.
+/files/survey-40-percent/,1,EXTRA-9,median guess 40,40,ran code,reproduced,Q15.
+/files/survey-40-percent/,1,EXTRA-10,48 screened; 8 author texts; 2 exact author texts,48; 8; 2,ran code,reproduced,Reader count from published screening and retelling rows plus regenerated final codes.
+/files/survey-40-percent/,1,EXTRA-11,23 decisions; 21 followed coder B,23; 21,ran code,reproduced,Reconciliation vs both rounds of coder B codes.
+/files/survey-40-percent/,1,EXTRA-12,19 lost conditions (14 coder A; 19 coder B); exact 7 coder A and 4 coder B,19 (14; 19); 7 and 4,ran code,reproduced,Regenerated agreement.json.
+/files/survey-40-percent/,1,EXTRA-13,100% agreement for share / revival / average; 88% / 81% / 88% / 54% for people / conditions / exact / other,100% for all three; 23/26 / 21/26 / 23/26 / 14/26,ran code,reproduced,Percentages match when rounding directly from counts.
+/files/survey-40-percent/,2,EXTRA-1,README: all manifest files; checksums pass,31/31 downloaded; 31/31 OK,ran code,reproduced,README lines 10–13 in empty _get/. The manifest itself downloaded separately.
+/files/survey-40-percent/,2,EXTRA-2,README: results byte for byte,2/2 identical,ran code,reproduced,diff -r on summary.json and distribution.csv after analyze.py.
+/files/survey-40-percent/,2,EXTRA-3,Published final_codes.csv and agreement.json,2/2 identical,ran code,reproduced,Both diffs against the copies saved before agreement.py were empty.
+/files/survey-40-percent/,2,EXTRA-4,D = 0.04; p = 0.011,D = 0.04; p = 0.0109,ran code,reproduced,Q14 dip test at primary clip; matches at page precision.
+/files/survey-40-percent/,2,EXTRA-5,20–75 / 34.5–81 / 10–60,20–75 / 34.5–81 / 10–60,ran code,reproduced,Middle half of answers for Q14/Q18/Q19.
+/files/survey-40-percent/,2,EXTRA-6,49% / 70% / 43%,49.12% / 69.96% / 42.60%,ran code,reproduced,Answered 50 or more; matches at page precision.
+/files/survey-40-percent/,2,EXTRA-7,19% / 13% / 26%,18.58% / 13.45% / 26.01%,ran code,reproduced,Answered 10 or less; matches at page precision.
+/files/survey-40-percent/,2,EXTRA-8,45.6 / 58.7 / 39.1,45.63 / 58.68 / 39.09,ran code,reproduced,Means; matches at page precision.
+/files/survey-40-percent/,2,EXTRA-9,30%,29.60%,ran code,reproduced,Q19 answered 60 or more; matches to the nearest percent.
+/files/survey-40-percent/,2,EXTRA-10,33 / 279; 30 / 50; 30 / 40; 25 / 198,33 / 279; 30 / 50; 30 / 40; 25 / 198,ran code,reproduced,ENGRAM / GENERAL: respondents; Q14 medians; Q19 medians; Q19 answer counts.
+/files/survey-40-percent/,2,EXTRA-11,40,40,ran code,reproduced,Median Q15 guess of others' decoding median.
+/files/survey-40-percent/,2,EXTRA-12,48; 8 of 26; 2 of 8,48; 8 of 26; 2 of 8,ran code,reproduced,Published screening rows; author_text=yes; those author texts whose regenerated exact code is 1.
+/files/survey-40-percent/,2,EXTRA-13,19; 14 / 19; 7 / 4; 23,19; 14 / 19; 7 / 4; 23,ran code,reproduced,Conditions dropped in final codes; coder A/coder B conditions dropped; coder A/coder B exact; disagreements reconciled.
+/files/survey-40-percent/,2,EXTRA-14,88% / 81% / 88% / 54%; complete on three other codes,23/26 / 21/26 / 23/26 / 14/26; 26/26 on each other code,ran code,reproduced,"People / in principle / exact / other question. Rounded directly from cell counts, at whole-percent precision."
+/files/survey-40-percent/,2,EXTRA-15,about 0.04 / about 0.04 / 0.005 / about 0.04; 0.0005,0.0414 / 0.0414 / 0.0051 / 0.0356; 0.0005,ran code,reproduced,Q19 dip p-values at four endpoint-only settings; final value clips all out-of-range answers at 2.5%. Matches page precision.
+/files/uploading-survey-numbers/,1,EXTRA-1,38.34% (mind reading),1003 of 2616 (38.34%),ran code,reproduced,Regenerated pnas_summary.json lines 8 and 18 and 25.
+/files/uploading-survey-numbers/,1,EXTRA-2,21.53% (uploading agreement among all respondents),21.53%,ran code,reproduced,Regenerated pnas_summary.json line 53. Includes all 2657 respondents in the denominator.
+/files/uploading-survey-numbers/,1,EXTRA-3,26.4% neutral and 51.7% disagree,26.4% and 51.74%,ran code,reproduced,Regenerated pnas_summary.json lines 62–63. Matches at page precision.
+/files/uploading-survey-numbers/,1,EXTRA-4,49.1% / 70.0% / 42.6% at or above 50% (Q14/Q18/Q19),49.12% / 69.96% / 42.6%,read from published file,read from published results,results/common_measure.csv lines 3–5. Matches at page precision. Missing sibling summary prevented regeneration.
+/files/uploading-survey-numbers/,2,EXTRA-1,README promises all manifest files and valid checksums,16 of 16 downloaded and passed SHA-256,ran code,reproduced,README lines 10–13 executed verbatim in empty _get/. Downloaded manifest also matched the supplied manifest.
+/files/uploading-survey-numbers/,2,EXTRA-2,README promises byte-identical results,4 of 4 identical,ran code,reproduced,Recursive diff of fresh outputs against _published_results had no differences.
+/files/uploading-survey-numbers/,2,EXTRA-3,21.53% of all 2657,21.53%,ran code,reproduced,All respondents including 40 blanks.
+/files/uploading-survey-numbers/,2,EXTRA-4,1003 of 2616 (38.34%),1003 of 2616 (38.34%),ran code,reproduced,Adjacent mind-reading item p15.
+/files/uploading-survey-numbers/,2,EXTRA-5,PNAS paper gives 21.85%,21.86%,ran code,differs,Recount exceeds the original paper by 0.01 percentage points as the page reports. The exact page recount is Q047-1.
+/files/uploading-survey-numbers/,2,EXTRA-6,26.4% neutral and 51.7% disagree,26.40% and 51.74%,ran code,reproduced,Matches the page at one decimal place.
+/files/uploading-survey-numbers/,2,EXTRA-7,Q14 49.1% / 45.1% and Q18 70.0% / 61.9% and Q19 42.6% / 34.5%,49.12 / 45.13 and 69.96 / 61.88 and 42.60 / 34.53 percent,ran code,reproduced,At least 50% / strictly above 50%. Code reads the companion summary. Values match the page after rounding.
+/files/uploading-survey-numbers/,2,EXTRA-8,Q16 counts 624/730/691/473/99 and Q15 counts 322/656/635/784/219,624/730/691/473/99 and 322/656/635/784/219,ran code,reproduced,Response categories 0 through 4 in the page recount table.
+/files/uploading-survey-numbers/,2,EXTRA-9,Research area 17.4–29.0% and age 15.8–28.6% and regions 17.0/21.8/47.1%,17.42–29.03% and 15.79–28.57% and 190/1118; 161/737; 48/102,ran code,reproduced,Page subgroup examples match at one decimal place using counts directly.
+/files/state-personhood-laws/,1,EXTRA-1,5 laws; 2 bills,5 laws; 2 bills,ran code,reproduced,"Checker groups give 5 enacted, 1 pending and 1 died."
+/files/state-personhood-laws/,1,EXTRA-2,1 enacted A; 3 enacted C; 1 enacted B3; 1 pending B1; 1 died C,1 enacted A; 3 enacted C; 1 enacted B3; 1 pending B1; 1 died C,ran code,reproduced,Group sizes and state memberships match the seven entries in the article table.
+/files/state-personhood-laws/,2,EXTRA-1,all manifest entries fetched and verified,5/5 fetched and SHA-256 OK,ran code,reproduced,README Get the files commands in empty _get/. The manifest itself also downloaded and matched the supplied manifest byte for byte.
+/files/state-personhood-laws/,2,EXTRA-2,5 enacted; 1 pending; 1 died,5 enacted; 1 pending; 1 died,ran code,reproduced,Compared checker groups with the seven statuses in the article table.
+/files/state-personhood-laws/,2,EXTRA-3,1 enacted A; 1 enacted B3; 3 enacted C,1 enacted A; 1 enacted B3; 3 enacted C,ran code,reproduced,"Tennessee is the sole enacted A. California is B3. Idaho, North Dakota and Utah are C. Compared published classifications only."
+/files/permutation-city-ai-column/,1,EXTRA-1,R=0 and N=2,R=0 and N=2,ran code,reproduced,Article lines 8 and 124 agree with the checker.
+/files/permutation-city-ai-column/,1,EXTRA-2,No forecasts,0 active forecasts,ran code,reproduced,Article line 8. The checker treats the absent optional forecasts.csv as empty.
+/files/permutation-city-ai-column/,1,EXTRA-3,D D D D D D N D U N D,D D D D D D N D U N D,ran code,reproduced,All 11 ordered row ID and label pairs in the article table match the published CSV.
+/files/permutation-city-ai-column/,2,EXTRA-1,all manifest files and valid SHA-256,10/10 fetched and verified,ran code,reproduced,README Get the files commands in an empty _get/ directory. Manifest itself also fetched.
+/files/permutation-city-ai-column/,2,EXTRA-2,0 R; 2 N; forecasts section dropped,R=0 N=2 forecasts=0,ran code,reproduced,N rows are 7 and 10. Checker counted zero forecast records.
+/files/right-to-leave-prior-work/,1,EXTRA-1,25 disagreements,25,ran code,reproduced,Page line 38; 25 generated disagreements and 25 reconciliation records. README.md:29 still says 24. Published disagreements.csv URL returned 404.
+/files/right-to-leave-prior-work/,1,EXTRA-2,52 screened plus one added,53,ran code,reproduced,"Page lines 36–37. Candidate and screening files have 53 records each; 22 yes, 5 merged, 26 no."
+/files/right-to-leave-prior-work/,1,EXTRA-3,"P1: 0 same, 10 partly, 3 conflicts; P2: 6 conflicts; P3: 0 same, 10 partly; P4: 3 same, 6 partly; P5: 5 conflicts","0, 10, 3; 6; 0, 10; 3, 6; 5",ran code,reproduced,Page lines 42–45; grouped regenerated final table by question and code.
+/files/right-to-leave-prior-work/,1,EXTRA-4,22 matrix rows; 16 conflict rows,22 and 16; all visible data cells matched,ran code,reproduced,Compared bundle-rendered rows with the two marked HTML tables. This compares visible cell text and order only.
+/files/right-to-leave-prior-work/,1,EXTRA-5,Published codes_a.csv: 110 cells,0 cells,ran code,differs,parse.py wrote only the header because no raw batches were published. Restored the published CSV before computing agreement.
+/files/right-to-leave-prior-work/,1,EXTRA-6,Published codes_b.csv: 110 cells,0 cells,ran code,differs,parse.py wrote only the header because no raw batches were published. Restored the published CSV before computing agreement.
+/files/right-to-leave-prior-work/,1,EXTRA-7,Published search/fetch_log.csv,Published prefix plus 53 new rows,ran code,differs,"The fetcher appends one record per URL, including failed downloads. Per-source status and hashes in journal."
+/files/right-to-leave-prior-work/,1,EXTRA-8,Published agreement.json and final_table.csv,Both byte-identical,ran code,reproduced,Compared each regenerated output with its pre-run backup.
+/files/right-to-leave-prior-work/,1,EXTRA-9,5 codes changed after review,"5 (3 reconciled, 2 agreed-code overrides)",ran code,reproduced,Page line 38. Three reconciliation reasons marked After review; two rows in overrides.csv.
+/files/right-to-leave-prior-work/,1,EXTRA-10,Codebook line 32: 69 non-silent quotations,72 for all 22 works; 69 for the first 21,ran code,differs,The three passages marked with […] match its list. The number needing normalisation could not be verified.
+/files/right-to-leave-prior-work/,2,EXTRA-1,README Get the files: every manifest entry verifies,36 of 36 fetched and SHA-256 matched,ran code,reproduced,Fresh empty _get directory. shasum exited 0.
+/files/right-to-leave-prior-work/,2,EXTRA-2,25 disagreements,25 data rows,ran code,reproduced,Counted generated disagreements.csv.
+/files/right-to-leave-prior-work/,2,EXTRA-3,README byte-for-byte regeneration,agreement.json and final_table.csv identical,ran code,reproduced,Compared against preserved published copies after running scripts and tests.
+/files/right-to-leave-prior-work/,2,EXTRA-4,README byte-for-byte regeneration of disagreements.csv,25 rows generated but no published copy,ran code,not repeated,Byte comparison unavailable. File absent from manifest and direct request returned HTTP 404.
+/files/right-to-leave-exit-literature/,1,EXTRA-1,4 of 12 (mean overlap 0.73),4 of 12 (mean overlap 0.73),ran code,reproduced,Reader aggregation using the set and Jaccard definitions in coding/build.py:46–53. Raw mean 0.7291666666666666.
+/files/right-to-leave-exit-literature/,1,EXTRA-2,4 texts,4 distinct quoted source IDs,ran code,reproduced,Counted source_text IDs in objections.csv. The historical source downloads were not repeated.
+/files/right-to-leave-exit-literature/,1,EXTRA-3,12 table rows,12 matching rows,ran code,reproduced,render_table.table() from the published final CSV and notes. Header and all 84 data cells agree in displayed text after accounting for emphasis.
+/files/right-to-leave-exit-literature/,1,EXTRA-4,2 answers; 9 partly; 1 does not answer; 0 not applicable,2; 9; 1; 0,ran code,reproduced,Counted the final-code column. Page values are from its table. Published totals also appear in README.md:5.
+/files/right-to-leave-exit-literature/,2,EXTRA-1,All manifest files and SHA-256 checks (README),27/27 fetched; 27/27 OK,ran code,reproduced,Exact README download commands in empty _get/. Manifest also matched the supplied copy.
+/files/right-to-leave-exit-literature/,2,EXTRA-2,Three outputs byte for byte (README),3/3 identical,ran code,reproduced,"Compared codes_b.csv, agreement.json and final_table.csv with pre-run copies."
+/files/right-to-leave-exit-literature/,2,EXTRA-3,4 of 12 (mean overlap 0.73),4 of 12 (mean overlap 0.729),ran code,reproduced,Identical sets of essay parts and mean Jaccard overlap. Matches at page precision.
+/files/right-to-leave-exit-literature/,2,EXTRA-4,Four source texts,4 distinct source ids,ran code,reproduced,Counted source_text in objections.csv.
+/files/right-to-leave-exit-literature/,2,EXTRA-5,Three disagreements; coder A kept twice and coder B adopted once,O03 and O05 coder A; O12 coder B,ran code,reproduced,Compared final code to both initial codes for the reconciled rows.
+/files/right-to-leave-exit-literature/,2,EXTRA-6,12 table rows; 2 answers / 9 partly / 1 does not answer,12 matching rows; 2 / 9 / 1,ran code,reproduced,"Compared each live table id and its coder A, coder B and final code with build.main(False)."
+/files/neural-data-laws/,1,EXTRA-1,,byte-identical,ran code,reproduced,Regenerated data/table.csv matches published table.csv; SHA-256 b306b908c708e36fab8bf23a8f296f4ff03f2c6881bc094a054bdb4fb339ad06.
+/files/neural-data-laws/,1,EXTRA-2,3,3,ran code,reproduced,Unresolved cells after adjudication; reader count of regenerated table.
+/files/neural-data-laws/,1,EXTRA-3,1 excluded; 1 heirs; 11 silent,1 no; 1 yes; 11 silent,ran code,reproduced,Reader count of q2_deceased.
+/files/neural-data-laws/,1,EXTRA-4,5,5,ran code,reproduced,State opt-in laws; reader count of q4_consent.
+/files/neural-data-laws/,1,EXTRA-5,5,5,ran code,reproduced,the AI coordinator structure answers changed from no to unclear; reader count of merged answers and reader annotations.
+/files/neural-data-laws/,2,EXTRA-1,every manifest entry passes,40 of 40,ran code,reproduced,README Get the files in empty _get/. All files fetched and shasum exited 0.
+/files/neural-data-laws/,2,EXTRA-2,byte-identical merged table,byte-identical,ran code,reproduced,Regenerated data/table.csv matches both published copies.
+/files/neural-data-laws/,2,EXTRA-3,,byte-identical,ran code,reproduced,data/make_texts.py regenerated data/texts.csv from its embedded rows. Both published copies match.
+/files/neural-data-laws/,2,EXTRA-4,3 unresolved disagreements,3,ran code,reproduced,Three cells of the regenerated table retain both answers.
+/files/neural-data-laws/,2,EXTRA-5,5 enacted state laws requiring prior consent,5,ran code,reproduced,The five opt-in rows in the regenerated table are CO CT MT VT-145 DE.
+/files/neural-data-laws/,2,EXTRA-6,11 tests,11 passed,ran code,reproduced,README test count. Zero failures errors or skips.
+/files/neural-data-laws/,2,EXTRA-7,byte-identical top-level and data CSVs,5 of 5 pairs identical,ran code,reproduced,Compared texts table reading_a reading_b and final as described in README.md line 43.
+/files/anatomical-gift-hipaa/,1,EXTRA-1,5 texts,5 texts,ran code,reproduced,Quote mode checked 52 quotations across the five texts.
+/files/anatomical-gift-hipaa/,1,EXTRA-2,3 differences,3 differences,ran code,reproduced,All concern the same answer field as stated on the page.
+/files/anatomical-gift-hipaa/,1,EXTRA-3,linked table.csv,byte-identical,ran code,reproduced,Regenerated data/table.csv matched the preserved published file by diff and SHA-256.
+/files/anatomical-gift-hipaa/,2,EXTRA-1,all manifest files with matching SHA-256,30 of 30,ran code,reproduced,README lines 10–13 run verbatim in empty _get/. Every listed file downloaded and passed shasum. The manifest itself also matched the supplied copy.
+/files/anatomical-gift-hipaa/,2,EXTRA-2,byte-identical table.csv,byte-identical,ran code,reproduced,Regenerated data/table.csv matched both preserved copies.
+/files/anatomical-gift-hipaa/,2,EXTRA-3,published texts.csv,byte-identical,ran code,reproduced,The bundled data/make_texts.py regenerated all five rows and matched both preserved copies.
+/files/oregon-assisted-dying-preservation/,1,EXTRA-1,published table.csv,byte-identical,ran code,reproduced,Regenerated data/table.csv matched the preserved table; diff exit 0.
+/files/oregon-assisted-dying-preservation/,1,EXTRA-2,5 differences; 3 settled; 2 shown,5 differences; 3 settled; 2 shown,ran code,reproduced,Article lines 56 and 185. Checker counted differences; final.csv lines 2–6 supplied the adjudications.
+/files/oregon-assisted-dying-preservation/,1,EXTRA-3,6 statutory texts; 3 rules; 1 guidance sheet,6 statutory texts; 3 rules; 1 guidance sheet,ran code,reproduced,Article line 30. Counted instrument ID prefixes from the bundle loader.
+/files/oregon-assisted-dying-preservation/,2,EXTRA-1,all manifest files; checksums pass,35 of 35 fetched; 35 of 35 OK,ran code,reproduced,README lines 9–14 run in empty _get/. Manifest itself fetched separately.
+/files/oregon-assisted-dying-preservation/,2,EXTRA-2,byte-identical merged table,byte-identical,ran code,reproduced,Regenerated data/table.csv matched both saved published copies.
+/files/oregon-assisted-dying-preservation/,2,EXTRA-3,published texts.csv,byte-identical,ran code,reproduced,Optional data/make_texts.py regenerated all 10 rows and matched both published copies.
+/files/oregon-assisted-dying-preservation/,2,EXTRA-4,5 differences; 3 settled; 2 retained,5 differences; 3 settled; 2 retained,ran code,reproduced,Compared agreement and merged output to article line 56.
+/files/oregon-assisted-dying-preservation/,2,EXTRA-5,original OHA PDF SHA-256,exact match,ran code,reproduced,Official URL in article line 140. Digest matched sources/SHA256SUMS line 1.
+/files/brain-bank-consent-forms/,1,EXTRA-1,74 quotations,74 rows checked against six verified PDF extractions,ran code,reproduced,Article line 245. Includes 60 base and 14 supplementary rows.
+/files/brain-bank-consent-forms/,1,EXTRA-2,published table.csv,byte-identical data/table.csv,ran code,reproduced,No diff against the pre-run copy.
+/files/brain-bank-consent-forms/,1,EXTRA-3,14 added quotations,13 previously unquoted passages,ran code,differs,Distinct-text interpretation only. Supplement row on line 11 repeats base line 48 for a different topic. The row count agrees.
+/files/brain-bank-consent-forms/,1,EXTRA-4,6 whole brains,6,ran code,reproduced,Article line 227. Counted agreed whole in q1_object.
+/files/brain-bank-consent-forms/,1,EXTRA-5,3 decisions or confirmations by others after death agreed by both readers,3,ran code,reproduced,Article line 228. Two others-may and one nok-decides.
+/files/brain-bank-consent-forms/,1,EXTRA-6,3 agreed yes on derived data,3,ran code,reproduced,Article line 230. Counted agreed yes in q3_derivative.
+/files/brain-bank-consent-forms/,1,EXTRA-7,2 agreed yes on scan and model; 3 split; 1 agreed unclear,2; 3; 1,ran code,reproduced,Article line 231. Counted merged q5_scan_model cells.
+/files/brain-bank-consent-forms/,1,EXTRA-8,2 mention commercial use; 4 do not,2; 4,ran code,reproduced,Article line 232. Both readers agreed on all six m_commercial cells.
+/files/brain-bank-consent-forms/,2,EXTRA-1,all manifest files; checksums pass,25 of 25 fetched and verified,ran code,reproduced,README Get the files block in empty _get/. Manifest itself was the 26th download.
+/files/brain-bank-consent-forms/,2,EXTRA-2,74 quotations,74,ran code,reproduced,60 original rows plus 14 additions; all checked against pinned PDFs.
+/files/brain-bank-consent-forms/,2,EXTRA-3,byte-identical table.csv,byte-identical,ran code,reproduced,Regenerated data/table.csv matched its saved published copy and top-level table.csv.
+/files/brain-bank-consent-forms/,2,EXTRA-4,published quotes.csv,byte-identical; 60 rows,ran code,reproduced,Regenerated data/quotes.csv matched its saved published copy and top-level quotes.csv.
+/files/legal-map/,1,EXTRA-1,published table.csv,byte-identical,ran code,reproduced,Full check_table.py run and diff.
+/files/legal-map/,1,EXTRA-2,published map.csv and page table,byte-identical map.csv; visible text of all 30 page rows matched,ran code,reproduced,Rendering only. Called build_map.build directly. Full source-table verification stopped on 105 missing answers.
+/files/legal-map/,2,EXTRA-1,README Get the files,43 of 43 fetched; 43 checksums OK,ran code,reproduced,Empty _get; downloaded manifest identical to the supplied copy.
+/files/legal-map/,2,EXTRA-2,"published table.csv, map.csv and data/map_table.md",3 regenerated files byte-identical,ran code,reproduced,Compared with preserved data/ files and both top-level CSV copies.
+/files/legal-map/,2,EXTRA-3,page table matches built table,header and all 30 rows match,ran code,reproduced,Independent comparison of rendered cell text; excludes links and markup.
+/files/legal-map/,2,EXTRA-4,116 coded answers (README),"116 checked; 18 cells with wording, 12 not read",ran code,reproduced,All five companion tables downloaded; this bundle supplies no hash pins for them.
+/files/legal-map/,2,EXTRA-5,pinned Oregon chapter 830 compilation,official PDF SHA-256 matched,ran code,reproduced,fetch_sources.sh checked sources/SHA256SUMS.check.
+/files/wikipedia-mind-uploading-check/,1,EXTRA-1,2 supported with an unsupported detail,2,ran code,reproduced,results.json line 13
+/files/wikipedia-mind-uploading-check/,1,EXTRA-2,3 / 10 / 13 differences before review / after first review / after second review,3 / 10 / 13,ran code,reproduced,"Rebuilt counts in results.json lines 85, 92 and 6."
+/files/wikipedia-mind-uploading-check/,1,EXTRA-3,11 final-code disagreements,11,ran code,reproduced,16 rows in generated disagreements.csv differ on at least one coding dimension; 11 differ on final code. The separately downloaded published CSV matched byte for byte.
+/files/wikipedia-mind-uploading-check/,1,EXTRA-4,2 without a reference / 5 with a non-supporting inherited reference,2 / 5,ran code,reproduced,Grouped the seven regenerated unsourced rows by refs_rule.
+/files/wikipedia-mind-uploading-check/,1,EXTRA-5,13 corrected sentences / 3 additions,13 / 3,ran code,reproduced,Counted the difference and update rows in coding/corrections.csv. The corrections test errored before validating their content.
+/files/wikipedia-mind-uploading-check/,1,EXTRA-6,—,9 of 37 reference rows changed,ran code,differs,"references.csv: only text_saved_by_us changed, yes to no. The renderer uses locally available source texts."
+/files/wikipedia-mind-uploading-check/,1,EXTRA-7,—,119 fetch log rows versus 72 published,ran code,differs,The local log retained the original bytes and appended 47 first-URL attempts.
+/files/wikipedia-mind-uploading-check/,1,EXTRA-8,—,15 of 18 passed; 3 errors; 0 skipped,ran code,not repeated,"README line 17 specifies 18 checks. Missing registry, Markdown page and r22 source text prevented a clean suite."
+/files/wikipedia-mind-uploading-check/,2,EXTRA-1,Every manifest entry downloads and passes SHA-256,39/39 downloaded and 39/39 OK,ran code,reproduced,README Get the files commands in empty _get/. Both manifests identical.
+/files/wikipedia-mind-uploading-check/,2,EXTRA-2,Reader scripts rewrite published outputs byte for byte,5/5 identical,ran code,reproduced,Compared statements.csv and final_table.csv and results.json plus coding/agreement.json and coding/disagreements.csv to pre-run copies.
+/files/wikipedia-mind-uploading-check/,2,EXTRA-3,2 supported with a detail absent from the source,2,ran code,reproduced,build_final.py counted the detail flags.
+/files/wikipedia-mind-uploading-check/,2,EXTRA-4,11 final-code disagreements,11,ran code,reproduced,16 records in regenerated coding/disagreements.csv cover disagreements on any coding dimension.
+/files/wikipedia-mind-uploading-check/,2,EXTRA-5,10 main codes changed in review,10,ran code,reproduced,11 review entries include one subtype-only change for W44.
+/files/wikipedia-mind-uploading-check/,2,EXTRA-6,12 versus 3 differing codes from second versus first coder,12 versus 3,ran code,reproduced,coding/agreement.py final_code distributions.
+/files/emulation-and-ai-risk/,1,EXTRA-1,11 forecasts; 4 open; 31 established,11; 4; 31,ran code,reproduced,Remaining premise kinds.
+/files/emulation-and-ai-risk/,1,EXTRA-2,23 established; 6 arguments,23; 6,ran code,reproduced,Checkable by kind.
+/files/emulation-and-ai-risk/,1,EXTRA-3,16 premises added,16,ran code,reproduced,Added by second coder.
+/files/emulation-and-ai-risk/,1,EXTRA-4,40 / 45 / 18; 12 / 9 / 8; 8 / 9 / 8,40 / 45 / 18; 12 / 9 / 8; 8 / 9 / 8,ran code,reproduced,Risk / safety / moot for all premises; checkable; checked.
+/files/emulation-and-ai-risk/,1,EXTRA-5,5/7/4; 3/2/4; 0/0/0; 4/0/0,5/7/4; 3/2/4; 0/0/0; 4/0/0,ran code,reproduced,Risk/safety/moot within each verdict in Q062-2 order.
+/files/emulation-and-ai-risk/,1,EXTRA-6,43 candidates screened,43,ran code,reproduced,Counted screening CSV records. Screening.test_every_candidate_screened_once passed.
+/files/emulation-and-ai-risk/,2,EXTRA-1,All manifest files and checksums (README),32/32 downloaded; 32/32 SHA-256 OK,ran code,reproduced,README lines 10–13 executed verbatim in empty _get/. The manifest itself was also downloaded.
+/files/emulation-and-ai-risk/,2,EXTRA-2,68 (supplied Q062-4 value; live page says 57),57,ran code,differs,68 exceeds the argument count by 11. Forecasts are a separate category.
+/files/emulation-and-ai-risk/,2,EXTRA-3,11 forecasts; 4 open; 31 offered as fact,11; 4; 31,ran code,reproduced,Rebuilt coding/agreement.json lines 19–24.
+/files/emulation-and-ai-risk/,2,EXTRA-4,23 offered as fact; factual part of 6 arguments,23; 6,ran code,reproduced,Checkable premises by type; coding/agreement.json lines 37–40.
+/files/emulation-and-ai-risk/,2,EXTRA-5,43 candidates screened; 16 premises added,43; 16,ran code,reproduced,Counted candidates.csv records; screening test verified one decision per candidate; build_final.py counted additions.
+/files/emulation-and-ai-risk/,2,EXTRA-6,40 / 45 / 18 premises; 12 / 9 / 8 checkable; 8 / 9 / 8 checked,40 / 45 / 18; 12 / 9 / 8; 8 / 9 / 8,ran code,reproduced,Risk / safety / moot columns of the live verdict table match render_table.tables().
+/files/emulation-and-ai-risk/,2,EXTRA-7,Byte-identical rebuild (README),3 of 3 identical,ran code,reproduced,"diff -q against pre-run copies of agreement.json, final_table.csv and forecasts.csv."

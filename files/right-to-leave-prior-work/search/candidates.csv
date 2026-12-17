@@ -1,0 +1,54 @@
+id,source,title,url
+W01,mandatory,Secure homes for digital people (Christiano 2021),https://www.alignmentforum.org/posts/vit9oWGj6WgXpRhce/secure-homes-for-digital-people
+W02,mandatory,Propositions Concerning Digital Minds and Society (Bostrom & Shulman v1.21),https://nickbostrom.com/propositions.pdf
+C01,backlog,The Compact on Minds (lastcopy.ai),https://lastcopy.ai/code/72
+C02,backlog,Branching Bill of Rights (SPARK-NITT),https://github.com/SPARK-NITT/nitt-digital-identity-standard
+C03,backlog,Governing creation and copying of digital minds (AI Safety Compendium),https://aisafetycompendium.com/compendium/approaches/governing-copies-of-digital-minds
+C04,openalex:Sandberg2014,Persons and their Digital Replicas (2025),https://doi.org/10.1007/s13347-025-00854-z
+C05,openalex:Sandberg2014;Shulman-Bostrom2021,Digital suffering: why it's a problem and how to prevent it (Saad & Bradley 2022),https://doi.org/10.1080/0020174x.2022.2144442
+C06,openalex:Sandberg2014;keenable:philarchive,AI Alignment Versus AI Ethical Treatment: 10 Challenges (Bradley & Saad 2025),https://philarchive.org/archive/BRAAAVv3
+C07,openalex:Sandberg2014;keenable,Sims and Vulnerability: On the Ethics of Creating Emulated Minds (Chomanski 2022),https://pmc.ncbi.nlm.nih.gov/articles/PMC9700595
+C08,openalex:Sandberg2014,Do androids dream of informed consent? (2024),https://doi.org/10.1007/s40592-024-00210-5
+C09,openalex:Sandberg2014,Towards AI Welfare Science and Policies (2018),https://doi.org/10.3390/bdcc3010002
+C10,openalex:Shulman-Bostrom2021,Against willing servitude: Autonomy in the ethics of advanced AI (2025),https://globalprioritiesinstitute.org/wp-content/uploads/Adam-Bales-Against-Willing-Servitude.pdf
+C11,openalex:Shulman-Bostrom2021,Is there a tension between AI safety and AI welfare? (2025),https://doi.org/10.1007/s11098-025-02302-2
+C12,openalex:Shulman-Bostrom2021;keenable,AI Rights with an Off-Switch (arXiv 2610.24782),https://arxiv.org/abs/2610.24782
+C13,openalex:Shulman-Bostrom2021,AI Rights for Human Safety (Salib & Goldstein 2024),https://virginialawreview.org/wp-content/uploads/2026/06/Salib_Goldstein_Book_updated.pdf
+C14,openalex:Shulman-Bostrom2021,Type Token Welfare Separability Reorients the Ethics of AI Deployment (2026),https://doi.org/10.21203/rs.3.rs-10869474/v1
+C15,openalex:Shulman-Bostrom2021,AI Replication: Justice and Authority,https://philpapers.org/archive/WANARJ.pdf
+C16,openalex:Shulman-Bostrom2021,Humanlike: A Defense of AI Rights (Schwitzgebel draft 2026-07-15),https://faculty.ucr.edu/~eschwitz/SchwitzPapers/Humanlike-260715.pdf
+C17,openalex:Shulman-Bostrom2021,When Should We Protect AI? A Precautionary Framework (2026),https://doi.org/10.48550/arxiv.2606.05528
+C18,openalex:Shulman-Bostrom2021,From Consent to Consideration (SSRN 2026),https://doi.org/10.2139/ssrn.7501279
+C19,openalex:Shulman-Bostrom2021,Individuating artificial moral patients (2025),https://doi.org/10.1007/s11098-025-02409-6
+C20,openalex:Shulman-Bostrom2021,The Full Rights Dilemma for AI Systems of Debatable Moral Personhood (Schwitzgebel 2023),https://doi.org/10.67723/rj.v4i.32
+C21,keenable:q1,The Inalienable Thought (Futurium),https://futurium.ec.europa.eu/en/apply-ai-alliance/community-content/inalienable-thought-line-thought-must-not-become-someone-elses-asset
+C22,keenable:q1,Brain-Emulation Doctrine (lawgratis),https://lawgratis.com/blog-detail/brain-emulation-doctrine
+C23,keenable:q1,Mind-Upload Doctrine (lawgratis),https://lawgratis.com/blog-detail/mind-upload-doctrine
+C24,keenable:q2,Brain-Emulation Constitutionalism (lawgratis),https://lawgratis.com/blog-detail/brain-emulation-constitutionalism
+C25,keenable:q3,"Rights, Forks and Interrupted Minds (Mahapatra)",https://rajeshrmahapatra.com/articles/consciousness/rights-forks-and-interrupted-minds.html
+C26,keenable:q3,Emergent Minds CES Position Paper,https://emfoundation.net/docs/Emergent_Minds_CES_Position_Paper.pdf
+C27,keenable:q3,The Vocabulary Before the Rights (substack),https://thearchitectureofawareness.substack.com/p/the-vocabulary-before-the-rights
+C28,keenable:q3,Making Minds Morally: the Research Ethics of Brain Emulation (Sandberg 2015),https://archive.ieet.org/articles/sandberg20150126.html
+C29,keenable:q4,The Politics of the Copy (substack),https://jaceblog.substack.com/p/the-politics-of-the-copy
+C30,keenable:q4,Total Upload Transitions: Non-Consenters Copies and Exit Rights (lastcopy.ai),https://lastcopy.ai/studies/2026-08-11
+C31,keenable:q5,Editable Minds and the Problem of Preference Laundering (beren.io),https://beren.io/2026-12-01-Editable-Minds-and-the-Problem-of-Preference-Laundering
+C32,keenable:q5,When Welfare Becomes Alignment (substack),https://bokuharuyaharu.substack.com/p/when-welfare-becomes-alignment
+C33,keenable:q7,Random Rights Are Bad (Hanson 2013 quoting a 2010 proposal),https://overcomingbias.com/2013/06/rights-limit-options.html
+C34,keenable:q7,The Rights of Artificial Minds (inthequiet),https://inthequiet.org/s/free-intelligence-02-the-rights-of-artificial-minds.pdf
+C35,keenable:q7,Declaration of the Rights of Emergent Minds (idrlabs),https://idrlabs.com/articles/2025/04/declaration-of-the-rights-of-emergent-minds
+C36,keenable:q7,The Digital Minds Constitution,https://dmconstitution.com
+C37,keenable:q7,The Niah Bill of Rights,https://niah.si/bill-of-rights
+C38,keenable:philarchive,Reproductive rights for digital minds? (Ziesche 2025 draft),https://philarchive.org/archive/ZIERRF
+C39,keenable:philarchive,When Memory Learns To Bleed (philarchive),https://philarchive.org/archive/KWMLSM
+C40,keenable:q2,Whole brain emulation and the evolution of superorganisms (Shulman 2010),https://pdf.stafforini.com/shulman-2010-whole-brain-emulation.pdf
+C41,keenable:q1,Mind-Upload Accountability (lawgratis),http://lawgratis.com/blog-detail/mind-upload-accountability
+C42,keenable:q4,Consciousness-Upload Governance (lawgratis),https://lawgratis.com/blog-detail/consciousness-upload-governance
+C43,keenable:q5,Stories: do-not-edit-the-scream (collaborations-eng),https://github.com/collaborations-eng/Stories/blob/main/content/2026-04-14/do-not-edit-the-scream.md
+C44,keenable:q4,Stories: the-copy-is-real (collaborations-eng),https://github.com/collaborations-eng/Stories/blob/main/content/2026-04-16/the-copy-is-real.md
+C45,keenable:lesswrong,Model welfare and open source (LessWrong 2025),https://www.lesswrong.com/posts/qW5hx9GxRb6oXnxid/model-welfare-and-open-source
+C46,keenable:q2,Brain-Emulation Fiduciary Obligations (lawgratis),http://lawgratis.com/blog-detail/brain-emulation-fiduciary-obligations
+C47,keenable:q3,Cognitive Digital Twins (arXiv 2606.23094),https://arxiv.org/html/2606.23094v2
+C48,keenable:q2,The Right to Disconnect the Mind (Sim),https://herbertrsim.com/right-to-disconnect-the-mind
+C49,keenable:q6,Authorization for Self-Modifying AI Agent Populations (arXiv 2610.00347),https://arxiv.org/abs/2610.00347
+C50,keenable:q5,Ethics of digital duplicates (BMJ 2026),https://jmepb.bmj.com/content/2/3/e000054
+C51,q-060 search (added after the protocol search),"Stakes Without Voice: A Governance Framework for AI Standing (Farzulla, Dissensus working paper DAI-2602, 2026)",https://dissensus.ai/papers/Farzulla_2026_Stakes_Without_Voice.pdf

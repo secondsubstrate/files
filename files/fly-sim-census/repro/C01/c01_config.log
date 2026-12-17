@@ -1,0 +1,17 @@
+config Ltr (8, 20000)
+  step 0/20000 0s |x| 0.003 frac>0.5 0.000
+  step 5000/20000 507s |x| 0.018 frac>0.5 0.001
+  step 10000/20000 1207s |x| 0.018 frac>0.5 0.001
+  step 15000/20000 2059s |x| 0.018 frac>0.5 0.001
+config Lva (8, 4000)
+  step 0/4000 0s |x| 0.003 frac>0.5 0.000
+config Lte (8, 5000)
+  step 0/5000 0s |x| 0.003 frac>0.5 0.000
+config Ntr (8, 10000)
+  step 0/10000 0s |x| 0.003 frac>0.5 0.000
+  step 5000/10000 788s |x| 0.019 frac>0.5 0.002
+config Nva (8, 2000)
+  step 0/2000 0s |x| 0.003 frac>0.5 0.000
+config Nte (8, 2500)
+  step 0/2500 0s |x| 0.003 frac>0.5 0.000
+done config 109.6 min

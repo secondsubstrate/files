@@ -1,0 +1,18 @@
+URL: https://cms.wellcome.org/sites/default/files/2023-06/Connectomics-scaling-up-connectomics_0.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout)
+---
+anatomists and a large number of research assistants who were trained
+locally. This combination allowed the proofreading aspect of the project to
+be completed in just two calendar years. The FlyWire project (Dorkenwald
+et al., 2022b), which is expected to finish proofreading a full adult fly brain
+connectome in 2023, has adopted a more heterogeneous strategy. Both
+research scientists and citizen scientists have contributed their time and
+expertise. Nevertheless, the vast majority of proofreading has been carried
+[...]
+number and connectivity are across the whole brain or what fraction of the
+5,600 cell types identified in the first large, dense connectome in the fly
+(the hemibrain) will actually be robustly identifiable across individuals. This
+is an active area of research, and the first complete brain connectomes for
+the larva (Winding et al., 2022) and for the adult brain (expected 2023) will
+provide important data that may help to define both analytic tools and an
+intellectual framework that is helpful for vertebrate connectomics.

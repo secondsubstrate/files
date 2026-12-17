@@ -1,0 +1,117 @@
+layer,stage,text_id,column,expected,label
+personhood,model,Tennessee,answer_label,names-software-or-machines,Tennessee
+personhood,model,Ohio,answer_label,names-AI-defined-covers,Ohio (bill)
+personhood,model,Idaho,answer_label,names-AI-undefined,Idaho
+personhood,model,North Dakota,answer_label,names-AI-undefined,North Dakota
+personhood,model,Utah,answer_label,names-AI-undefined,Utah
+personhood,model,California,answer_label,names-AI-defined-unclear,California
+neural,scan,CA,q1_structure,unclear,CA
+neural,scan,CA-AB1883,q1_structure,no,CA-AB1883
+neural,scan,CO,q1_structure,unclear,CO
+neural,scan,CT,q1_structure,unclear,CT
+neural,scan,MT,q1_structure,unclear,MT
+neural,scan,VT-145,q1_structure,unclear,VT-145
+neural,scan,DE,q1_structure,unclear,DE
+neural,scan,US-MIND,q1_structure,no,US-MIND
+neural,scan,EU,q2_deceased,no,EU
+neural,scan,CL-21719,q2_deceased,yes,CL-21719
+neural,model,CA,q3_derivative,yes,CA
+neural,model,CT,q3_derivative,yes,CT
+neural,model,VT-145,q3_derivative,yes,VT-145
+neural,model,DE,q3_derivative,yes,DE
+neural,model,CO,q3_derivative,unclear,CO
+neural,model,EU,q3_derivative,unclear,EU
+gift,living,UAGA-2006,q4_consent,opt-in,UAGA-2006
+gift,living,OR,q4_consent,opt-in,OR
+gift,living,CA,q4_consent,opt-in,CA
+gift,death,UAGA-2006,q6_after_death,donor-binds / others-may,UAGA-2006
+gift,death,OR,q6_after_death,donor-binds / others-may,OR
+gift,death,CA,q6_after_death,donor-binds / others-may,CA
+gift,preserved,UAGA-2006,q1_object,yes,UAGA-2006
+gift,preserved,OR,q1_object,yes,OR
+gift,preserved,CA,q1_object,yes,CA
+gift,preserved,UAGA-2006,q5_gift_scope,unclear,UAGA-2006
+gift,preserved,OR,q5_gift_scope,unclear,OR
+gift,preserved,CA,q5_gift_scope,unclear,CA
+gift,scan,HIPAA,q1_object,unclear,HIPAA
+gift,scan,HIPAA,q2_deceased,yes,HIPAA
+gift,scan,COMMON-RULE,q1_object,no,COMMON-RULE
+gift,scan,COMMON-RULE,q2_deceased,no,COMMON-RULE
+gift,model,UAGA-2006,q3_derivative,unclear,UAGA-2006
+gift,model,OR,q3_derivative,unclear,OR
+gift,model,CA,q3_derivative,unclear,CA
+forms,living,HBTRC,q2_signer,nok,HBTRC
+forms,living,MSSM,q2_signer,donor+nok,MSSM
+forms,living,BIGGS,q2_signer,donor+nok / donor,BIGGS
+forms,living,ADNI3,q2_signer,donor,ADNI3
+forms,living,NBTR,q2_signer,donor+nok,NBTR
+forms,living,NBB,q2_signer,donor,NBB
+forms,death,HBTRC,q6_after_death,nok-decides,HBTRC
+forms,death,MSSM,q6_after_death,others-may,MSSM
+forms,death,BIGGS,q6_after_death,others-may / silent,BIGGS
+forms,death,ADNI3,q6_after_death,donor-binds / silent,ADNI3
+forms,death,NBTR,q6_after_death,others-may,NBTR
+forms,death,NBB,q6_after_death,donor-binds,NBB
+forms,preserved,HBTRC,q1_object,whole,HBTRC
+forms,preserved,MSSM,q1_object,whole,MSSM
+forms,preserved,BIGGS,q1_object,whole,BIGGS
+forms,preserved,ADNI3,q1_object,whole,ADNI3
+forms,preserved,NBTR,q1_object,whole,NBTR
+forms,preserved,NBB,q1_object,whole,NBB
+forms,scan,HBTRC,m_images,no,HBTRC
+forms,scan,MSSM,m_images,no,MSSM
+forms,scan,BIGGS,m_images,no,BIGGS
+forms,scan,ADNI3,m_images,yes,ADNI3
+forms,scan,NBTR,m_images,no,NBTR
+forms,scan,NBB,m_images,yes,NBB
+forms,model,HBTRC,q5_scan_model,yes,HBTRC
+forms,model,MSSM,q5_scan_model,unclear / yes,MSSM
+forms,model,BIGGS,q5_scan_model,unclear,BIGGS
+forms,model,ADNI3,q5_scan_model,yes / unclear,ADNI3
+forms,model,NBTR,q5_scan_model,unclear / yes,NBTR
+forms,model,NBB,q5_scan_model,yes,NBB
+oregon-death,living,DWDA,q4_family,recommend,Death with Dignity Act
+oregon-death,living,ORS-97.130,q4_family,decedent-controls,ORS 97.130
+oregon-death,death,DWDA,q1_certifier,attending,Death with Dignity Act
+oregon-death,death,OHA-GUIDANCE,q1_cause,disease,OHA guidance (not law)
+oregon-death,death,ORS-146,q2_me_report,unclear,ORS 146
+oregon-death,death,ORS-432,q2_me_report,unclear,ORS 432
+oregon-death,death,ORS-146,q2_autopsy,me-may,ORS 146
+oregon-death,preserved,ORS-146,q3_body,restricts,ORS 146
+oregon-death,preserved,ORS-432,q3_body,restricts,ORS 432
+oregon-death,preserved,OAR-830-030-0010,q3_body,restricts,OAR 830-030-0010
+oregon-death,preserved,ORS-97.130,q3_body,deadlines,ORS 97.130
+funeral,preserved,ORS-692.025,q1_covers,general,ORS 692.025
+funeral,preserved,OAR-830-011-0000,q1_covers,unclear,OAR 830-011-0000
+funeral,preserved,ORS-97.170-200,q1_covers,names,ORS 97.170-97.200
+funeral,preserved,ORS-692.025,q2_who,licensed,ORS 692.025
+funeral,preserved,OAR-830-030-0010,q2_who,permission,OAR 830-030-0010
+funeral,preserved,ORS-692.040,q3_exempt,research,ORS 692.040
+funeral,preserved,ORS-97.170-200,q3_exempt,research,ORS 97.170-97.200
+funeral,preserved,OAR-830-030-0010,q3_exempt,other,OAR 830-030-0010
+funeral,preserved,OAR-830-030-0010,q4_storage,deadline,OAR 830-030-0010
+funeral,preserved,ORS-692.010,q4_storage,defines,ORS 692.010
+neural,living,CO,q4_consent,opt-in,CO
+neural,living,CT,q4_consent,opt-in,CT
+neural,living,MT,q4_consent,opt-in,MT
+neural,living,DE,q4_consent,opt-in,DE
+neural,living,VT-145,q4_consent,opt-in,VT-145
+neural,living,CA,q4_consent,opt-out,CA
+neural,model,CL,q3_derivative,yes / unclear,CL
+neural,model,UNESCO,q3_derivative,unclear / yes,UNESCO
+forms,scan,HBTRC,m_digital,yes,HBTRC
+forms,scan,MSSM,m_digital,no,MSSM
+forms,scan,BIGGS,m_digital,no,BIGGS
+forms,scan,ADNI3,m_digital,yes,ADNI3
+forms,scan,NBTR,m_digital,yes / no,NBTR
+forms,scan,NBB,m_digital,yes / no,NBB
+forms,scan,HBTRC,q3_derivative,yes,HBTRC
+forms,scan,MSSM,q3_derivative,unclear / yes,MSSM
+forms,scan,BIGGS,q3_derivative,unclear / yes,BIGGS
+forms,scan,ADNI3,q3_derivative,yes,ADNI3
+forms,scan,NBTR,q3_derivative,unclear / yes,NBTR
+forms,scan,NBB,q3_derivative,yes,NBB
+oregon-death,death,OAR-333-011-0295,q1_certifier,depends / attending,OAR 333-011-0295
+oregon-death,preserved,OAR-333-011-0295,q3_body,restricts,OAR 333-011-0295
+oregon-death,preserved,OAR-333-009,q3_body,silent / deadlines,OAR 333-009
+funeral,preserved,OAR-830-040-0000,q4_storage,deadline,OAR 830-040-0000

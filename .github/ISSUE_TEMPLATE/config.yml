@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Corrections log
+    url: https://secondsubstrate.org/corrections/
+    about: Every correction we have accepted, newest first.
+  - name: Claims registry
+    url: https://secondsubstrate.org/registry/
+    about: Core facts our pages rely on, with sources and the date they were last checked.

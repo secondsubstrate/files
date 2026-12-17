@@ -1,0 +1,196 @@
+{
+ "reproduced": true,
+ "attempt": 1,
+ "reproduction": {
+  "n_no": 18536,
+  "n_uni": 1240,
+  "n_bi_c": 180,
+  "n_bi_e": 128,
+  "hl_no_vs_uni": -0.015661212385618805,
+  "U_no_vs_uni": 10286460.0,
+  "p_no_vs_uni": 5.80375214555597e-10,
+  "hl_no_vs_bi_c": -0.014288537641086138,
+  "U_no_vs_bi_c": 1520228.0,
+  "p_no_vs_bi_c": 0.040194294555136345,
+  "hl_bi_c_vs_bi_e": -0.05212249762154965,
+  "U_bi_c_vs_bi_e": 8918.0,
+  "p_bi_c_vs_bi_e": 0.0007305059389743275,
+  "median_no": 0.09627988749308775,
+  "median_uni": 0.11395417690076576,
+  "median_bi_c": 0.11464459935514662,
+  "median_bi_e": 0.1721309368400386
+ },
+ "spearman_distance_vs_abs_r_unconnected": -0.06295544777810354,
+ "n_rows_primary": 19846,
+ "verdicts": {
+  "primary/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "primary/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "primary/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "primary/uni": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "primary/bi_c": "1b: the difference survives within distance strata; distance does not account for it",
+  "class_pairs/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "class_pairs/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "class_pairs/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "neuron_distance/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "neuron_distance/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "neuron_distance/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "strata_50/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "strata_50/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "strata_50/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "baseline_only/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "baseline_only/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+  "baseline_only/elec": "1a: the difference survives within distance strata, but distance accounts for part of it"
+ },
+ "primary": {
+  "any/auc_raw": [
+   0.5673077858602277,
+   0.5433353065433949,
+   0.5798770100681291
+  ],
+  "any/auc_strat": [
+   0.5605384218729178,
+   0.5363333862949183,
+   0.573449266466921
+  ],
+  "any/raw_minus_strat": [
+   0.006769363987309873,
+   0.0031679918685975166,
+   0.010566482398867235
+  ],
+  "any/share_retained": [
+   0.8994267319776759,
+   0.8128663557637168,
+   0.9496608058681634
+  ],
+  "any/rho_raw": [
+   0.06211878678200049,
+   0.040230181949567526,
+   0.07427625541151207
+  ],
+  "any/rho_partial": [
+   0.05608454993355484,
+   0.03267986595992819,
+   0.06679762917715341
+  ],
+  "chem/auc_raw": [
+   0.5560099022080078,
+   0.5334803887277353,
+   0.5724062095948664
+  ],
+  "chem/auc_strat": [
+   0.551019075602817,
+   0.5278234233722172,
+   0.5669643849445246
+  ],
+  "chem/raw_minus_strat": [
+   0.00499082660519079,
+   0.0018138143541360841,
+   0.009003306234677856
+  ],
+  "chem/share_retained": [
+   0.9108938525431447,
+   0.8028311854635743,
+   0.9661248911955395
+  ],
+  "chem/rho_raw": [
+   0.0501320217439185,
+   0.030143979360418897,
+   0.06525441359396746
+  ],
+  "chem/rho_partial": [
+   0.04506861820292647,
+   0.02361403327383962,
+   0.05857562144800961
+  ],
+  "elec/auc_raw": [
+   0.6856035794627497,
+   0.6137909222236578,
+   0.7089215227567844
+  ],
+  "elec/auc_strat": [
+   0.6590886007380573,
+   0.5924609041363842,
+   0.686592571446546
+  ],
+  "elec/raw_minus_strat": [
+   0.02651497872469244,
+   0.009953905129343979,
+   0.033422729611302715
+  ],
+  "elec/share_retained": [
+   0.8571418783978035,
+   0.7788020904580347,
+   0.93924287509224
+  ],
+  "elec/rho_raw": [
+   0.05418552065363635,
+   0.033298962315182166,
+   0.061360283036166856
+  ],
+  "elec/rho_partial": [
+   0.050667696261723766,
+   0.02927635225726625,
+   0.05686643026460478
+  ],
+  "uni/auc_raw": [
+   0.5570666643189182,
+   0.5300445519241894,
+   0.5715409060453636
+  ],
+  "uni/auc_strat": [
+   0.5521305691594734,
+   0.5242095121433957,
+   0.566181619919438
+  ],
+  "uni/raw_minus_strat": [
+   0.004936095159444709,
+   0.0016350763481655568,
+   0.009135452929949385
+  ],
+  "uni/share_retained": [
+   0.9135030018250366,
+   0.7828047099825388,
+   0.9677033427049866
+  ],
+  "uni/rho_raw": [
+   0.04817013475824851,
+   0.025515372985906636,
+   0.060881680133494834
+  ],
+  "uni/rho_partial": [
+   0.043866742677541114,
+   0.01980964135353741,
+   0.05542428327181322
+  ],
+  "bi_c/auc_raw": [
+   0.5487299854439592,
+   0.5212622376266259,
+   0.6094947301965462
+  ],
+  "bi_c/auc_strat": [
+   0.5432922909558423,
+   0.5166522854486639,
+   0.6033062147651621
+  ],
+  "bi_c/raw_minus_strat": [
+   0.005437694488116929,
+   -0.004109885282289264,
+   0.014107345702569241
+  ],
+  "bi_c/share_retained": [
+   0.8884117358423917,
+   0.6853965035604224,
+   1.0875912197473434
+  ],
+  "bi_c/rho_raw": [
+   0.0165696825899279,
+   0.0072852025984845034,
+   0.037423225473733925
+  ],
+  "bi_c/rho_partial": [
+   0.013475127738116004,
+   0.0032947437760176895,
+   0.03355917026270969
+  ]
+ }
+}

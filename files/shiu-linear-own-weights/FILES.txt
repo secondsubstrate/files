@@ -1,0 +1,30 @@
+Q-043: a linear sum on the Shiu et al. (2024) fly model's own weights against the spiking model, on its 106-type screen
+Preregistration: https://secondsubstrate.org/articles/shiu-linear-preregistration/
+
+How to download every file and rerun: README.md (MANIFEST.sha256 lists all files with their SHA-256).
+Code: MIT (LICENSE). Python 3.12; package versions in requirements.txt.
+
+LICENSE               MIT licence of the code
+linear.py             the model's signed integer weights U, the path sums A1 and A2, L1, L2 (gain K), gain variants
+linear_analysis.py    the main analysis (runs only after the preregistration and its archive capture are recorded)
+release.py            writes release/prereg-manifest.json and records the archive capture
+test_q043.py          tests on toy graphs and hand-computed examples
+compare_impl.py       compares our results with the independent implementation under the preregistered tolerances
+independent_impl/         the independent implementation by the second model, run 9 December 2026: PROMPT_USED.txt, independent_analysis.py, NOTES.md (its reading of ambiguous points) and its
+                          outputs (scores_by_type.csv, metrics.json, bootstrap.json, verdict.json, info.json); TASK.md (what
+                          the session received) is kept in our working repository
+run_all.sh            all steps in order
+requirements.txt      package versions
+release/prereg-manifest.json  UTC time of release, SHA-256 of the page source and of the released files; the capture
+runs/log.jsonl        log: novelty search, what was computed before the preregistration, every run of the analysis
+q032/                 unchanged files of the earlier analysis (Q-032) that this one reuses:
+  inputs.py             sources and SHA-256 of all inputs (the connectome is downloaded, not redistributed)
+  build_table.py        data/screen_types.csv from Supplementary Table 3 and sez_neurons.pickle
+  metrics.py            AP, AUROC, precision among the top 11, paired stratified bootstrap, verdict rules
+  predictors.py         P1, P2, P3 (the P3 routine also computes L3)
+  analysis.py           table loading, point metrics and the check of the positive control's manifest
+  positive_control.py   present because the control's manifest pins its SHA-256; not run here
+  data/screen_types.csv, data/COLUMNS.md            the type table and the origin and licence of its columns
+  results/positive_control_manifest.json, results/positive_control_rates.csv   the accepted control
+  results/scores_by_type.csv                        published Q-032 scores (P2 must be reproduced exactly)
+results/              scores_by_type.csv, metrics.csv, bootstrap.csv, summary.txt; implementation_agreement.txt (compare_impl.py)

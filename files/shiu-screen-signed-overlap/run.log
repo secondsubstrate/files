@@ -1,0 +1,16 @@
+55c99c61eecf8db6cc36f1a684b35e4c4208afbab02197d753ccc8dc2a6e2e76 Supplemental_file1_annotations.tsv
+b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd Supplemental_file1_neuron_annotations.tsv
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK
+{
+ "hypothesis": "Adding the sign raises AP over unsigned overlap",
+ "verdict": "Signed overlap ranks above chance; the model is not distinguishable from it",
+ "rule": 3,
+ "sensitivity": [
+  "supported",
+  "Signed overlap ranks above chance; the model is not distinguishable from it"
+ ]
+}

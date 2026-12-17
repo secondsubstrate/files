@@ -1,0 +1,29 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2023/Abstracts/Abstract-PDFs/SFN23_Abstracts-PDF-Posters_SUN_AM.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; abstract PSTR084.03, found by the second model)
+---
+PSTR084. Sensorimotor Transformations: Circuit Mechanisms
+Location: WCC Halls A-C
+Time: Sunday, November 12, 2023, 8:00 AM - 12:00 PM
+Program #/Poster #: PSTR084.03/X11
+Topic: D.07. Visual Sensory-Motor Processing
+Support:              HHMI
+Title: What the fly eye tells the fly brain: visual projection neurons in the complete connectome
+of the Drosophila optic lobe
+Authors: *P. SEENIVASAN, A. NERN, S.-Y. TAKEMURA, J. HOELLER, N. KLAPOETKE,
+E. GRUNTMAN, F. LOESCHE, K. LONGDEN, S. KOSKELA, E. ROGERS, A. ZHAO, M.
+DREHER, G. RUBIN, M. REISER;
+Janelia Res. Campus, Ashburn, VA
+Abstract: The nervous system of an adult, male fruit fly has been successfully imaged by
+Janelia’s FlyEM team. The brain was prepared (fixed and embedded) for imaging using recently
+optimized protocols that preserve neuron morphology and enhance the contrast of membranes
+and synapses. The brain was cut into thick sections, followed by Focused Ion Beam milling and
+Scanning Electron Microscopy imaging (FIB-SEM). Subsequently, the entire volume was
+reassembled and Google Research’s connectomics group carried out automatic segmentation of
+the volume into neuron fragments, which were then proofread by connectome annotators at
+Janelia. This has been a 3+ years process, with the right optic lobe being the first brain region to
+be proofread and analyzed. Together with a small group of collaborators, we have catalogued all
+neurons in the optic lobe, including the complete medulla (and accessory medulla), lobula, lobula
+plate, and approximately half of the lamina. Using first morphology analysis and then iterations
+of connectivity analysis, we identified and named all cell types of the optic lobe—over 51,000
+neurons in ~700 cell types. The categorization of neurons already uncovered many interesting
+findings and many cell types were described for the first time. In ongoing analysis, we are

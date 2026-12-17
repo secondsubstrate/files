@@ -1,0 +1,30 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2022/Abstracts/Abstract-PDFs/SFN22_Abstracts-PDF-Posters_SUN_PM.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; poster 191.09, found by our search of the volume, Q-064)
+---
+Poster
+191. Networks and Signal Propagation
+Location: SDCC Halls B-H
+Time: Sunday, November 13, 2022, 1:00 PM - 5:00 PM
+Program #/Poster #: 191.09
+Topic: B.07. Network Interactions
+Support:       NIH Brain Initiative MH117815
+               NSF CPBF PHY-1734030
+Title: Characterizing neuropils in the whole-brain Drosophila connectome
+Authors: *A. LIN1, R. YANG1, S. DORKENWALD1, A. MATSLIAH1, F. CONSORTIUM2, S.
+SEUNG1, M. MURTHY1;
+1
+  Princeton Univ., Princeton Univ., Princeton, NJ; 2Flywire.ai, Princeton, NJ
+Abstract: Most brains are compartmentalized organs, with many brain regions having either
+known or suspected biological functions. The FlyWire project has now completed the
+proofreading of a connectome for a Drosophila female brain (FAFB) which contains both
+complete hemispheres of the central brain and includes neurons that receive inputs in the optic
+lobes. This reconstruction gives us the opportunity to better understand the structure of the
+Drosophila brain at this mesoscale. We characterized 75 anatomically defined brain regions, or
+neuropils, spanning most of the central brain of the fruit fly, and found that different neuropils
+are statistically distinct. By identifying the strongest input and output brain regions for each
+neuron, we constructed a neuropil projectome, a network describing the number of neurons
+connecting each neuropil pair, and identified neuropils critical to information flow across the
+brain. These results demonstrate that, despite being strongly interconnected, different brain
+regions have distinct network properties.
+Disclosures: A. Lin: None. R. Yang: None. S. Dorkenwald: None. A. Matsliah: None. F.
+Consortium: None. S. Seung: None. M. Murthy: None.

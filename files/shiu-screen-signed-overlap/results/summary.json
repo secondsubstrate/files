@@ -1,0 +1,535 @@
+{
+ "time_utc": "2026-12-09T17:25:53+00:00",
+ "commit": "2223cb9ff7c106bb2208295856bdab5841cca269",
+ "subset_sha256": "1fa429c4c4229d0fa3aa2d1983ff42c1ca5f2857c156eeb2c4b6a0489703e9b4",
+ "neuron_sign_sha256": "c06a990f5d9d5383a8ac4cd93ea057e762a42cf9a532c7433394b6dfbc78f305",
+ "scripts": {
+  "analysis.py": "7922a1da3e60f85ac7c6768e97ee625d2057947282f93c0e83657458a92e2d65",
+  "signed.py": "882362d337e870e632b8e22d8a00592921199d28b1cff4e5b14c6b83bc605a19",
+  "signs.py": "61da87071b9f7f31b439980f6e76c7d26ef95487fd5459af08789b8ec286565f"
+ },
+ "constants": {
+  "r_um": 5.0,
+  "sigma_um": 5.0,
+  "exclude_um": 1.0
+ },
+ "bootstrap": {
+  "n": 10000,
+  "seed": 20261211,
+  "delta": 0.1
+ },
+ "primary": {
+  "set": "106 types (primary)",
+  "n_types": 106,
+  "n_pos": 14,
+  "point": {
+   "model": {
+    "AP": 0.7215201203408752,
+    "AUROC": 0.8493788819875776,
+    "precision_top11": 0.9090909090909091
+   },
+   "P2": {
+    "AP": 0.4230502320374674,
+    "AUROC": 0.6940993788819876,
+    "precision_top11": 0.45454545454545453
+   },
+   "O_frac_5 (Q-083b)": {
+    "AP": 0.2728770292236001,
+    "AUROC": 0.7779503105590062,
+    "precision_top11": 0.18181818181818182
+   },
+   "S_frac_5": {
+    "AP": 0.548806877519371,
+    "AUROC": 0.7600931677018633,
+    "precision_top11": 0.5454545454545454
+   },
+   "S_frac_5_nt": {
+    "AP": 0.5674936839857674,
+    "AUROC": 0.7663043478260869,
+    "precision_top11": 0.6363636363636364
+   },
+   "S_count_5": {
+    "AP": 0.5172214260746508,
+    "AUROC": 0.7585403726708074,
+    "precision_top11": 0.7272727272727273
+   },
+   "S_gauss_5": {
+    "AP": 0.5462775407192579,
+    "AUROC": 0.75,
+    "precision_top11": 0.5454545454545454
+   },
+   "U_frac_5_check": {
+    "AP": 0.2728770292236001,
+    "AUROC": 0.7779503105590062,
+    "precision_top11": 0.18181818181818182
+   }
+  },
+  "boot": {
+   "S_frac_5": {
+    "model_minus": {
+     "dAP": 0.17271324282150424,
+     "dAP_ci": [
+      -0.005481694759417505,
+      0.327101405003244
+     ],
+     "dAUROC": 0.0892857142857143,
+     "dAUROC_ci": [
+      0.030279503105590022,
+      0.16381987577639756
+     ]
+    },
+    "P2_minus": {
+     "dAP": -0.12575664548190357,
+     "dAP_ci": [
+      -0.40912550089132393,
+      0.14273475340866643
+     ],
+     "dAUROC": -0.06599378881987572,
+     "dAUROC_ci": [
+      -0.2989324534161489,
+      0.1607142857142857
+     ]
+    },
+    "minus_chance": {
+     "dAP": 0.4167314058212578,
+     "dAP_ci": [
+      0.1992696938437678,
+      0.6762844380855835
+     ],
+     "dAUROC": 0.2600931677018633,
+     "dAUROC_ci": [
+      0.06987577639751552,
+      0.4246894409937888
+     ]
+    },
+    "minus_unsigned": {
+     "dAP": 0.2759298482957709,
+     "dAP_ci": [
+      0.057700051758109244,
+      0.480258033815362
+     ],
+     "dAUROC": -0.017857142857142905,
+     "dAUROC_ci": [
+      -0.204192546583851,
+      0.13431677018633548
+     ]
+    }
+   },
+   "S_frac_5_nt": {
+    "model_minus": {
+     "dAP": 0.15402643635510782,
+     "dAP_ci": [
+      -0.012690628249834354,
+      0.30183598466006384
+     ],
+     "dAUROC": 0.08307453416149069,
+     "dAUROC_ci": [
+      0.025621118012422395,
+      0.1568322981366459
+     ]
+    },
+    "P2_minus": {
+     "dAP": -0.1444434519483,
+     "dAP_ci": [
+      -0.42561554714020755,
+      0.12134217116549345
+     ],
+     "dAUROC": -0.07220496894409933,
+     "dAUROC_ci": [
+      -0.3059006211180124,
+      0.15450310559006208
+     ]
+    },
+    "minus_chance": {
+     "dAP": 0.4354182122876542,
+     "dAP_ci": [
+      0.2153904524640334,
+      0.6959226968000553
+     ],
+     "dAUROC": 0.2663043478260869,
+     "dAUROC_ci": [
+      0.07763975155279501,
+      0.42936723602484445
+     ]
+    },
+    "minus_unsigned": {
+     "dAP": 0.2946166547621673,
+     "dAP_ci": [
+      0.07314420355335685,
+      0.5013612506367144
+     ],
+     "dAUROC": -0.01164596273291929,
+     "dAUROC_ci": [
+      -0.1987577639751552,
+      0.13975155279503104
+     ]
+    }
+   },
+   "S_count_5": {
+    "model_minus": {
+     "dAP": 0.20429869426622438,
+     "dAP_ci": [
+      -0.00038781376292092965,
+      0.32943426076839677
+     ],
+     "dAUROC": 0.09083850931677018,
+     "dAUROC_ci": [
+      0.0267857142857143,
+      0.17313664596273293
+     ]
+    },
+    "P2_minus": {
+     "dAP": -0.09417119403718344,
+     "dAP_ci": [
+      -0.4095092111275094,
+      0.1595284434868196
+     ],
+     "dAUROC": -0.06444099378881984,
+     "dAUROC_ci": [
+      -0.2997088509316768,
+      0.172360248447205
+     ]
+    },
+    "minus_chance": {
+     "dAP": 0.38514595437653765,
+     "dAP_ci": [
+      0.1898000455261768,
+      0.6945332938176623
+     ],
+     "dAUROC": 0.25854037267080743,
+     "dAUROC_ci": [
+      0.05900621118012417,
+      0.4301242236024845
+     ]
+    },
+    "minus_unsigned": {
+     "dAP": 0.24434439685105075,
+     "dAP_ci": [
+      0.02461394489805551,
+      0.5095566734754509
+     ],
+     "dAUROC": -0.01940993788819878,
+     "dAUROC_ci": [
+      -0.21661490683229812,
+      0.14130434782608692
+     ]
+    }
+   },
+   "S_gauss_5": {
+    "model_minus": {
+     "dAP": 0.17524257962161727,
+     "dAP_ci": [
+      -0.006141610549565318,
+      0.33136987709862387
+     ],
+     "dAUROC": 0.0993788819875776,
+     "dAUROC_ci": [
+      0.033385093167701885,
+      0.17934782608695654
+     ]
+    },
+    "P2_minus": {
+     "dAP": -0.12322730868179055,
+     "dAP_ci": [
+      -0.4107558014061748,
+      0.1530553460725339
+     ],
+     "dAUROC": -0.05590062111801242,
+     "dAUROC_ci": [
+      -0.2927212732919254,
+      0.17779503105590067
+     ]
+    },
+    "minus_chance": {
+     "dAP": 0.41420206902114476,
+     "dAP_ci": [
+      0.1952071966238464,
+      0.6772187471180315
+     ],
+     "dAUROC": 0.25,
+     "dAUROC_ci": [
+      0.052795031055900665,
+      0.4208074534161491
+     ]
+    },
+    "minus_unsigned": {
+     "dAP": 0.27340051149565786,
+     "dAP_ci": [
+      0.05521813857837035,
+      0.4788578937396082
+     ],
+     "dAUROC": -0.02795031055900621,
+     "dAUROC_ci": [
+      -0.22127329192546585,
+      0.12965838509316763
+     ]
+    }
+   }
+  },
+  "hypothesis": "supported",
+  "hypothesis_text": "Adding the sign raises AP over unsigned overlap",
+  "verdict_rule": 3,
+  "verdict": "Signed overlap ranks above chance; the model is not distinguishable from it",
+  "P2_vs_signed": {
+   "AP": "not distinguishable on this sample",
+   "AUROC": "not distinguishable on this sample",
+   "note": "Q-032 wording: 'model' = P2, 'P2' = signed overlap"
+  }
+ },
+ "sensitivity_without_merged": {
+  "set": "103 types without gnome, OinkT, weaver",
+  "n_types": 103,
+  "n_pos": 14,
+  "point": {
+   "model": {
+    "AP": 0.7226192227405821,
+    "AUROC": 0.8491171749598716,
+    "precision_top11": 0.9090909090909091
+   },
+   "P2": {
+    "AP": 0.42431985695639596,
+    "AUROC": 0.6926163723916533,
+    "precision_top11": 0.45454545454545453
+   },
+   "O_frac_5 (Q-083b)": {
+    "AP": 0.2731174138389847,
+    "AUROC": 0.7712680577849117,
+    "precision_top11": 0.18181818181818182
+   },
+   "S_frac_5": {
+    "AP": 0.5503185098739809,
+    "AUROC": 0.7608346709470305,
+    "precision_top11": 0.5454545454545454
+   },
+   "S_frac_5_nt": {
+    "AP": 0.5690369830684122,
+    "AUROC": 0.7672552166934189,
+    "precision_top11": 0.6363636363636364
+   },
+   "S_count_5": {
+    "AP": 0.5186825325149075,
+    "AUROC": 0.7592295345104334,
+    "precision_top11": 0.7272727272727273
+   },
+   "S_gauss_5": {
+    "AP": 0.5476847629371586,
+    "AUROC": 0.7504012841091493,
+    "precision_top11": 0.5454545454545454
+   },
+   "U_frac_5_check": {
+    "AP": 0.2731174138389847,
+    "AUROC": 0.7712680577849117,
+    "precision_top11": 0.18181818181818182
+   }
+  },
+  "boot": {
+   "S_frac_5": {
+    "model_minus": {
+     "dAP": 0.1723007128666012,
+     "dAP_ci": [
+      -0.006205136026063913,
+      0.32592938856280645
+     ],
+     "dAUROC": 0.0882825040128411,
+     "dAUROC_ci": [
+      0.029695024077046495,
+      0.1585072231139647
+     ]
+    },
+    "P2_minus": {
+     "dAP": -0.12599865291758494,
+     "dAP_ci": [
+      -0.40068288331662416,
+      0.13760782830641802
+     ],
+     "dAUROC": -0.0682182985553772,
+     "dAUROC_ci": [
+      -0.29779293739967866,
+      0.1548956661316212
+     ]
+    },
+    "minus_chance": {
+     "dAP": 0.4143961797768935,
+     "dAP_ci": [
+      0.1995269057543341,
+      0.6790859166226532
+     ],
+     "dAUROC": 0.2608346709470305,
+     "dAUROC_ci": [
+      0.0754414125200642,
+      0.4253611556982343
+     ]
+    },
+    "minus_unsigned": {
+     "dAP": 0.2772010960349962,
+     "dAP_ci": [
+      0.06459283741060638,
+      0.4794813779340572
+     ],
+     "dAUROC": -0.010433386837881198,
+     "dAUROC_ci": [
+      -0.18942616372391638,
+      0.1428571428571429
+     ]
+    }
+   }
+  },
+  "hypothesis": "supported",
+  "hypothesis_text": "Adding the sign raises AP over unsigned overlap",
+  "verdict_rule": 3,
+  "verdict": "Signed overlap ranks above chance; the model is not distinguishable from it",
+  "P2_vs_signed": {
+   "AP": "not distinguishable on this sample",
+   "AUROC": "not distinguishable on this sample",
+   "note": "Q-032 wording: 'model' = P2, 'P2' = signed overlap"
+  }
+ },
+ "descriptive": {
+  "check_unsigned_vs_q083b_max_abs_diff": 4.691647150778522e-07,
+  "spearman_S5_model": 0.4853873567584233,
+  "spearman_S5_P1": 0.6872912791262938,
+  "spearman_S5_P2": 0.23825623664621373,
+  "top11_by_S5": [
+   {
+    "type": "roundup",
+    "label": 1,
+    "S_frac_5": 0.8954
+   },
+   {
+    "type": "puddle",
+    "label": 0,
+    "S_frac_5": 0.791
+   },
+   {
+    "type": "TH_VUM",
+    "label": 1,
+    "S_frac_5": 0.734
+   },
+   {
+    "type": "bract",
+    "label": 1,
+    "S_frac_5": 0.6518
+   },
+   {
+    "type": "FMIn",
+    "label": 1,
+    "S_frac_5": 0.5741
+   },
+   {
+    "type": "rattle",
+    "label": 1,
+    "S_frac_5": 0.4757
+   },
+   {
+    "type": "kitty",
+    "label": 0,
+    "S_frac_5": 0.3499
+   },
+   {
+    "type": "mist",
+    "label": 0,
+    "S_frac_5": 0.3043
+   },
+   {
+    "type": "gumdrop",
+    "label": 0,
+    "S_frac_5": 0.2821
+   },
+   {
+    "type": "sink_sync",
+    "label": 1,
+    "S_frac_5": 0.2777
+   },
+   {
+    "type": "seagull",
+    "label": 0,
+    "S_frac_5": 0.2685
+   }
+  ],
+  "S5_positives": {
+   "roundup": 0.8954,
+   "diatom": 0.1371,
+   "sink_sync": 0.2777,
+   "G2N_1": 0.2403,
+   "clavicle": 0.1604,
+   "Fdg": 0.2124,
+   "bract": 0.6518,
+   "rattle": 0.4757,
+   "FMIn": 0.5741,
+   "TH_VUM": 0.734,
+   "marge": -0.0282,
+   "phantom": -0.0674,
+   "tentacular": -0.5522,
+   "usnea": -0.0023
+  },
+  "types_mixed_sign_model": [
+   "sink_sync",
+   "kitty",
+   "aSG7",
+   "bridle",
+   "gumdrop",
+   "hyacinth",
+   "pSG1",
+   "tinctoria",
+   "web"
+  ],
+  "types_negative_model": [
+   "amulet",
+   "asteroid",
+   "bamboo",
+   "bluebell",
+   "box",
+   "broom",
+   "buddy",
+   "coy",
+   "cradle",
+   "earmuff",
+   "fluff",
+   "foxglove",
+   "genie",
+   "gnome",
+   "good_dog",
+   "handle",
+   "handup",
+   "horn",
+   "horntail",
+   "horseshoe",
+   "kokopelli",
+   "landslide",
+   "lion",
+   "marge",
+   "moor",
+   "mothership",
+   "nori",
+   "oink",
+   "OinkT",
+   "oval",
+   "peafowl",
+   "phantom",
+   "planter",
+   "pleco",
+   "pringle",
+   "rocket",
+   "rose",
+   "spray",
+   "sundrop",
+   "tentacular",
+   "tophat",
+   "trident",
+   "tundra",
+   "turner",
+   "twirl",
+   "usnea",
+   "wafflecone",
+   "whisker"
+  ],
+  "positives_negative_model": [
+   "marge",
+   "phantom",
+   "tentacular",
+   "usnea"
+  ],
+  "neurons_sign_disagree": 6,
+  "top11_positives": 6
+ }
+}

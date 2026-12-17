@@ -1,0 +1,6 @@
+URL: https://www.simonsfoundation.org/2017/09/11/using-artificial-intelligence-to-map-the-brains-wiring/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+Written by Emily Singer September 11, 2017
+[...]
+Seung hasn’t had time to savor the accomplishment, however. His team is racing to complete the next stage of the project — they plan to expand their efforts a thousand-fold to reconstruct a cubic millimeter chunk of mouse cortex. Both maps are part of a multi-lab program called Machine Intelligence from Cortical Networks (MICrONS), which is funded by Intelligence Advanced Research Projects Activity (IARPA), the U.S. federal government’s intelligence research agency. The project aims to improve artificial intelligence by enhancing our understanding of the brain. “The neuroscience goal of the five-year program is to observe the activity and connectivity of every neuron in a cubic millimeter of mouse neocortex,” Seung says.

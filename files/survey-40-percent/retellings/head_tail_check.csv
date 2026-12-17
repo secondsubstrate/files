@@ -1,0 +1,14 @@
+id,url,live_source,live_words,saved_words,shared,gap_before,gap_after,before_tail,after_head,verdict
+C19,https://arxiv.org/pdf/2510.15745,curl pdf,52915,52915,0.951,0,0,,,same beginning and end
+C20,https://press.asimov.com/articles/brains,curl html,6293,6293,1.0,0,0,,,same beginning and end
+C21,https://alleninstitute.org/news/how-far-are-we-from-a-human-brain-simulation-and-what-does-that-mean-for-science,curl html,1968,1968,1.0,0,0,,,same beginning and end
+C22,https://gizmodo.com/neurosurgeons-are-weirdly-optimistic-about-cryonics-for-life-extension-survey-finds-2000761355,file,786,786,1.0,0,0,,,same beginning and end
+C23,https://www.epocrates.com/online/article/1-in-4-doctors-say-brain-preservation-after-death-could-work,file,505,502,0.98,0,0,,,same beginning and end
+C26,https://mcgovern.mit.edu/2026/09/02/can-and-should-consciousness-be-uploaded-to-a-machine,curl html,2140,2140,1.0,0,0,,,same beginning and end
+C27,https://newhumanist.org.uk/articles/afterlife-freeze-and-upload,file,2503,2503,1.0,0,0,,,same beginning and end
+C32,https://thequietbreakthrough.com/articles/doctors-put-the-odds-that-a-preserved-brain-could-be-revived-at-one,curl html,781,781,1.0,0,0,,,same beginning and end
+C33,https://web.archive.org/web/20260813053519/https://cryonicssociety.org/futurenews/,file,12965,12965,1.0,0,0,,,same beginning and end
+C34,https://www.nature.com/articles/s44287-026-00320-8,curl html,5794,5794,1.0,0,0,,,same beginning and end
+C35,https://link.springer.com/article/10.1186/s12910-026-01586-1,file,10690,10710,0.999,0,0,,,same beginning and end
+C37,https://arxiv.org/pdf/2611.00186,curl pdf,10085,10085,0.995,0,0,,,same beginning and end
+C40,https://www.mdpi.com/1422-0067/27/13/6090/htm,curl html,33180,28247,0.904,0,95,,are rna therapies a solid foundation or a frontier yet to be conquered previous a sequence dependent combination of photodynamic therapy and carboxyamidotriazole orotate for enhanced treatment of glioblastoma next discover articles journals research awards open access policy services author services conferences societies products solutions books guidelines for authors for reviewers for editors for librarians company about us careers office,same beginning and end; the live page has journal navigation after the last line of the copy; unmatched stretches are page navigation and citation markup

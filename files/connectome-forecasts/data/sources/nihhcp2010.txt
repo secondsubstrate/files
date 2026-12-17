@@ -1,0 +1,8 @@
+URL: https://www.nimh.nih.gov/news/science-updates/2010/40-million-awarded-to-trace-human-brains-connections
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; the copy at www.nih.gov/news-events/news-releases/ now returns 404)
+---
+September 15, 2010 • Press Release
+[...]
+The Washington U./Minnesota team will map the connectomes in each of 1,200 healthy adults — twin pairs and their siblings from 300 families. The maps will show the anatomical and functional connections between parts of the brain for each individual, and will be related to behavioral test data. Comparing the connectomes and genetic data of genetically identical twins with fraternal twins will reveal the relative contributions of genes and environment in shaping brain circuitry and pinpoint relevant genetic variation. The maps will also shed light on how brain networks are organized.
+[...]
+After processing with sophisticated analysis tools using a supercomputer, the data will become web accessible via a customized Connectome Database Neuroinformatics Platform. All-told, the $30 million five-year project will involve 33 collaborators from nine research centers, including Oxford University, U.K.; Indiana University, Bloomington; University of California, Berkeley; Warwick University, U.K.; University d'Annunzio, Italy; and the Ernst Strungmann Institute, Germany.

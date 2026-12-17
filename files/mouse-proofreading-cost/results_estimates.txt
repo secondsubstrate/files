@@ -1,0 +1,22 @@
+P (preprint): crop = 972 um3; crops per mm3 = 1,028,807; brain = 500 mm3; year = 365.25 d
+  full FFN, float32, 1 at a time    1298.4 s/crop   42.33 GPU-y/mm3 (printed ~42)    21,165 GPU-y/brain (printed ~21,000; +0.8%; within 10%: True)
+  fast FFN                           268.8 s/crop    8.76 GPU-y/mm3 (printed ~9)     4,382 GPU-y/brain (printed ~4,400; -0.4%; within 10%: True)
+  fine-tuned SegNeuron               228.1 s/crop    7.44 GPU-y/mm3 (printed ~7)     3,718 GPU-y/brain
+  4-block student                     97.1 s/crop    3.17 GPU-y/mm3 (printed ~3)     1,583 GPU-y/brain
+  fast FFN on 1,000 B200s: 4.38 years (printed "about four years")
+  W3 verdict: follows from published material
+S: 500 mm3 (our assumption) / 0.07 um3 per GPU-s = 226,343 GPU-years = 226.3 years on 1,000 GPUs (printed ~226; +0.2%)
+R: one imaging pass: 4.0e+15 voxels / 4.4e9 per GPU-hour = 909,091 A100-hours = $1.0M at $1.10 (printed ~$2M; within 10%: False)
+R: all ~100 rounds: 4.0e+17 voxels / 4.4e9 per GPU-hour = 90,909,091 A100-hours = $100.0M at $1.10 (printed ~$2M; within 10%: False)
+Table (own assumptions; GPU generation as named):
+  P_ffn32  NVIDIA B200                        GPU-years     21000..21000     USD         -..-         whole brain: yes
+  P_fast   NVIDIA B200                        GPU-years      4400..4400      USD         -..-         whole brain: yes
+  S        '1,000 contemporary GPUs (or equiv GPU-years    226000..226000    USD         -..-         whole brain: yes
+  W        not stated                         GPU-years         -..-         USD     3e+08..4e+08     whole brain: yes
+  R        NVIDIA A100                        GPU-years   207.413..207.413   USD     2e+06..2e+06     whole brain: yes
+  E        not stated                         GPU-years         -..-         USD     3e+06..4e+07     whole brain: yes
+  K        NVIDIA RTX PRO 6000 Blackwell (one GPU-years 0.00821355..0.00821355 USD         -..-         whole brain: no
+  C1       Tesla P100 (Google Cloud)          GPU-years         -..-         USD         -..-         whole brain: no
+Spread (gpu_years, whole brain, own assumptions): 207.4 (R) .. 2.26e+05 (S); ratio 1,090; more than 3 orders of magnitude
+Spread (usd, whole brain, own assumptions): 2e+06 (R) .. 4e+08 (W); ratio 200; more than 2 orders of magnitude
+Common-rate columns use $1.1/GPU-hour for every GPU generation: OUR ASSUMPTION, not used for the wording.

@@ -1,0 +1,5 @@
+id,exact,share_not_median,human_not_animal,revival_not_emulation,principle_or_conditions_lost,mean_not_median,wrong_question,note
+C38,0,0,0,0,0,1,0,The passage describes theoretical decoding of at least some long-term memories but calls the rounded 40% estimate an average.
+C43,0,0,0,1,1,0,1,"The passage turns the 40% estimate into a forecast that preservation methods will eventually enable uploading, an outcome neither survey question asked about."
+C47,0,0,0,1,1,0,1,The passage broadens theoretical memory decoding to mind reading and uses the 62% emulation estimate as a benchmark for mental uploading without mentioning recordings from the same animal.
+C44,0,0,0,0,1,0,0,The passage gives the rounded median for memory retention but omits the assumption that sufficiently advanced techniques could theoretically decode at least some memories.

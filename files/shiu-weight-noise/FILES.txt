@@ -1,0 +1,56 @@
+Q-080: the Shiu et al. (2024) fly model's 106 screen predictions under weight noise of the size measured for
+"synapse size predicts strength" (Holler et al. 2021; our recomputation Q-078, registry SS-0071)
+Page: https://secondsubstrate.org/articles/shiu-screen-weight-noise/
+
+How to download every file and rerun: README.md (MANIFEST.sha256 lists all files with their SHA-256).
+Code: MIT (LICENSE). Python 3.12; package versions in requirements.txt.
+
+PROTOCOL.md           question, noise model, runs, stopping rule, flip rule, reading rule, limits; committed before
+                      any simulation with perturbed weights; changes after that are listed at its end
+noise.py              sigma from the Q-078 table, the fly sigma of Q-082 (arms F, H); the factors of arm A (per
+                      connection; also F and H) and arm B (per synapse)
+run_draws.py          the 14 draws, and with --addendum the 8 draws of arms F and H (protocol change 2): writes the connectivity file of each draw and calls the authors' run_exp
+analyze.py            flips per draw and per type, the reading rule; `analyze.py ryan` rebuilds data/ryan_f_noise.csv
+test_q080.py          19 tests: sigma, the two factor models, sign and seed handling, flip counts by hand, the reading rule
+run_all.sh            tests, then the analysis from the published per-draw counts (seconds; no simulation)
+requirements.txt      package versions (the same as Q-032)
+runs/driver.sh        the script that ran the draws from the end of A2, one process per draw (protocol change 3);
+                      runs/addendum_launcher.sh, its predecessor for addendum F (stopped before it ran a draw)
+runs/log.jsonl        every step with UTC time: the one-type technical test, each draw's seed, the SHA-256 of its
+                      connectivity file, the mean and spread of its factors, its duration and the SHA-256 of its result
+data/ryan_f_noise.csv per screen type, from Ryan's fly-real-conditions v0.2.1 (results/audit_noise.csv; CC BY 4.0,
+                      doi:10.5281/zenodo.24580832): the fly's outcome, his model direction and rate, and f_noise, the
+                      share of his 11 noise wirings (ten with exp(0.3 z) jitter, one reseeded) that change the direction
+results/draws/<draw>.csv   one file per draw (C = no weight noise, A = per connection, B = per synapse,
+                      F and H = per connection with the fly sigma of Q-082, FlyWire and hemibrain counts): per type,
+                      MN9 spikes of each of the two MN9 neurons (columns by root ID; the authors label
+                      720575940645521262 right and 720575940660219265 left) summed over 30 trials, and the 30 per-trial counts
+results/by_draw.csv   per threshold (2, 1, 60 spikes) and draw: flips, lost, gained, predicted types, correct of 106,
+                      rank correlation of the spike counts with the reference, names of the flipped types
+results/by_type.csv   per type: fly outcome, reference spikes and prediction, share of draws flipped per arm (primary
+                      rule), Ryan's f_noise, spikes in every draw
+results/summary.json, results/summary.txt   the numbers per arm and the sentences of the reading rule
+q032/                 unchanged files of our earlier analysis (Q-032) that this one reuses:
+  inputs.py             sources and SHA-256 of the model code and connectome (downloaded, not redistributed)
+  data/screen_types.csv, data/COLUMNS.md   the 106 types, their neurons and outcomes; origin and licence of columns
+  results/positive_control_rates.csv       the accepted unperturbed run: the reference of the flip rule
+q078/loo_P.csv        the leave-one-out table of Q-078 from which sigma is computed (values from the Source Data
+                      of Holler et al. 2021)
+q088/                 added 9 December 2026 (task Q-088): every draw scored against the geometric baselines of our
+                      Q-083b/Q-083c with the same bootstrap and verdict rule; its own README.md, PROTOCOL.md, code,
+                      tests, results and a probe run (probe_ideas_run.py, .out); inputs from Q-032, Q-083b and Q-083c copied under q088/inputs/
+q089/                 added 10 December 2026 (task Q-089): the model's two suppression experiments (sugar + bitter,
+                      sugar + Ir94e) run with the authors' code on a reference, three no-noise reruns and the 19 weight
+                      sets of the draws above; its own README.md, PROTOCOL.md, code, tests, per-trial MN9 counts, run
+                      log, neuron check (runs/neurons_check.txt) and a probe run (PROBE-ideas-run.md, probe_ideas_run.py,
+                      .out); on 12 December 2026 (task Q-092) eight more arm-A draws, A9-A16 (PROTOCOL.md,
+                      change 3; runs/driver-q092.sh)
+q091/                 added 10 December 2026 (task Q-091): the noise factors of the 19 weight sets on the two-step paths
+                      from the sugar, bitter and Ir94e neurons to the two MN9 neurons, set against the suppression
+                      ratios of q089/; its own README.md, PROTOCOL.md, code, unit tests, per-run table, statistical results and log; no
+                      simulation; rerun on 12 December 2026 with A9-A16 (27 draws; PROTOCOL.md, change 2)
+q093/                 added 10 December 2026 (task Q-093): the path factors of q091/ for the 8 draws of arm A against
+                      the suppression ratios of q089/ read on both MN9 neurons, with the paths to the second MN9 as
+                      separate sets; its own README.md, PROTOCOL.md, code, unit tests, per-run table, statistical
+                      results and log; no simulation; the preregistered out-of-sample test on A9-A16 (12 December
+                      2026): PREREG-Q092-out-of-sample.md, oos_q092.py, results/oos_q092.json

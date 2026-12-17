@@ -1,0 +1,4 @@
+URL: https://www.hhmi.org/news/electron-microscopy-uncovers-unexpected-connections-fruit-fly-brain
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; the release is dated 3 November 2017 (EurekAlert copy: https://www.eurekalert.org/news-releases/543843))
+---
+“I’m really excited about the progress in this field,” Rubin says. “If you would have asked me a year ago how long it would take to map the whole fly brain, I would have said, ‘Thirty years, and I’d be lucky to see it.’ Now, I’d say more like five years,” he says. “I think the field is really about to take off.”

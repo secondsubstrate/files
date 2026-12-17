@@ -1,0 +1,10 @@
+URL: https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; found by the second model)
+---
+September 3, 2026
+[...]
+Larval zebrafish are one of the few vertebrates whose brains are small enough to be mapped from end to end using current techniques. Zebrafish also have the advantage of being transparent in their larval stage, allowing measurements of neural activity during experiments, as captured in the ZAPBench dataset. Our upcoming paper with Harvard, “A connectomic resource for neural cataloguing and circuit dissection of the larval zebrafish brain”, is the first whole-brain dataset for a vertebrate that includes the neural structure and molecular type spanning an entire vertebrate brain. Our team also released a preliminary version of a dataset that combines neural activity and structure in the same larval zebrafish brain, as an open resource to the research community.
+
+[Multi-colored 3D map of interconnected neurons inside a translucent gray outline of a fruit fly head.]
+
+An image from the Fish Fire&Wire dataset, which combines whole-brain electrical activity and neural structure for the same larval zebrafish specimen.

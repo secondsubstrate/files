@@ -1,0 +1,226 @@
+{
+ "AllMites/neuroplasticfly": {
+  "checked": "2026-12-06",
+  "commit": "3d0bcd8c0cc0",
+  "commit_date": "2026-10-06",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Alpi157/internet-vs-one-fly": {
+  "checked": "2026-12-06",
+  "commit": "f94f1e9fec27",
+  "commit_date": "2026-10-28",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Anishp-cell/connectome-drl": {
+  "checked": "2026-12-06",
+  "commit": "f366930a6c7c",
+  "commit_date": "2026-10-05",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Hanziwww/fly-connectome-silent-memory": {
+  "checked": "2026-12-06",
+  "commit": "19acef42ed57",
+  "commit_date": "2026-10-25",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Jeevash23/interp-flyvis-first-order": {
+  "checked": "2026-12-06",
+  "commit": "da7c69a30e07",
+  "commit_date": "2026-11-26",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Jeevash23/interp-model-vs-fly": {
+  "checked": "2026-12-06",
+  "commit": "7280f2a08a80",
+  "commit_date": "2026-11-26",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "Nnnnest/my_fly_experiment": {
+  "checked": "2026-12-06",
+  "commit": "c2c4bf9ab081",
+  "commit_date": "2026-12-02",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "aikian/flylite": {
+  "checked": "2026-12-06",
+  "commit": "cba2afaa7b72",
+  "commit_date": "2026-09-25",
+  "default_branch": "master",
+  "license": "MIT"
+ },
+ "brandoncho369/flybench": {
+  "checked": "2026-12-06",
+  "commit": "498ceb5d8b69",
+  "commit_date": "2026-10-27",
+  "default_branch": "master",
+  "license": "MIT"
+ },
+ "cicisoso/a-frozen-Drosophila-connectome": {
+  "checked": "2026-12-06",
+  "commit": "14a1c4bb9b9a",
+  "commit_date": "2026-09-16",
+  "default_branch": "main",
+  "license": "NOASSERTION"
+ },
+ "cook-cxb/flybrain-dodge": {
+  "checked": "2026-12-06",
+  "commit": "38bee709b958",
+  "commit_date": "2026-10-11",
+  "default_branch": "main",
+  "license": "NOASSERTION"
+ },
+ "denizaydogan1902/RELIC": {
+  "checked": "2026-12-06",
+  "commit": "1aa5c07496c7",
+  "commit_date": "2026-12-06",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "donti507/chessfly": {
+  "checked": "2026-12-06",
+  "commit": "2a2ce091713f",
+  "commit_date": "2026-12-06",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "eijwat/flyvis-midd-we": {
+  "checked": "2026-12-06",
+  "commit": "c123e09d62a2",
+  "commit_date": "2026-12-03",
+  "default_branch": "main",
+  "license": "NOASSERTION"
+ },
+ "eudald-seeslab/connectome": {
+  "checked": "2026-12-06",
+  "commit": "d6e6f101ad1c",
+  "commit_date": "2026-09-14",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "g0vindoh/ConnectomeLab": {
+  "checked": "2026-12-06",
+  "commit": "f22f5a7d82fe",
+  "commit_date": "2026-12-06",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "gyujeongion/flyconnectome-nulls": {
+  "checked": "2026-12-06",
+  "commit": "2f5683daa7a9",
+  "commit_date": "2026-09-29",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "indian-aman/drosophila-whole-cns-specificity": {
+  "checked": "2026-12-06",
+  "commit": "213b8498230a",
+  "commit_date": "2026-11-02",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "kaantiftikci/connectome-lif-lesions": {
+  "checked": "2026-12-06",
+  "commit": "f031875e8cf8",
+  "commit_date": "2026-11-01",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "ljmor/flywire-snn-stdp": {
+  "checked": "2026-12-06",
+  "commit": "ad98603dd97f",
+  "commit_date": "2026-11-19",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "natiixnt/flyvis-circuit-bench": {
+  "checked": "2026-12-06",
+  "commit": "73939545ba70",
+  "commit_date": "2026-12-03",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "ningyp1234/rhythm-without-recruitment": {
+  "checked": "2026-12-06",
+  "commit": "2b4f8353f16d",
+  "commit_date": "2026-09-26",
+  "default_branch": "main",
+  "license": "NOASSERTION"
+ },
+ "professorwang/flybrain-banana-quest": {
+  "checked": "2026-12-06",
+  "commit": "0bd7011f7406",
+  "commit_date": "2026-10-06",
+  "default_branch": "master",
+  "license": "MIT"
+ },
+ "r-shibusawa/connectome-fibration-symmetry": {
+  "checked": "2026-12-06",
+  "commit": "f502d938642d",
+  "commit_date": "2026-09-19",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "rafaelaeliana14-hub/drosophila-connectome-homeostasis": {
+  "checked": "2026-12-06",
+  "commit": "fe346b7b012c",
+  "commit_date": "2026-10-27",
+  "default_branch": "main",
+  "license": "none"
+ },
+ "rustlab1/fly-connectome-cell-replacement": {
+  "checked": "2026-12-06",
+  "commit": "81844df6c9d4",
+  "commit_date": "2026-10-28",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "taehojo/adfly-connectome": {
+  "checked": "2026-12-06",
+  "commit": "dcc143ec703d",
+  "commit_date": "2026-10-15",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "uguryildirim24/flyonenomics": {
+  "checked": "2026-12-06",
+  "commit": "8f3c223832d5",
+  "commit_date": "2026-10-08",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "v5ma/v5ma.github.io": {
+  "checked": "2026-12-06",
+  "commit": "93aab9c3d60d",
+  "commit_date": "2026-12-03",
+  "default_branch": "master",
+  "license": "none"
+ },
+ "vichienFF/flybrain-connectome-benchmark": {
+  "checked": "2026-12-06",
+  "commit": "a95ce1e115f5",
+  "commit_date": "2026-10-19",
+  "default_branch": "main",
+  "license": "MIT"
+ },
+ "wdwd720/BrainIR": {
+  "checked": "2026-12-06",
+  "commit": "de9ac49af44e",
+  "commit_date": "2026-11-24",
+  "default_branch": "main",
+  "license": "none"
+ },
+ "wiz-exe/flywire-mbon-odor-decoding": {
+  "checked": "2026-12-06",
+  "commit": "a24797590a27",
+  "commit_date": "2026-12-03",
+  "default_branch": "main",
+  "license": "CC-BY-4.0"
+ }
+}

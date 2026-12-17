@@ -1,0 +1,4 @@
+object_id,page,line,code,reason
+O52,site/content/articles/worm-paths-vs-distance.md,81,none,"About the worm surrogate connectomes and soma distance in C. elegans; matched only on 'soma distance'; says nothing about the fly screen"
+O52,site/content/articles/worm-paths-vs-distance.md,91,none,"About the preprint authors' own spatial analyses in the worm; matched only on 'soma distance'; not about the fly screen"
+O52,site/content/milestones.md,34,link,"Our own link to the new registry entry SS-0080, added with this result"

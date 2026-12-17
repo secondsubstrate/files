@@ -1,0 +1,30 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2023/Abstracts/Abstract-PDFs/SFN23_Abstracts-PDF-Posters_TUE_AM.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout, blank lines removed; poster PSTR376.04, found by our search of the volume, Q-064)
+---
+Poster
+PSTR376. Connectomics: Other Nervous Systems
+Location: WCC Halls A-C
+Time: Tuesday, November 14, 2023, 8:00 AM - 12:00 PM
+Program #/Poster #: PSTR376.04/WW48
+Topic: I.03. Anatomical Methods
+Support:               Grant 2021ZD0204500
+Title: Whole-brain em-connectomics of larval zebrafish with neuronal-type specific multiplex
+labeling
+Authors: *F.-N. LI1, J.-Z. LIU2, X. CHEN2, C. SHI1, J. LIU2, J.-B. YUAN2, L.-L. LI2, H.
+HAN2, J.-L. DU1;
+1
+  Ctr. for Excellence in Brain Sci. and Intelligence Technol. (Institute of Neuroscience),
+Shanghai, China; 2Inst. of Automation, Chinese Acad. of Sci., Shanghai, China
+Abstract: Mapping the brain micro-connectome is essential to understand the working principle
+of the brain. However, due to technique challenges, whole-brain micro-reconstruction of
+vertebrates has not been achieved, and most microscopic reconstructions of a piece of the brain
+lack cell type identities. In our study, we collected a whole-brain EM dataset with multiple types
+of neuromodulatory neurons labeled by subcellular-localizing APEX2 in a 6-dpf zebrafish. We
+reconstructed Locus coeruleus noradrenergic neurons (LC-NE)’ soma and dendrites and found
+that both morphologies of dendrites and synaptic inputs are heterogeneous. Some synaptic inputs
+are clustered as hotspots. Moreover, we found that there are common presynaptic neurons, which
+innervate several LC-NE neurons and may contribute to synchronous activities of LC-NE
+neurons. In the future, this dataset will not only help understand the architecture of the brain but
+also guide functional studies and boost the development of neuromorphic chips.
+Disclosures: F. Li: None. J. Liu: None. X. Chen: None. C. Shi: None. J. Liu: None. J. Yuan:
+None. L. Li: None. H. Han: None. J. Du: None.

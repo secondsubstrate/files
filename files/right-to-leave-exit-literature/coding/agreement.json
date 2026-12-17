@@ -1,0 +1,25 @@
+{
+ "objections": 12,
+ "code_agree": 9,
+ "code_agreement": 0.75,
+ "cohen_kappa": 0.538,
+ "bears_on_identical": 4,
+ "bears_on_mean_jaccard": 0.729,
+ "coder_a_counts": {
+  "partly": 8,
+  "answers": 3,
+  "does_not_answer": 1
+ },
+ "coder_b_counts": {
+  "partly": 7,
+  "answers": 3,
+  "not_applicable": 1,
+  "does_not_answer": 1
+ },
+ "coder_b_quotes_not_verbatim": [],
+ "final_counts": {
+  "partly": 9,
+  "answers": 2,
+  "does_not_answer": 1
+ }
+}

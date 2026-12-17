@@ -1,0 +1,2 @@
+xlrd==2.0.1
+# Python 3.12 (uv venv -p 3.12); analyze.py and fetch_data.py otherwise use the standard library

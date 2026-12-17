@@ -1,0 +1,23 @@
+id,forecast,deadline,series,required_per_dollar,unit,verdict,best_at_deadline,best_at_deadline_label,ratio_at_deadline,first_reached,first_reached_label,best_now,best_now_label,ratio_now
+P01,$1 million buys 1e15 FLOP/s by 2008,2008,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+09,FLOP/s per USD,met late,1.1e+07,Roadrunner (enhanced),0.0111,2022-06,Frontier,3.02e+09,El Capitan (re-measured),3.02
+P01,$1 million buys 1e15 FLOP/s by 2008,2008,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+09,FLOP/s per USD,met,1.01e+09,ATI Radeon HD 4850,1.01,2008-06,ATI Radeon HD 4850,5.45e+09,AMD Instinct MI300X,5.45
+P02,$1 million buys 1e18 FLOP/s by 2019,2019,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+12,FLOP/s per USD,not met,7.43e+08,Summit,0.000743,,,3.02e+09,El Capitan (re-measured),0.00301
+P02,$1 million buys 1e18 FLOP/s by 2019,2019,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+12,FLOP/s per USD,not met,4.95e+09,AMD Radeon VII,0.00495,,,5.45e+09,AMD Instinct MI300X,0.00545
+P03,$1 million buys 1e22 FLOP/s by 2033,2033,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+16,FLOP/s per USD,not yet due,,,,,,3.02e+09,El Capitan (re-measured),3.01e-07
+P03,$1 million buys 1e22 FLOP/s by 2033,2033,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+16,FLOP/s per USD,not yet due,,,,,,5.45e+09,AMD Instinct MI300X,5.45e-07
+P04,$1 million buys 1e15 FLOP/s by 2023,2023,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+09,FLOP/s per USD,met,1.84e+09,Frontier,1.84,2022-06,Frontier,3.02e+09,El Capitan (re-measured),3.02
+P04,$1 million buys 1e15 FLOP/s by 2023,2023,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+09,FLOP/s per USD,met,5.45e+09,AMD Instinct MI300X,5.45,2008-06,ATI Radeon HD 4850,5.45e+09,AMD Instinct MI300X,5.45
+P05,$1 million buys 1e18 FLOP/s by 2042,2042,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+12,FLOP/s per USD,not yet due,,,,,,3.02e+09,El Capitan (re-measured),0.00301
+P05,$1 million buys 1e18 FLOP/s by 2042,2042,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+12,FLOP/s per USD,not yet due,,,,,,5.45e+09,AMD Instinct MI300X,0.00545
+P06,$1 million buys 50 TB of RAM by 2008,2008,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",5e-05,TB per USD,met,0.000102,2008,2.05,2008-07,2008,0.00078,2023,15.6
+P07,"$1 million buys 8,000 TB of RAM by 2019",2019,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",0.008,TB per USD,not met,0.000364,2016,0.0455,,,0.00078,2023,0.0975
+P08,"$1 million buys 10,000 TB of RAM by 2019",2019,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",0.01,TB per USD,not met,0.000364,2016,0.0364,,,0.00078,2023,0.078
+P09,"$1 million buys 1,000,000 TB of RAM by 2029",2029,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",1,TB per USD,not yet due,,,,,,0.00078,2023,0.00078
+P10,$1 billion buys 1e22 FLOP/s by 2021.9,2021.9,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+13,FLOP/s per USD,not met,7.43e+08,Summit,7.43e-05,,,3.02e+09,El Capitan (re-measured),0.000302
+P10,$1 billion buys 1e22 FLOP/s by 2021.9,2021.9,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+13,FLOP/s per USD,not met,4.95e+09,AMD Radeon VII,0.000495,,,5.45e+09,AMD Instinct MI300X,0.000545
+P11,$1 billion buys 1e18 FLOP/s by 2022.9,2022.9,"Whole supercomputers, FP64 HPL per contract price, nominal USD",1e+09,FLOP/s per USD,met,1.84e+09,Frontier,1.84,2022-06,Frontier,3.02e+09,El Capitan (re-measured),3.02
+P11,$1 billion buys 1e18 FLOP/s by 2022.9,2022.9,"GPU chips only, FP64 peak per price (sample; optimistic), nominal USD",1e+09,FLOP/s per USD,met,4.95e+09,AMD Radeon VII,4.95,2008-06,ATI Radeon HD 4850,5.45e+09,AMD Instinct MI300X,5.45
+P12,"$1 billion buys 1,000,000 TB of RAM by 2014.6",2014.6,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",0.001,TB per USD,not met,0.000273,2013,0.273,,,0.00078,2023,0.78
+P13,"$1 billion buys 10,000,000 TB of RAM by 2019.6",2019.6,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",0.01,TB per USD,not met,0.000364,2016,0.0364,,,0.00078,2023,0.078
+P14,"$1 billion buys 100,000,000 TB of RAM by 2023.6",2023.6,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",0.1,TB per USD,not met,0.00078,2023,0.0078,,,0.00078,2023,0.0078
+P15,$1 million buys 3e-05 TB of RAM by 2008,2008,"RAM, cheapest price recorded (OWID/McCallum), nominal USD",3e-11,TB per USD,met,0.000102,2008,3.41e+06,2007-07,2007,0.00078,2023,2.6e+07

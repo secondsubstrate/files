@@ -1,0 +1,6 @@
+URL: https://www.statnews.com/2020/01/22/landmark-achievement-fruit-fly-wiring-diagram-connectome-mapped/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+With the connectome of the entire fly brain expected by 2022, the once-unimaginable rate of progress suggests that a human connectome is not the impossible dream skeptics believe.
+[...]
+Based on the Drosophila connectome, Rubin estimates that “you could do a 1,000-fold bigger project” such as a mouse connectome “with only 10 times the money in 10 years” — roughly $500 million (in addition to Janelia’s $40 million, Google contributed funding for the fly project). The Human Genome Project had $3 billion in government funding, and the 2020 budget of the National Institutes of Health tops $41 billion.

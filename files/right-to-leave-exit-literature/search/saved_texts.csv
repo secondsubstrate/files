@@ -1,0 +1,5 @@
+id,file,sha256,bytes,words,url,fetched_on,method,note
+X06,texts/X06.txt,22418c0a5ee1a6dfa5a5932e686ae7e8ce0b749741ee9d61ef1a49bf07ec04f5,64874,10892,https://digitalcommons.osgoode.yorku.ca/cgi/viewcontent.cgi?article=1902&context=scholarly_works,2026-12-07,"Keenable fetch_page_content (curl got 403 from the repository's bot filter); text taken from saved tool output, no prompt",
+X09,texts/X09.txt,93aca747deb28642caeb06a05e24277c8f6bc0cde2f486b986f4b900eff13e1d,73823,10537,https://plato.stanford.edu/entries/multiculturalism/,2026-12-07,"curl; HTML article body (aueditable to end of bibliography) converted with pandoc to markdown, nav and div markup removed",
+X10,texts/X10.txt,006c7c55240e84cc8ecbabaad6faea663ec6dcfe7800f4722f0fbcb7385e5022,64988,9436,https://link.springer.com/content/pdf/10.1007/s10677-020-10119-7.pdf,2026-12-07,curl + pdftotext -layout (raw/x10.pdf),
+X11,texts/X11.txt,ae7e2f06c5d95d6f1c4741602dea0d87286b4c553ebc3614162492c436238b82,71331,9565,https://repository.essex.ac.uk/12924/1/Challenging%20the%20Right%20of%20Exit%20_Remedy_%20in%20the%20Political%20Theory%20of.pdf,2026-12-07,curl + pdftotext -layout (raw/fagan.pdf),

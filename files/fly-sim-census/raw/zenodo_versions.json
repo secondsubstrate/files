@@ -1,0 +1,1536 @@
+{
+ "Zenodo:10.5281/zenodo.22784392": {
+  "concept": "22784391",
+  "versions": [
+   {
+    "id": 22784392,
+    "doi": "10.5281/zenodo.22784392",
+    "pub": "2026-09-16",
+    "created": "2026-09-16",
+    "version": "1.0.0",
+    "title": "A frozen Drosophila connectome routes arbitrary sensory sequences into the mushroom body and converts synaptic depth into delay (code, readout tables and neuropil maps)"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22846181": {
+  "concept": "22846083",
+  "versions": [
+   {
+    "id": 22846084,
+    "doi": "10.5281/zenodo.22846084",
+    "pub": "2026-09-19",
+    "created": "2026-09-19",
+    "version": "v1.0.0",
+    "title": "Approximate graph-fibration symmetry in connectome-constrained neural networks: code and results"
+   },
+   {
+    "id": 22846181,
+    "doi": "10.5281/zenodo.22846181",
+    "pub": "2026-09-19",
+    "created": "2026-09-19",
+    "version": "v1.1.0",
+    "title": "Approximate graph-fibration symmetry in connectome-constrained neural networks: code and results"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22867575": {
+  "concept": "22787901",
+  "versions": [
+   {
+    "id": 22787902,
+    "doi": "10.5281/zenodo.22787902",
+    "pub": "2026-09-16",
+    "created": "2026-09-16",
+    "version": "0.3",
+    "title": "From Movement to Mechanism: Understanding a neural network through one fly leg movement"
+   },
+   {
+    "id": 22867575,
+    "doi": "10.5281/zenodo.22867575",
+    "pub": "2026-09-21",
+    "created": "2026-09-21",
+    "version": "0.4",
+    "title": "From Movement to Mechanism: Understanding a neural network through fly leg movements"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22924326": {
+  "concept": "22924325",
+  "versions": [
+   {
+    "id": 22924326,
+    "doi": "10.5281/zenodo.22924326",
+    "pub": "2026-09-23",
+    "created": "2026-09-23",
+    "version": "1.0",
+    "title": "Self-Aware Networks in a Connectome-Constrained Fly Brain"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22969285": {
+  "concept": "22871090",
+  "versions": [
+   {
+    "id": 22871091,
+    "doi": "10.5281/zenodo.22871091",
+    "pub": "2026-09-21",
+    "created": "2026-09-21",
+    "version": "3.2",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22891264,
+    "doi": "10.5281/zenodo.22891264",
+    "pub": "2026-09-22",
+    "created": "2026-09-22",
+    "version": "4.0",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22909655,
+    "doi": "10.5281/zenodo.22909655",
+    "pub": "2026-09-23",
+    "created": "2026-09-23",
+    "version": "4.1",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22969285,
+    "doi": "10.5281/zenodo.22969285",
+    "pub": "2026-09-26",
+    "created": "2026-09-25",
+    "version": "4.2",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22970388": {
+  "concept": "22957834",
+  "versions": [
+   {
+    "id": 22957835,
+    "doi": "10.5281/zenodo.22957835",
+    "pub": "2026-09-25",
+    "created": "2026-09-25",
+    "version": "1.0.0",
+    "title": "Rhythm without recruitment: analysis code, derived data and verification"
+   },
+   {
+    "id": 22959457,
+    "doi": "10.5281/zenodo.22959457",
+    "pub": "2026-09-25",
+    "created": "2026-09-25",
+    "version": "1.0.1",
+    "title": "Rhythm without recruitment: analysis code, derived data and verification"
+   },
+   {
+    "id": 22960501,
+    "doi": "10.5281/zenodo.22960501",
+    "pub": "2026-09-25",
+    "created": "2026-09-25",
+    "version": "1.0.2",
+    "title": "Rhythm without recruitment: analysis code, derived data and verification"
+   },
+   {
+    "id": 22970388,
+    "doi": "10.5281/zenodo.22970388",
+    "pub": "2026-09-26",
+    "created": "2026-09-26",
+    "version": "1.1.0",
+    "title": "Rhythm without recruitment: analysis code, derived data and verification"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22995542": {
+  "concept": "22995541",
+  "versions": [
+   {
+    "id": 22995542,
+    "doi": "10.5281/zenodo.22995542",
+    "pub": "2026-09-27",
+    "created": "2026-09-27",
+    "version": "1.0",
+    "title": "Toward a Structural Mathematics of Consciousness: Heyting Algebras of Brain Dynamics Tested in Human Sleep EEG and a Whole-Brain Fly Model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22998484": {
+  "concept": "22998483",
+  "versions": [
+   {
+    "id": 22998484,
+    "doi": "10.5281/zenodo.22998484",
+    "pub": "2026-09-27",
+    "created": "2026-09-27",
+    "version": "6.0",
+    "title": "Packaging choices change connectome-simulation outcomes: transmitter sign tables, matched controls, and weight-scheme dependence in two fly connectomes"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23004437": {
+  "concept": "23004436",
+  "versions": [
+   {
+    "id": 23004437,
+    "doi": "10.5281/zenodo.23004437",
+    "pub": "2026-09-27",
+    "created": "2026-09-28",
+    "version": null,
+    "title": "Embodied whole-CNS emulation of Drosophila melanogaster: behaviours that emerge from the connectome, and behaviours that do not"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23018266": {
+  "concept": "23018265",
+  "versions": [
+   {
+    "id": 23018266,
+    "doi": "10.5281/zenodo.23018266",
+    "pub": "2026-09-28",
+    "created": "2026-09-28",
+    "version": null,
+    "title": "Connectome Wiring Shapes Motor Lesion Phenotypes in Embodied Drosophila Locomotion"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23050532": {
+  "concept": "23050531",
+  "versions": [
+   {
+    "id": 23050532,
+    "doi": "10.5281/zenodo.23050532",
+    "pub": "2026-09-29",
+    "created": "2026-09-30",
+    "version": "v1.0.0",
+    "title": "Connectome-constrained models of fly motion vision predict genetic silencing no better than their wiring diagram: a preregistered test"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23071903": {
+  "concept": "23071902",
+  "versions": [
+   {
+    "id": 23071903,
+    "doi": "10.5281/zenodo.23071903",
+    "pub": "2026-10-01",
+    "created": "2026-09-30",
+    "version": null,
+    "title": "Where inhibition sits, not how much: graded lesions and the load threshold of a whole-brain Drosophila connectome model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23085648": {
+  "concept": "23085647",
+  "versions": [
+   {
+    "id": 23085648,
+    "doi": "10.5281/zenodo.23085648",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Persistent position-specific bump activity in a connectome-constrained spiking model of the Drosophila central complex: cross-connectome replication and motor readout"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23086723": {
+  "concept": "23086722",
+  "versions": [
+   {
+    "id": 23086723,
+    "doi": "10.5281/zenodo.23086723",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Limits of learning in connectome-constrained spiking networks: seven boundaries with pre-registered controls"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23086885": {
+  "concept": "23086884",
+  "versions": [
+   {
+    "id": 23086885,
+    "doi": "10.5281/zenodo.23086885",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Emergent and robust oscillations in a connectome-constrained spiking model of the Drosophila nerve cord: walking, courtship song, and half-center alternation survive local ablations"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23091460": {
+  "concept": "23091459",
+  "versions": [
+   {
+    "id": 23091460,
+    "doi": "10.5281/zenodo.23091460",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": "v1",
+    "title": "A whole-nervous-system model of the male fly as a pharmacology bench"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23091717": {
+  "concept": "23067549",
+  "versions": [
+   {
+    "id": 23067550,
+    "doi": "10.5281/zenodo.23067550",
+    "pub": "2026-09-30",
+    "created": "2026-09-30",
+    "version": null,
+    "title": "Learning is robust, seeing it is hard: attractor dynamics gate the readout of synaptic memory in a whole-brain spiking connectome model"
+   },
+   {
+    "id": 23082750,
+    "doi": "10.5281/zenodo.23082750",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Learning is robust, seeing it is hard: attractor dynamics gate the readout of synaptic memory in a whole-brain spiking connectome model"
+   },
+   {
+    "id": 23084229,
+    "doi": "10.5281/zenodo.23084229",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Learning is robust, seeing it is hard: attractor dynamics gate the readout of synaptic memory in a whole-brain spiking connectome model"
+   },
+   {
+    "id": 23091717,
+    "doi": "10.5281/zenodo.23091717",
+    "pub": "2026-10-01",
+    "created": "2026-10-01",
+    "version": null,
+    "title": "Learning is robust, seeing it is hard: attractor dynamics gate the readout of synaptic memory in a whole-brain spiking connectome model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23120920": {
+  "concept": "23120919",
+  "versions": [
+   {
+    "id": 23120920,
+    "doi": "10.5281/zenodo.23120920",
+    "pub": "2026-10-03",
+    "created": "2026-10-03",
+    "version": null,
+    "title": "Is it the neuron or the wiring? Swapping spiking for rate neurons in a whole-brain model of the fly"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23146329": {
+  "concept": "23146328",
+  "versions": [
+   {
+    "id": 23146329,
+    "doi": "10.5281/zenodo.23146329",
+    "pub": "2026-10-05",
+    "created": "2026-10-04",
+    "version": null,
+    "title": "The depth of the shared Kenyon-cell mode determines olfactory learnability: diagnosis and cure of connectome-specific learning in a whole-brain spiking model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23151592": {
+  "concept": "23151591",
+  "versions": [
+   {
+    "id": 23151592,
+    "doi": "10.5281/zenodo.23151592",
+    "pub": "2026-10-05",
+    "created": "2026-10-05",
+    "version": null,
+    "title": "Where inhibition sits, not how much: graded lesions and the load threshold of a whole-brain Drosophila connectome model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23185744": {
+  "concept": "23179631",
+  "versions": [
+   {
+    "id": 23179632,
+    "doi": "10.5281/zenodo.23179632",
+    "pub": "2026-10-06",
+    "created": "2026-10-06",
+    "version": null,
+    "title": "Does the Wiring Matter? Testing a Connectome-Extracted Escape Circuit Against Its Own Randomized Control"
+   },
+   {
+    "id": 23185744,
+    "doi": "10.5281/zenodo.23185744",
+    "pub": "2026-10-06",
+    "created": "2026-10-06",
+    "version": null,
+    "title": "Does the Wiring Matter? Testing a Connectome-Extracted Escape Circuit Against Its Own Randomized Control"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23200104": {
+  "concept": "23200103",
+  "versions": [
+   {
+    "id": 23200104,
+    "doi": "10.5281/zenodo.23200104",
+    "pub": "2026-10-06",
+    "created": "2026-10-07",
+    "version": "v1.0.0",
+    "title": "How many perturbation tests does it take to trust a brain model? Exhaustive silencing in 50 connectome-constrained models of the fly visual system"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23200839": {
+  "concept": "23200838",
+  "versions": [
+   {
+    "id": 23200839,
+    "doi": "10.5281/zenodo.23200839",
+    "pub": "2026-10-07",
+    "created": "2026-10-07",
+    "version": "1.0.0",
+    "title": "Cognesia Simulations: Attempting to Model the Influence of Chemical Messengers and Physiological States on the Motion Vectors of Drosophila\u2060"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23310086": {
+  "concept": "23025559",
+  "versions": [
+   {
+    "id": 23025560,
+    "doi": "10.5281/zenodo.23025560",
+    "pub": "2026-09-29",
+    "created": "2026-09-28",
+    "version": "v1",
+    "title": "Benchmarking a whole-brain connectome model of Drosophila against experimental data: diagnosing knockout-prediction failures and a candidate excitatory role for the water-taste neuron Usnea"
+   },
+   {
+    "id": 23310086,
+    "doi": "10.5281/zenodo.23310086",
+    "pub": "2026-10-12",
+    "created": "2026-10-12",
+    "version": "v2",
+    "title": "Benchmarking a whole-brain connectome model of Drosophila against experimental data: diagnosing knockout-prediction failures and a candidate excitatory role for the water-taste neuron Usnea"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23352621": {
+  "concept": "23352620",
+  "versions": [
+   {
+    "id": 23352621,
+    "doi": "10.5281/zenodo.23352621",
+    "pub": "2026-10-13",
+    "created": "2026-10-13",
+    "version": "v1.0.0",
+    "title": "A perturbation budget for brain models: silencing interactions decay with order in connectome-constrained models, proved for linear networks and measured through order 5"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23409752": {
+  "concept": "23409751",
+  "versions": [
+   {
+    "id": 23409752,
+    "doi": "10.5281/zenodo.23409752",
+    "pub": "2026-10-16",
+    "created": "2026-10-16",
+    "version": null,
+    "title": "Catch the Fly (FlyBench): raw simulation records for preregistered stability tests v2 and v2.1, MaleCNS model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23453900": {
+  "concept": "23017031",
+  "versions": [
+   {
+    "id": 23017032,
+    "doi": "10.5281/zenodo.23017032",
+    "pub": "2026-09-28",
+    "created": "2026-09-28",
+    "version": null,
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   },
+   {
+    "id": 23039877,
+    "doi": "10.5281/zenodo.23039877",
+    "pub": "2026-09-29",
+    "created": "2026-09-29",
+    "version": "v2",
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   },
+   {
+    "id": 23453900,
+    "doi": "10.5281/zenodo.23453900",
+    "pub": "2026-10-18",
+    "created": "2026-10-18",
+    "version": "v3",
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23629827": {
+  "concept": "23629826",
+  "versions": [
+   {
+    "id": 23629827,
+    "doi": "10.5281/zenodo.23629827",
+    "pub": "2026-10-25",
+    "created": "2026-10-25",
+    "version": "1.0",
+    "title": "Brain state locks silent memories in a trained fly connectome: Core data and models"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23629835": {
+  "concept": "23629834",
+  "versions": [
+   {
+    "id": 23629835,
+    "doi": "10.5281/zenodo.23629835",
+    "pub": "2026-10-25",
+    "created": "2026-10-25",
+    "version": "1.0",
+    "title": "Brain state locks silent memories in a trained fly connectome: Extended data and validation records"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23655868": {
+  "concept": "22886374",
+  "versions": [
+   {
+    "id": 22886375,
+    "doi": "10.5281/zenodo.22886375",
+    "pub": "2026-09-22",
+    "created": "2026-09-22",
+    "version": "v0.2.0",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 22930641,
+    "doi": "10.5281/zenodo.22930641",
+    "pub": "2026-09-24",
+    "created": "2026-09-24",
+    "version": "v0.2.1",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 23574486,
+    "doi": "10.5281/zenodo.23574486",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "v1.0.0",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 23655868,
+    "doi": "10.5281/zenodo.23655868",
+    "pub": "2026-10-26",
+    "created": "2026-10-26",
+    "version": "v1.0.1",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23678526": {
+  "concept": "23678525",
+  "versions": [
+   {
+    "id": 23678526,
+    "doi": "10.5281/zenodo.23678526",
+    "pub": "2026-10-27",
+    "created": "2026-10-27",
+    "version": null,
+    "title": "Which build of the connectome a whole-brain fly model runs on changes what it can do"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23702054": {
+  "concept": "23702053",
+  "versions": [
+   {
+    "id": 23702054,
+    "doi": "10.5281/zenodo.23702054",
+    "pub": "2026-10-27",
+    "created": "2026-10-27",
+    "version": "v1.0.0",
+    "title": "Drosophila Connectome Homeostasis: Connectome-Constrained P1-I Computational Model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23817806": {
+  "concept": "23808329",
+  "versions": [
+   {
+    "id": 23808330,
+    "doi": "10.5281/zenodo.23808330",
+    "pub": "2026-10-30",
+    "created": "2026-10-30",
+    "version": "v1.0.0",
+    "title": "connectome-lif-lesions: testing connectome-constrained Drosophila brain models with simulation-based inference"
+   },
+   {
+    "id": 23817806,
+    "doi": "10.5281/zenodo.23817806",
+    "pub": "2026-10-30",
+    "created": "2026-10-30",
+    "version": "v1.0.1",
+    "title": "connectome-lif-lesions: testing connectome-constrained Drosophila brain models with simulation-based inference"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23881805": {
+  "concept": "23881804",
+  "versions": [
+   {
+    "id": 23881805,
+    "doi": "10.5281/zenodo.23881805",
+    "pub": "2026-11-02",
+    "created": "2026-11-02",
+    "version": "1.0.0",
+    "title": "Hierarchy of wiring specificity, parallel descending-neuron screens and dimorphic circuit organization in whole-CNS Drosophila connectome simulations"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23901490": {
+  "concept": "23901489",
+  "versions": [
+   {
+    "id": 23901490,
+    "doi": "10.5281/zenodo.23901490",
+    "pub": "2026-11-03",
+    "created": "2026-11-03",
+    "version": null,
+    "title": "Code and data for \"Frozen Drosophila connectomes inherit a leftward steering bias from their wiring that local synaptic plasticity cannot correct\""
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24000659": {
+  "concept": "23923141",
+  "versions": [
+   {
+    "id": 23923142,
+    "doi": "10.5281/zenodo.23923142",
+    "pub": "2026-11-03",
+    "created": "2026-11-03",
+    "version": null,
+    "title": "Shortest-path memory maps miss memory specificity and inhibition in the fly mushroom body"
+   },
+   {
+    "id": 24000659,
+    "doi": "10.5281/zenodo.24000659",
+    "pub": "2026-11-06",
+    "created": "2026-11-06",
+    "version": null,
+    "title": "Shortest-path memory maps miss memory specificity and inhibition in the fly mushroom body"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24117929": {
+  "concept": "24117928",
+  "versions": [
+   {
+    "id": 24117929,
+    "doi": "10.5281/zenodo.24117929",
+    "pub": "2026-11-10",
+    "created": "2026-11-10",
+    "version": "1",
+    "title": "How accurate must a connectome be? Dose\u2013response of a whole-brain Drosophila model to simulated reconstruction errors"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24183832": {
+  "concept": "24183831",
+  "versions": [
+   {
+    "id": 24183832,
+    "doi": "10.5281/zenodo.24183832",
+    "pub": "2026-11-12",
+    "created": "2026-11-13",
+    "version": "v1.0.0",
+    "title": "Does the perturbation budget transfer? Silencing interactions in a whole-brain spiking model of the fly are confined to a few strong cell types"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24207200": {
+  "concept": "23047885",
+  "versions": [
+   {
+    "id": 23047886,
+    "doi": "10.5281/zenodo.23047886",
+    "pub": "2026-09-30",
+    "created": "2026-09-29",
+    "version": "snapshot-2026-09-30",
+    "title": "The sign is not in the picture: a default sign rule and the olfactory runaway of a whole-brain fly model (research snapshot, 30 September 2026)"
+   },
+   {
+    "id": 23394783,
+    "doi": "10.5281/zenodo.23394783",
+    "pub": "2026-10-15",
+    "created": "2026-10-15",
+    "version": "2.0",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 23405880,
+    "doi": "10.5281/zenodo.23405880",
+    "pub": "2026-10-16",
+    "created": "2026-10-15",
+    "version": "2.1",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 23647512,
+    "doi": "10.5281/zenodo.23647512",
+    "pub": "2026-10-25",
+    "created": "2026-11-02",
+    "version": "2.2",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 24043963,
+    "doi": "10.5281/zenodo.24043963",
+    "pub": "2026-11-07",
+    "created": "2026-11-07",
+    "version": "2.3",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 24207200,
+    "doi": "10.5281/zenodo.24207200",
+    "pub": "2026-11-13",
+    "created": "2026-11-13",
+    "version": "2.4",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24254600": {
+  "concept": "24254599",
+  "versions": [
+   {
+    "id": 24254600,
+    "doi": "10.5281/zenodo.24254600",
+    "pub": "2026-11-15",
+    "created": "2026-11-15",
+    "version": "v1.1.2",
+    "title": "flyvis-circuit-bench: a benchmark of circuit-discovery methods against ablation ground truth in the flyvis connectome model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24340427": {
+  "concept": "23492904",
+  "versions": [
+   {
+    "id": 23492905,
+    "doi": "10.5281/zenodo.23492905",
+    "pub": "2026-10-20",
+    "created": "2026-10-20",
+    "version": "v2-release",
+    "title": "What a Drosophila mushroom-body connectome model can and cannot learn: code and run records"
+   },
+   {
+    "id": 23919513,
+    "doi": "10.5281/zenodo.23919513",
+    "pub": "2026-11-03",
+    "created": "2026-11-03",
+    "version": "v2.1-release",
+    "title": "What a Drosophila mushroom-body connectome model can and cannot learn: code and run records"
+   },
+   {
+    "id": 24051074,
+    "doi": "10.5281/zenodo.24051074",
+    "pub": "2026-11-08",
+    "created": "2026-11-08",
+    "version": "v2.2-release",
+    "title": "What a Drosophila mushroom-body connectome model can and cannot learn: code and run records"
+   },
+   {
+    "id": 24340427,
+    "doi": "10.5281/zenodo.24340427",
+    "pub": "2026-11-18",
+    "created": "2026-11-18",
+    "version": "v2.3-release",
+    "title": "What a Drosophila mushroom-body connectome model can and cannot learn in a simulator: a benchmark against Q-learning and small neural networks"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24340482": {
+  "concept": "23501883",
+  "versions": [
+   {
+    "id": 23501884,
+    "doi": "10.5281/zenodo.23501884",
+    "pub": "2026-11-07",
+    "created": "2026-11-07",
+    "version": "1.0.0",
+    "title": "Run records for: What a Drosophila mushroom-body connectome model can and cannot learn"
+   },
+   {
+    "id": 24051136,
+    "doi": "10.5281/zenodo.24051136",
+    "pub": "2026-11-08",
+    "created": "2026-11-08",
+    "version": null,
+    "title": "Run records for: What a Drosophila mushroom-body connectome model can and cannot learn"
+   },
+   {
+    "id": 24340482,
+    "doi": "10.5281/zenodo.24340482",
+    "pub": "2026-11-18",
+    "created": "2026-11-18",
+    "version": null,
+    "title": "Run records for: What a Drosophila mushroom-body connectome model can and cannot learn in a simulator: a benchmark against Q-learning and small neural networks"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24357469": {
+  "concept": "24357468",
+  "versions": [
+   {
+    "id": 24357469,
+    "doi": "10.5281/zenodo.24357469",
+    "pub": "2026-11-19",
+    "created": "2026-11-19",
+    "version": "v1.0.0",
+    "title": "A spiking neural network wired like the auditory circuit of Drosophila"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24358143": {
+  "concept": "24330061",
+  "versions": [
+   {
+    "id": 24330062,
+    "doi": "10.5281/zenodo.24330062",
+    "pub": "2026-11-17",
+    "created": "2026-11-18",
+    "version": "v1.0.0",
+    "title": "Where interactions live: silencing interactions in two classes of fly brain model need a strong member, and the battery that follows certifies most but not all combinations"
+   },
+   {
+    "id": 24358143,
+    "doi": "10.5281/zenodo.24358143",
+    "pub": "2026-11-18",
+    "created": "2026-11-19",
+    "version": "v1.0.1",
+    "title": "Where interactions live: silencing interactions in two classes of fly brain model need a strong member, and the battery that follows certifies most but not all combinations"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24384493": {
+  "concept": "24384492",
+  "versions": [
+   {
+    "id": 24384493,
+    "doi": "10.5281/zenodo.24384493",
+    "pub": "2026-11-20",
+    "created": "2026-11-20",
+    "version": "1.0.0",
+    "title": "Why T5 keeps its OFF responses when its inputs are silenced in the FlyVis models: code and results of the later study"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24402981": {
+  "concept": "23648099",
+  "versions": [
+   {
+    "id": 23648100,
+    "doi": "10.5281/zenodo.23648100",
+    "pub": "2026-10-25",
+    "created": "2026-10-25",
+    "version": null,
+    "title": "Flybrain: an untrained, connectome-faithful simulation of the whole Drosophila brain and nerve cord, and what its memory system suggests for continual learning in AI"
+   },
+   {
+    "id": 24402981,
+    "doi": "10.5281/zenodo.24402981",
+    "pub": "2026-11-20",
+    "created": "2026-11-20",
+    "version": "v2",
+    "title": "Flybrain: an untrained, connectome-faithful simulation of the whole Drosophila brain and nerve cord, and what its memory system suggests for continual learning in AI"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24410244": {
+  "concept": "24410243",
+  "versions": [
+   {
+    "id": 24410244,
+    "doi": "10.5281/zenodo.24410244",
+    "pub": "2026-11-21",
+    "created": "2026-11-21",
+    "version": "v0.1.0",
+    "title": "fly-real-conditions v0.1.0: recorded outcomes of real-fly perturbation experiments for scoring fly brain models, with first results for the Shiu whole-brain model and flyvis"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24433183": {
+  "concept": "24433182",
+  "versions": [
+   {
+    "id": 24433183,
+    "doi": "10.5281/zenodo.24433183",
+    "pub": "2026-11-22",
+    "created": "2026-11-22",
+    "version": "v1.0.0",
+    "title": "Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24436048": {
+  "concept": "21482111",
+  "versions": [
+   {
+    "id": 21482112,
+    "doi": "10.5281/zenodo.21482112",
+    "pub": "2026-07-22",
+    "created": "2026-07-22",
+    "version": "v1.1",
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   },
+   {
+    "id": 22106496,
+    "doi": "10.5281/zenodo.22106496",
+    "pub": "2026-08-26",
+    "created": "2026-08-26",
+    "version": null,
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   },
+   {
+    "id": 24436048,
+    "doi": "10.5281/zenodo.24436048",
+    "pub": "2026-11-22",
+    "created": "2026-11-22",
+    "version": "v3.0",
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24550418": {
+  "concept": "24126402",
+  "versions": [
+   {
+    "id": 24126403,
+    "doi": "10.5281/zenodo.24126403",
+    "pub": "2026-11-11",
+    "created": "2026-11-11",
+    "version": "1.0",
+    "title": "Code, analysis plans and results for \"Robustness of a connectome model of the fly walking rhythm generator to modelling choices\""
+   },
+   {
+    "id": 24550418,
+    "doi": "10.5281/zenodo.24550418",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1",
+    "title": "Code, analysis plans and results for \"Robustness of a connectome model of the fly walking rhythm generator to modelling choices\""
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24550559": {
+  "concept": "24550235",
+  "versions": [
+   {
+    "id": 24550236,
+    "doi": "10.5281/zenodo.24550236",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": null,
+    "title": "How reproducible is a simulated screen's hit list? A front-leg rhythm screen tested across three fly connectomes"
+   },
+   {
+    "id": 24550559,
+    "doi": "10.5281/zenodo.24550559",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "v2",
+    "title": "How reproducible is a simulated screen's hit list? A front-leg rhythm screen tested across three fly connectomes"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24555621": {
+  "concept": "23553589",
+  "versions": [
+   {
+    "id": 23553590,
+    "doi": "10.5281/zenodo.23553590",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "1.0.0",
+    "title": "First-order estimates find the influential cell types in the FlyVis models but misjudge their silencing effects: code and results"
+   },
+   {
+    "id": 24555621,
+    "doi": "10.5281/zenodo.24555621",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1.0",
+    "title": "First-order estimates find the influential cell types in the FlyVis models but misjudge their silencing effects: code and results"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24555670": {
+  "concept": "23553451",
+  "versions": [
+   {
+    "id": 23553452,
+    "doi": "10.5281/zenodo.23553452",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "1.0.0",
+    "title": "Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9 but not for the OFF-pathway inputs: code and results"
+   },
+   {
+    "id": 24555670,
+    "doi": "10.5281/zenodo.24555670",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1.0",
+    "title": "Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9 but not for the OFF-pathway inputs: code and results"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24580832": {
+  "concept": "24550617",
+  "versions": [
+   {
+    "id": 24550618,
+    "doi": "10.5281/zenodo.24550618",
+    "pub": "2026-11-25",
+    "created": "2026-11-26",
+    "version": "v0.2.0",
+    "title": "Recorded real-fly perturbations test a whole-brain fly model's connection strengths, not which neurons within a cell type are connected"
+   },
+   {
+    "id": 24580832,
+    "doi": "10.5281/zenodo.24580832",
+    "pub": "2026-11-26",
+    "created": "2026-11-28",
+    "version": "v0.2.1",
+    "title": "Recorded real-fly perturbations test a whole-brain fly model's connection strengths, not which neurons within a cell type are connected"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24627363": {
+  "concept": "24627362",
+  "versions": [
+   {
+    "id": 24627363,
+    "doi": "10.5281/zenodo.24627363",
+    "pub": "2026-11-28",
+    "created": "2026-11-28",
+    "version": null,
+    "title": "Wiring variation exposes fragility and limits of physiological agreement in connectome-constrained fly-vision models"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24638075": {
+  "concept": "24638074",
+  "versions": [
+   {
+    "id": 24638075,
+    "doi": "10.5281/zenodo.24638075",
+    "pub": "2026-11-29",
+    "created": "2026-11-28",
+    "version": "1.0",
+    "title": "From connectome to behavior: experience-dependent control in an adaptive neural agent"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24739628": {
+  "concept": "24739627",
+  "versions": [
+   {
+    "id": 24739628,
+    "doi": "10.5281/zenodo.24739628",
+    "pub": "2026-12-02",
+    "created": "2026-12-02",
+    "version": null,
+    "title": "A single fly's connectome predicts its locomotor handedness: a whole-brain model shows that the steering circuit amplifies synapse-scale left-right differences"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24775663": {
+  "concept": "24775662",
+  "versions": [
+   {
+    "id": 24775663,
+    "doi": "10.5281/zenodo.24775663",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "1.1.0",
+    "title": "Supplementary data for odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24776317": {
+  "concept": "24769888",
+  "versions": [
+   {
+    "id": 24769889,
+    "doi": "10.5281/zenodo.24769889",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "v1.0.0",
+    "title": "Odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+   },
+   {
+    "id": 24776317,
+    "doi": "10.5281/zenodo.24776317",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "v1.1.0",
+    "title": "Odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24778033": {
+  "concept": "24778032",
+  "versions": [
+   {
+    "id": 24778033,
+    "doi": "10.5281/zenodo.24778033",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "1.0",
+    "title": "Code and data for: Instability of a whole-connectome Drosophila brain model arises in the local network of the antennal lobe"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24861588": {
+  "concept": "24861587",
+  "versions": [
+   {
+    "id": 24861588,
+    "doi": "10.5281/zenodo.24861588",
+    "pub": "2026-12-05",
+    "created": "2026-12-05",
+    "version": null,
+    "title": "Does the real mushroom body wiring learn better? Four fruit fly circuits against shuffled copies that keep every neuron's number of connections"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24862454": {
+  "concept": "24862453",
+  "versions": [
+   {
+    "id": 24862454,
+    "doi": "10.5281/zenodo.24862454",
+    "pub": "2026-12-05",
+    "created": "2026-12-05",
+    "version": null,
+    "title": "Does the answer survive other conditions? Real wiring against shuffled copies under new training settings and activity limits in nine mapped networks"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24889609": {
+  "concept": "24889608",
+  "versions": [
+   {
+    "id": 24889609,
+    "doi": "10.5281/zenodo.24889609",
+    "pub": "2026-12-06",
+    "created": "2026-12-06",
+    "version": "v1.0.0",
+    "title": "ConnectomeLab: Red-Team Circuit Damage and Blue-Team Homeostasis-Inspired Compensation in a Connectome-Derived Drosophila Spiking Model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24898025": {
+  "concept": "24897719",
+  "versions": [
+   {
+    "id": 24897720,
+    "doi": "10.5281/zenodo.24897720",
+    "pub": "2026-12-06",
+    "created": "2026-12-06",
+    "version": "v1.0.0",
+    "title": "denizaydogan1902/RELIC: RELIC v1.0.0 \u2014 Reproducible Connectomics Pipeline & MaleCNS Replication"
+   },
+   {
+    "id": 24898025,
+    "doi": "10.5281/zenodo.24898025",
+    "pub": "2026-12-06",
+    "created": "2026-12-06",
+    "version": "v1,0",
+    "title": "denizaydogan1902/RELIC: RELIC v1.0.0 \u2014 Reproducible Connectomics Pipeline & MaleCNS Replication"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22871091": {
+  "concept": "22871090",
+  "versions": [
+   {
+    "id": 22871091,
+    "doi": "10.5281/zenodo.22871091",
+    "pub": "2026-09-21",
+    "created": "2026-09-21",
+    "version": "3.2",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22891264,
+    "doi": "10.5281/zenodo.22891264",
+    "pub": "2026-09-22",
+    "created": "2026-09-22",
+    "version": "4.0",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22909655,
+    "doi": "10.5281/zenodo.22909655",
+    "pub": "2026-09-23",
+    "created": "2026-09-23",
+    "version": "4.1",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   },
+   {
+    "id": 22969285,
+    "doi": "10.5281/zenodo.22969285",
+    "pub": "2026-09-26",
+    "created": "2026-09-25",
+    "version": "4.2",
+    "title": "Code, protocols and data for: Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23017032": {
+  "concept": "23017031",
+  "versions": [
+   {
+    "id": 23017032,
+    "doi": "10.5281/zenodo.23017032",
+    "pub": "2026-09-28",
+    "created": "2026-09-28",
+    "version": null,
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   },
+   {
+    "id": 23039877,
+    "doi": "10.5281/zenodo.23039877",
+    "pub": "2026-09-29",
+    "created": "2026-09-29",
+    "version": "v2",
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   },
+   {
+    "id": 23453900,
+    "doi": "10.5281/zenodo.23453900",
+    "pub": "2026-10-18",
+    "created": "2026-10-18",
+    "version": "v3",
+    "title": "Specific, cumulative and reversible odour learning in a whole-brain connectome model of Drosophila"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24126403": {
+  "concept": "24126402",
+  "versions": [
+   {
+    "id": 24126403,
+    "doi": "10.5281/zenodo.24126403",
+    "pub": "2026-11-11",
+    "created": "2026-11-11",
+    "version": "1.0",
+    "title": "Code, analysis plans and results for \"Robustness of a connectome model of the fly walking rhythm generator to modelling choices\""
+   },
+   {
+    "id": 24550418,
+    "doi": "10.5281/zenodo.24550418",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1",
+    "title": "Code, analysis plans and results for \"Robustness of a connectome model of the fly walking rhythm generator to modelling choices\""
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22886375": {
+  "concept": "22886374",
+  "versions": [
+   {
+    "id": 22886375,
+    "doi": "10.5281/zenodo.22886375",
+    "pub": "2026-09-22",
+    "created": "2026-09-22",
+    "version": "v0.2.0",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 22930641,
+    "doi": "10.5281/zenodo.22930641",
+    "pub": "2026-09-24",
+    "created": "2026-09-24",
+    "version": "v0.2.1",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 23574486,
+    "doi": "10.5281/zenodo.23574486",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "v1.0.0",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   },
+   {
+    "id": 23655868,
+    "doi": "10.5281/zenodo.23655868",
+    "pub": "2026-10-26",
+    "created": "2026-10-26",
+    "version": "v1.0.1",
+    "title": "flybench: a behavioural benchmark for whole-connectome simulations of Drosophila"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23005090": {
+  "concept": "23005090",
+  "versions": [
+   {
+    "id": 23005091,
+    "doi": "10.5281/zenodo.23005091",
+    "pub": "2026-09-28",
+    "created": "2026-09-28",
+    "version": "v1.0.0",
+    "title": "cerebro: exact fast whole-brain Drosophila LIF model, audit and FlyWire vs BANC comparison"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24555440": {
+  "concept": "24555439",
+  "versions": [
+   {
+    "id": 24555440,
+    "doi": "10.5281/zenodo.24555440",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.0",
+    "title": "What activation patching shows: tests of causal interventions in neural networks"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24769889": {
+  "concept": "24769888",
+  "versions": [
+   {
+    "id": 24769889,
+    "doi": "10.5281/zenodo.24769889",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "v1.0.0",
+    "title": "Odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+   },
+   {
+    "id": 24776317,
+    "doi": "10.5281/zenodo.24776317",
+    "pub": "2026-12-03",
+    "created": "2026-12-03",
+    "version": "v1.1.0",
+    "title": "Odor decoding after open-loop MBON state transfer in the FlyWire connectome"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.22120856": {
+  "concept": "21594739",
+  "versions": [
+   {
+    "id": 22120856,
+    "doi": "10.5281/zenodo.22120856",
+    "pub": "2026-08-27",
+    "created": "2026-08-27",
+    "version": "1.4.1",
+    "title": "How much of a nervous-system model does behaviour identify? Code, results and reproduction container"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.19136948": {
+  "concept": "19136947",
+  "versions": [
+   {
+    "id": 19136948,
+    "doi": "10.5281/zenodo.19136948",
+    "pub": "2026-03-20",
+    "created": "2026-03-20",
+    "version": "1.0",
+    "title": "Signal Propagation Properties in the Drosophila melanogaster Connectome: Intermodal Isolation, Differential Motor Access, and Non-Trivial Temporal Amplification"
+   },
+   {
+    "id": 23393412,
+    "doi": "10.5281/zenodo.23393412",
+    "pub": "2026-10-15",
+    "created": "2026-10-15",
+    "version": "2.0",
+    "title": "Signal Propagation Properties in the Drosophila melanogaster Connectome: Intermodal Isolation, Differential Motor Access, and Non-Trivial Temporal Amplification"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23047886": {
+  "concept": "23047885",
+  "versions": [
+   {
+    "id": 23047886,
+    "doi": "10.5281/zenodo.23047886",
+    "pub": "2026-09-30",
+    "created": "2026-09-29",
+    "version": "snapshot-2026-09-30",
+    "title": "The sign is not in the picture: a default sign rule and the olfactory runaway of a whole-brain fly model (research snapshot, 30 September 2026)"
+   },
+   {
+    "id": 23394783,
+    "doi": "10.5281/zenodo.23394783",
+    "pub": "2026-10-15",
+    "created": "2026-10-15",
+    "version": "2.0",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 23405880,
+    "doi": "10.5281/zenodo.23405880",
+    "pub": "2026-10-16",
+    "created": "2026-10-15",
+    "version": "2.1",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 23647512,
+    "doi": "10.5281/zenodo.23647512",
+    "pub": "2026-10-25",
+    "created": "2026-11-02",
+    "version": "2.2",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 24043963,
+    "doi": "10.5281/zenodo.24043963",
+    "pub": "2026-11-07",
+    "created": "2026-11-07",
+    "version": "2.3",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   },
+   {
+    "id": 24207200,
+    "doi": "10.5281/zenodo.24207200",
+    "pub": "2026-11-13",
+    "created": "2026-11-13",
+    "version": "2.4",
+    "title": "The sign is not in the picture: which unmeasured transmitter signs a whole-brain fly model cannot afford (research release v2)"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23553452": {
+  "concept": "23553451",
+  "versions": [
+   {
+    "id": 23553452,
+    "doi": "10.5281/zenodo.23553452",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "1.0.0",
+    "title": "Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9 but not for the OFF-pathway inputs: code and results"
+   },
+   {
+    "id": 24555670,
+    "doi": "10.5281/zenodo.24555670",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1.0",
+    "title": "Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9 but not for the OFF-pathway inputs: code and results"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.23553590": {
+  "concept": "23553589",
+  "versions": [
+   {
+    "id": 23553590,
+    "doi": "10.5281/zenodo.23553590",
+    "pub": "2026-10-22",
+    "created": "2026-10-22",
+    "version": "1.0.0",
+    "title": "First-order estimates find the influential cell types in the FlyVis models but misjudge their silencing effects: code and results"
+   },
+   {
+    "id": 24555621,
+    "doi": "10.5281/zenodo.24555621",
+    "pub": "2026-11-26",
+    "created": "2026-11-26",
+    "version": "1.1.0",
+    "title": "First-order estimates find the influential cell types in the FlyVis models but misjudge their silencing effects: code and results"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.21482112": {
+  "concept": "21482111",
+  "versions": [
+   {
+    "id": 21482112,
+    "doi": "10.5281/zenodo.21482112",
+    "pub": "2026-07-22",
+    "created": "2026-07-22",
+    "version": "v1.1",
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   },
+   {
+    "id": 22106496,
+    "doi": "10.5281/zenodo.22106496",
+    "pub": "2026-08-26",
+    "created": "2026-08-26",
+    "version": null,
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   },
+   {
+    "id": 24436048,
+    "doi": "10.5281/zenodo.24436048",
+    "pub": "2026-11-22",
+    "created": "2026-11-22",
+    "version": "v3.0",
+    "title": "Connectome Structure Determines Weights: Bio-Derived Initialization Eliminates Gradient-Based Training in a Drosophila Menotaxis Model"
+   }
+  ]
+ },
+ "Zenodo:10.5281/zenodo.24684130": {
+  "concept": "24223801",
+  "versions": [
+   {
+    "id": 24223802,
+    "doi": "10.5281/zenodo.24223802",
+    "pub": "2026-11-14",
+    "created": "2026-11-14",
+    "version": "0.1.0-prereg",
+    "title": "compartment-screen: pre-registration and code for a compartment screen on fly connectomes"
+   },
+   {
+    "id": 24224168,
+    "doi": "10.5281/zenodo.24224168",
+    "pub": "2026-11-14",
+    "created": "2026-11-14",
+    "version": "0.2.0",
+    "title": "compartment-screen: pre-registration, code and confirmatory results for a compartment screen on fly connectomes"
+   },
+   {
+    "id": 24225600,
+    "doi": "10.5281/zenodo.24225600",
+    "pub": "2026-11-14",
+    "created": "2026-11-14",
+    "version": "0.2.1",
+    "title": "compartment-screen: pre-registration, code and confirmatory results for a compartment screen on fly connectomes"
+   },
+   {
+    "id": 24241203,
+    "doi": "10.5281/zenodo.24241203",
+    "pub": "2026-11-15",
+    "created": "2026-11-15",
+    "version": "0.3.0",
+    "title": "compartment-screen: registration, confirmatory results and exploratory analyses for a compartment screen on fly connectomes"
+   },
+   {
+    "id": 24684130,
+    "doi": "10.5281/zenodo.24684130",
+    "pub": "2026-11-30",
+    "created": "2026-11-30",
+    "version": "0.4.0",
+    "title": "compartment-screen: registration, confirmatory results and exploratory analyses for a compartment screen on fly connectomes"
+   }
+  ]
+ }
+}

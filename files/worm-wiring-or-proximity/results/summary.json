@@ -1,0 +1,35 @@
+{
+  "reproduction": {
+    "connectome_relative_stam_r": 0.8088770901229695,
+    "within_tolerance_0.82_pm_0.01": false,
+    "shuffled_lower_ci_excludes_0": true,
+    "fully_connected_within_0.05": false,
+    "fully_connected_minus_connectome": -0.1190166263624125
+  },
+  "near": [
+    0.17671930912696326,
+    0.06438835844123533,
+    0.28875412441840753
+  ],
+  "far": [
+    0.005972714176652523,
+    -0.026509731202285836,
+    0.040476914077259535
+  ],
+  "verdict": "supported",
+  "n_neurons": 154,
+  "exploratory_v3_models": {
+    "n_neurons": 156,
+    "connectome_relative_stam_r": 0.9194929572693087,
+    "near": [
+      0.2156811073867117,
+      0.09120925967069236,
+      0.33772455608095714
+    ],
+    "far": [
+      0.04280814188968533,
+      0.0038566318791803753,
+      0.08121324858878204
+    ]
+  }
+}

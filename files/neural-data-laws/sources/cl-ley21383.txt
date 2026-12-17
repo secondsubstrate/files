@@ -1,0 +1,8 @@
+Source: Ley 21.383, Biblioteca del Congreso Nacional de Chile, https://www.bcn.cl/leychile/navegar?idNorma=1166983 (version única desde 25-OCT-2021)
+Retrieved 2026-12-07 through Keenable fetch_page_content (the BCN page is a JavaScript application). Verbatim.
+
+LEY NÚM. 21.383
+MODIFICA LA CARTA FUNDAMENTAL, PARA ESTABLECER EL DESARROLLO CIENTÍFICO Y TECNOLÓGICO AL SERVICIO DE LAS PERSONAS
+2) Agrégase el siguiente párrafo final, nuevo:
+"El desarrollo científico y tecnológico estará al servicio de las personas y se llevará a cabo con respeto a la vida y a la integridad física y psíquica. La ley regulará los requisitos, condiciones y restricciones para su utilización en las personas, debiendo resguardar especialmente la actividad cerebral, así como la información proveniente de ella;".
+Santiago, 14 de octubre de 2021.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.

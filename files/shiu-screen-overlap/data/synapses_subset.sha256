@@ -1,0 +1,4 @@
+1fa429c4c4229d0fa3aa2d1983ff42c1ca5f2857c156eeb2c4b6a0489703e9b4  synapses_subset.csv (uncompressed)
+# source https://storage.googleapis.com/lee-lab_brain-and-nerve-cord-fly-connectome/compiled_data/fafb_783/fafb_783_synapses.parquet
+# size 2043922885 md5(base64) qJUwkoDyQZKtpsys7Q7/Iw== generation 1788202446221480
+# rows kept 423247; row groups read: pre 276, MN9 inputs 252, union 390

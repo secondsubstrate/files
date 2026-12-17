@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-label="Moravec&#x27;s 1979 forecast in his own price-performance figures" font-family="system-ui, sans-serif" font-size="12">
+<style>.ax{stroke:#1f2937;stroke-opacity:.45}.gr{stroke:#1f2937;stroke-opacity:.12}text{fill:#1f2937}</style>
+<rect width="760" height="480" fill="#ffffff"/>
+<text x="78" y="22" font-size="14" font-weight="600">Moravec&#x27;s 1979 forecast in his own price-performance figures</text>
+<line class="gr" x1="78" x2="740" y1="370.0" y2="370.0"/>
+<text x="72" y="374.0" text-anchor="end">10<tspan dy="-6" font-size="9">-5</tspan></text>
+<line class="gr" x1="78" x2="740" y1="333.3" y2="333.3"/>
+<text x="72" y="337.3" text-anchor="end">10<tspan dy="-6" font-size="9">-4</tspan></text>
+<line class="gr" x1="78" x2="740" y1="296.7" y2="296.7"/>
+<text x="72" y="300.7" text-anchor="end">10<tspan dy="-6" font-size="9">-3</tspan></text>
+<line class="gr" x1="78" x2="740" y1="260.0" y2="260.0"/>
+<text x="72" y="264.0" text-anchor="end">10<tspan dy="-6" font-size="9">-2</tspan></text>
+<line class="gr" x1="78" x2="740" y1="223.3" y2="223.3"/>
+<text x="72" y="227.3" text-anchor="end">10<tspan dy="-6" font-size="9">-1</tspan></text>
+<line class="gr" x1="78" x2="740" y1="186.7" y2="186.7"/>
+<text x="72" y="190.7" text-anchor="end">10<tspan dy="-6" font-size="9">0</tspan></text>
+<line class="gr" x1="78" x2="740" y1="150.0" y2="150.0"/>
+<text x="72" y="154.0" text-anchor="end">10<tspan dy="-6" font-size="9">1</tspan></text>
+<line class="gr" x1="78" x2="740" y1="113.3" y2="113.3"/>
+<text x="72" y="117.3" text-anchor="end">10<tspan dy="-6" font-size="9">2</tspan></text>
+<line class="gr" x1="78" x2="740" y1="76.7" y2="76.7"/>
+<text x="72" y="80.7" text-anchor="end">10<tspan dy="-6" font-size="9">3</tspan></text>
+<line class="gr" x1="78" x2="740" y1="40.0" y2="40.0"/>
+<text x="72" y="44.0" text-anchor="end">10<tspan dy="-6" font-size="9">4</tspan></text>
+<line class="gr" x1="78.0" x2="78.0" y1="40" y2="370"/>
+<text x="78.0" y="386" text-anchor="middle">1960</text>
+<line class="gr" x1="158.7" x2="158.7" y1="40" y2="370"/>
+<text x="158.7" y="386" text-anchor="middle">1965</text>
+<line class="gr" x1="239.5" x2="239.5" y1="40" y2="370"/>
+<text x="239.5" y="386" text-anchor="middle">1970</text>
+<line class="gr" x1="320.2" x2="320.2" y1="40" y2="370"/>
+<text x="320.2" y="386" text-anchor="middle">1975</text>
+<line class="gr" x1="400.9" x2="400.9" y1="40" y2="370"/>
+<text x="400.9" y="386" text-anchor="middle">1980</text>
+<line class="gr" x1="481.7" x2="481.7" y1="40" y2="370"/>
+<text x="481.7" y="386" text-anchor="middle">1985</text>
+<line class="gr" x1="562.4" x2="562.4" y1="40" y2="370"/>
+<text x="562.4" y="386" text-anchor="middle">1990</text>
+<line class="gr" x1="643.1" x2="643.1" y1="40" y2="370"/>
+<text x="643.1" y="386" text-anchor="middle">1995</text>
+<line class="gr" x1="723.9" x2="723.9" y1="40" y2="370"/>
+<text x="723.9" y="386" text-anchor="middle">2000</text>
+<text transform="translate(16,205.0) rotate(-90)" text-anchor="middle">MIPS per $1,000 (1997 dollars)</text>
+<line class="ax" x1="78" x2="740" y1="97.7" y2="97.7" stroke-dasharray="6 4"/>
+<text x="82" y="93.7" font-size="11">needed: 266 MIPS per $1,000</text>
+<path d="M86.1,324.4 L150.7,312.5 L166.8,303.7 L231.4,276.0 L296.0,256.2 L360.6,251.4 L409.0,249.0 L425.1,224.5 L441.3,207.7 L505.9,191.1 L538.2,186.4 L538.2,181.9 L570.5,167.3 L570.5,166.7 L586.6,156.5 L602.8,153.7 L618.9,148.1 L635.0,143.2 L635.0,142.4 L635.0,139.9 L635.0,131.7 L651.2,127.0 L667.3,126.2 L667.3,115.3 L683.5,110.6 L722.5,94.6" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray=""/>
+<circle cx="86.1" cy="324.4" r="3" fill="#2563eb"><title>DEC PDP-1 (1960)</title></circle>
+<circle cx="150.7" cy="312.5" r="3" fill="#2563eb"><title>CDC 6600 (1964)</title></circle>
+<circle cx="166.8" cy="303.7" r="3" fill="#2563eb"><title>IBM 1130 (1965)</title></circle>
+<circle cx="231.4" cy="276.0" r="3" fill="#2563eb"><title>DG Nova (1969)</title></circle>
+<circle cx="296.0" cy="256.2" r="3" fill="#2563eb"><title>Prime Computer 100 (1973)</title></circle>
+<circle cx="360.6" cy="251.4" r="3" fill="#2563eb"><title>Commodore PET (1977)</title></circle>
+<circle cx="409.0" cy="249.0" r="3" fill="#2563eb"><title>TRS-80 M3 (1980)</title></circle>
+<circle cx="425.1" cy="224.5" r="3" fill="#2563eb"><title>Vic 20 (1981)</title></circle>
+<circle cx="441.3" cy="207.7" r="3" fill="#2563eb"><title>Commodore 64 (1982)</title></circle>
+<circle cx="505.9" cy="191.1" r="3" fill="#2563eb"><title>MIT XT-8 (1986)</title></circle>
+<circle cx="538.2" cy="186.4" r="3" fill="#2563eb"><title>CompuAdd 386-16 (1988)</title></circle>
+<circle cx="538.2" cy="181.9" r="3" fill="#2563eb"><title>PC Brand 386-25 (1988)</title></circle>
+<circle cx="570.5" cy="167.3" r="3" fill="#2563eb"><title>Amiga 2500/30 (1990)</title></circle>
+<circle cx="570.5" cy="166.7" r="3" fill="#2563eb"><title>Dell 320LX (1990)</title></circle>
+<circle cx="586.6" cy="156.5" r="3" fill="#2563eb"><title>Gateway-486DX2/66 (1991)</title></circle>
+<circle cx="602.8" cy="153.7" r="3" fill="#2563eb"><title>AST Bravo (1992)</title></circle>
+<circle cx="618.9" cy="148.1" r="3" fill="#2563eb"><title>Acer Power (1993)</title></circle>
+<circle cx="635.0" cy="143.2" r="3" fill="#2563eb"><title>Vesa (1994)</title></circle>
+<circle cx="635.0" cy="142.4" r="3" fill="#2563eb"><title>AT&amp;T System 3260 (1994)</title></circle>
+<circle cx="635.0" cy="139.9" r="3" fill="#2563eb"><title>AT&amp;T Globalyst 600 (1994)</title></circle>
+<circle cx="635.0" cy="131.7" r="3" fill="#2563eb"><title>PowerMac 7100/66 (1994)</title></circle>
+<circle cx="651.2" cy="127.0" r="3" fill="#2563eb"><title>PowerMac 8500/120 (1995)</title></circle>
+<circle cx="667.3" cy="126.2" r="3" fill="#2563eb"><title>Gateway P5-75 (1996)</title></circle>
+<circle cx="667.3" cy="115.3" r="3" fill="#2563eb"><title>Power Tower 180e (1996)</title></circle>
+<circle cx="683.5" cy="110.6" r="3" fill="#2563eb"><title>Gateway G6-200 (1997)</title></circle>
+<circle cx="722.5" cy="94.6" r="3" fill="#2563eb"><title>Apple iBook ($1,600, 500 MIPS, Moravec Dec 1999)</title></circle>
+<rect x="549.3" y="92.7" width="10" height="10" fill="none" stroke="#dc2626" stroke-width="2"><title>M78a: $1 million buys a million PDP-10s</title></rect>
+<text x="562.3" y="101.7" font-size="10" text-anchor="start">M78a</text>
+<rect class="ax" x="78" y="40" width="662" height="330" fill="none"/>
+<line x1="78.0" x2="100.0" y1="404" y2="404" stroke="#2563eb" stroke-width="2" stroke-dasharray=""/>
+<text x="106.0" y="408">best to date (Moravec&#x27;s 1998 table, his 1999 iBook)</text>
+<rect x="415.0" y="399" width="10" height="10" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text x="437.0" y="408">forecast M78a (by 1989)</text>
+</svg>

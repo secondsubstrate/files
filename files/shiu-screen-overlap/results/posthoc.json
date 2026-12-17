@@ -1,0 +1,86 @@
+{
+ "note": "post hoc, descriptive; P1 of Q-032 is signed (inhibitory direct connections negative)",
+ "spearman_direct_links_absP1": 0.9718267992718133,
+ "spearman_direct_links_P1_signed": -0.4037664860062848,
+ "top11_by_O_frac_5": [
+  {
+   "type": "pleco",
+   "label": 0,
+   "O_frac_5": 0.9688,
+   "direct_links": 3,
+   "P1_sign": "-"
+  },
+  {
+   "type": "buddy",
+   "label": 0,
+   "O_frac_5": 0.961,
+   "direct_links": 886,
+   "P1_sign": "-"
+  },
+  {
+   "type": "nori",
+   "label": 0,
+   "O_frac_5": 0.9556,
+   "direct_links": 119,
+   "P1_sign": "-"
+  },
+  {
+   "type": "roundup",
+   "label": 1,
+   "O_frac_5": 0.8954,
+   "direct_links": 1317,
+   "P1_sign": "+"
+  },
+  {
+   "type": "handup",
+   "label": 0,
+   "O_frac_5": 0.8819,
+   "direct_links": 10,
+   "P1_sign": "-"
+  },
+  {
+   "type": "genie",
+   "label": 0,
+   "O_frac_5": 0.8538,
+   "direct_links": 13,
+   "P1_sign": "-"
+  },
+  {
+   "type": "tundra",
+   "label": 0,
+   "O_frac_5": 0.853,
+   "direct_links": 0,
+   "P1_sign": "0"
+  },
+  {
+   "type": "moor",
+   "label": 0,
+   "O_frac_5": 0.7914,
+   "direct_links": 0,
+   "P1_sign": "0"
+  },
+  {
+   "type": "puddle",
+   "label": 0,
+   "O_frac_5": 0.791,
+   "direct_links": 18,
+   "P1_sign": "+"
+  },
+  {
+   "type": "TH_VUM",
+   "label": 1,
+   "O_frac_5": 0.734,
+   "direct_links": 123,
+   "P1_sign": "+"
+  },
+  {
+   "type": "fluff",
+   "label": 0,
+   "O_frac_5": 0.7037,
+   "direct_links": 2,
+   "P1_sign": "-"
+  }
+ ],
+ "top11_positives": 2,
+ "top11_negatives_with_negative_P1": 6
+}

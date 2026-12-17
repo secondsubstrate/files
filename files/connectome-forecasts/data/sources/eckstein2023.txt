@@ -1,0 +1,6 @@
+URL: https://www.biorxiv.org/content/10.1101/2020.06.12.148775v3.full
+Retrieved: 2026-12-07 (read through the Keenable fetcher (the site refuses direct download); passage as returned; version 3, 'this version posted May 10, 2023' (versions: 13 June 2020, 2 September 2020, 10 May 2023 per api.biorxiv.org). Version 1 does not contain the sentence (checked through the same fetcher); version 2 could not be read.)
+---
+Section 4.1 Electron micrograph data sets
+
+The FAFB data sets, at the time of writing, is a sparsely reconstructed data set where there are some systematic gaps in the data. It is expected to be a dense connectome within the year. However, at present, it would be inaccurate to, say, sum the number of synapses for each transmitter prediction in each neuropil in FAFB because some neurons/neuronal arbor in each region are still missing.

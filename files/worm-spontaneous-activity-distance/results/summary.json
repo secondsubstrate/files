@@ -1,0 +1,211 @@
+{
+ "kernels_of_main_rows": "authors_code",
+ "gate_passed": {
+  "authors_code/mean": true,
+  "authors_code/as_written": true,
+  "authors_code/recording_171720_only": false,
+  "authors_code/recording_140320_only": false,
+  "package/mean": false,
+  "package/as_written": false,
+  "package/recording_171720_only": false,
+  "package/recording_140320_only": false
+ },
+ "bootstrap_resamples": 10000,
+ "seed": 20261208,
+ "gate_rule": "amended 2026-12-08: any listed configuration within 0.05 on synapse counts and kernels all driven",
+ "gate_passed_any": true,
+ "fold_sensitivity_posthoc": {
+  "r_dist_spline_cv_frame_A": {
+   "median": 0.2227868547522886,
+   "p2.5": 0.1992267595240062,
+   "p97.5": 0.23471474926856484,
+   "min": 0.18924298184870986,
+   "max": 0.2389979004234743
+  },
+  "r_dist_spline_cv_frame_K": {
+   "median": 0.122113310962741,
+   "p2.5": 0.04226061329080177,
+   "p97.5": 0.17936600850953455,
+   "min": -0.0634147051339913,
+   "max": 0.1992473254304037
+  },
+  "delta_r_atlas_minus_dist_frame_K": {
+   "median": 0.0836206323201448,
+   "p2.5": 0.026367934773351268,
+   "p97.5": 0.16347332999208414,
+   "min": 0.006486617852482113,
+   "max": 0.26914864841687713
+  }
+ },
+ "frame_A": {
+  "pairs": 2418,
+  "neurons": 79
+ },
+ "frame_K": {
+  "pairs": 205,
+  "neurons": 66
+ },
+ "top6_in_sample": [
+  "IL1DR",
+  "M1",
+  "SMDDL",
+  "SMDDR",
+  "RMDL",
+  "VB2"
+ ],
+ "top6_cv_by_fold": [
+  [
+   "IL1DR",
+   "M1",
+   "RMDDL",
+   "AVJL",
+   "RMDL",
+   "SMDDL"
+  ],
+  [
+   "SMDDR",
+   "SABD",
+   "RMDL",
+   "SMDDL",
+   "VB2",
+   "M1"
+  ],
+  [
+   "AVDR",
+   "SMDDR",
+   "SMDDL",
+   "IL1DR",
+   "RIAR",
+   "VB2"
+  ],
+  [
+   "OLLR",
+   "IL1DR",
+   "URYDL",
+   "M1",
+   "SMDDL",
+   "SMDDR"
+  ],
+  [
+   "OLLR",
+   "SMDDL",
+   "IL1DR",
+   "RIVR",
+   "IL1VL",
+   "RMDL"
+  ]
+ ],
+ "top6_in_sample_S_as_written": [
+  "RIVR",
+  "SMDDL",
+  "M1",
+  "SMDDR",
+  "RMDL",
+  "VB2"
+ ],
+ "verdict_primary_atlas_all_driven": "not distinguishable on these data",
+ "verdict_second_reading_atlas_top6_cv": "not distinguishable on these data",
+ "verdict_S_as_written_atlas_all_driven": "not distinguishable on these data",
+ "verdict_S_as_written_atlas_top6_cv": "not distinguishable on these data",
+ "primary": {
+  "all": {
+   "frame": "K",
+   "atlas_predictor": "atlas_all",
+   "subset": "all",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.15878309954478786,
+   "lo": -0.09564039776968747,
+   "hi": 0.3930895134666184,
+   "n_pairs": 205,
+   "n_neurons": 66,
+   "n_valid_resamples": 10000
+  },
+  "near": {
+   "frame": "K",
+   "atlas_predictor": "atlas_all",
+   "subset": "near",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.4366035772008847,
+   "lo": -0.037892355148237036,
+   "hi": 0.907926808566245,
+   "n_pairs": 71,
+   "n_neurons": 54,
+   "n_valid_resamples": 10000
+  },
+  "middle": {
+   "frame": "K",
+   "atlas_predictor": "atlas_all",
+   "subset": "middle",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.5102356064017106,
+   "lo": -0.08788584251842439,
+   "hi": 0.9952654814534253,
+   "n_pairs": 52,
+   "n_neurons": 44,
+   "n_valid_resamples": 10000
+  },
+  "far": {
+   "frame": "K",
+   "atlas_predictor": "atlas_all",
+   "subset": "far",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.0258453705027563,
+   "lo": -0.37327182095168976,
+   "hi": 0.39410126417670027,
+   "n_pairs": 82,
+   "n_neurons": 50,
+   "n_valid_resamples": 10000
+  }
+ },
+ "second_reading": {
+  "all": {
+   "frame": "K",
+   "atlas_predictor": "atlas_top6_cv",
+   "subset": "all",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.4280095674280094,
+   "lo": -0.2128230232572166,
+   "hi": 0.9303677768059613,
+   "n_pairs": 42,
+   "n_neurons": 33,
+   "n_valid_resamples": 9999
+  },
+  "near": {
+   "frame": "K",
+   "atlas_predictor": "atlas_top6_cv",
+   "subset": "near",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 1.0573643851867733,
+   "lo": -0.2630494102721193,
+   "hi": 1.9996154863969688,
+   "n_pairs": 14,
+   "n_neurons": 20,
+   "n_valid_resamples": 9799
+  },
+  "middle": {
+   "frame": "K",
+   "atlas_predictor": "atlas_top6_cv",
+   "subset": "middle",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": 0.49561208957003616,
+   "lo": -0.6792167856336305,
+   "hi": 1.396566753334408,
+   "n_pairs": 15,
+   "n_neurons": 19,
+   "n_valid_resamples": 9812
+  },
+  "far": {
+   "frame": "K",
+   "atlas_predictor": "atlas_top6_cv",
+   "subset": "far",
+   "statistic": "delta_r_atlas_minus_dist",
+   "value": -0.15833233365885235,
+   "lo": -1.1914318237122257,
+   "hi": 1.2155754201316467,
+   "n_pairs": 13,
+   "n_neurons": 18,
+   "n_valid_resamples": 9717
+  }
+ },
+ "verdict_package_kernels_atlas_all_driven": "not distinguishable on these data"
+}

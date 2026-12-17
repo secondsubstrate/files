@@ -1,0 +1,104 @@
+Mon Dec  7 00:00:32 +03 2026
+fly_g15 bigram/unigram {'val_perplexity': 85.40606253016847, 'perplexity': 82.24588354494536, 'discount': 0.7, 'unigram_val': 196.21309455121104, 'unigram_test': 180.80925867771833}
+fly_g15 lm all3000 {'loss': 4.48966, 'perplexity': 89.09088, 'accuracy': 0.17851, 'val_loss': 4.53502, 'wd': 0.001, 'val_perplexity': 93.22537, 'k_pca': 300} 159 s
+fly_g15 lm DN {'loss': 5.04723, 'perplexity': 155.59032, 'accuracy': 0.11855, 'val_loss': 5.11737, 'wd': 0.001, 'val_perplexity': 166.89659, 'k_pca': 300} 208 s
+fly_g15 lm MN {'loss': 5.05279, 'perplexity': 156.45862, 'accuracy': 0.11852, 'val_loss': 5.11979, 'wd': 0.001, 'val_perplexity': 167.29977, 'k_pca': 300} 269 s
+fly_g15 lm AN {'loss': 5.03789, 'perplexity': 154.14493, 'accuracy': 0.11915, 'val_loss': 5.11197, 'wd': 0.001, 'val_perplexity': 165.99736, 'k_pca': 300} 332 s
+fly_g15 lm union {'loss': 4.40083, 'perplexity': 81.51821, 'accuracy': 0.18779, 'val_loss': 4.45222, 'wd': 0.001, 'val_perplexity': 85.81753, 'k_pca': 500} 608 s
+fly_g15 beyond bigram {'loss': 5.01312, 'perplexity': 150.37341, 'accuracy': 0.15118, 'val_perplexity': 162.5294, 'wd': 0.001} {'loss': 4.47832, 'perplexity': 88.08691, 'accuracy': 0.18251, 'val_perplexity': 92.38532, 'wd': 0.001}
+fly_g15 recall lag 0 {'accuracy': 0.99418, 'perplexity': 1.0977}
+fly_g15 recall lag 1 {'accuracy': 0.71859, 'perplexity': 3.083}
+fly_g15 recall lag 2 {'accuracy': 0.47509, 'perplexity': 8.8242}
+fly_g15 recall lag 3 {'accuracy': 0.36442, 'perplexity': 17.4557}
+fly_g15 recall lag 4 {'accuracy': 0.30164, 'perplexity': 28.0463}
+fly_g15 recall lag 5 {'accuracy': 0.24489, 'perplexity': 44.0952}
+fly_g15 recall lag 6 {'accuracy': 0.20477, 'perplexity': 64.0309}
+fly_g15 recall lag 7 {'accuracy': 0.18972, 'perplexity': 80.5455}
+fly_g15 recall lag 8 {'accuracy': 0.17636, 'perplexity': 96.2556}
+fly_g15 sentence position {'accuracy': 0.81005, 'perplexity': 1.7836}
+fly_g15 nav all3000 {'h': {'accuracy': 0.2545, 'perplexity': 4.0552}, 'x': {'accuracy': 0.1241, 'perplexity': 8.7303}, 'y': {'accuracy': 0.13025, 'perplexity': 8.6533}}
+fly_g15 nav DN {'h': {'accuracy': 0.2501, 'perplexity': 4.0134}, 'x': {'accuracy': 0.1216, 'perplexity': 8.1963}, 'y': {'accuracy': 0.12345, 'perplexity': 8.1595}}
+fly_g15 roi:ME {'lm_perplexity': 168.0384, 'lm_accuracy': 0.12688, 'recall3_accuracy': 0.51206, 'position_accuracy': 0.73327, 'nav_heading_accuracy': 0.24785, 'nav_x_accuracy': 0.11985, 'active_frac': 0.12658, 'state_sd': 0.05276} 1066 s
+fly_g15 roi:LO {'lm_perplexity': 181.1581, 'lm_accuracy': 0.12287, 'recall3_accuracy': 0.53452, 'position_accuracy': 0.71167, 'nav_heading_accuracy': 0.24745, 'nav_x_accuracy': 0.115, 'active_frac': 0.02112, 'state_sd': 0.01972} 1072 s
+fly_g15 roi:LOP {'lm_perplexity': 182.5435, 'lm_accuracy': 0.12275, 'recall3_accuracy': 0.37518, 'position_accuracy': 0.67275, 'nav_heading_accuracy': 0.2526, 'nav_x_accuracy': 0.11705, 'active_frac': 0.06601, 'state_sd': 0.02869} 1078 s
+fly_g15 roi:LegNp(T3) {'lm_perplexity': 131.8268, 'lm_accuracy': 0.1425, 'recall3_accuracy': 0.46245, 'position_accuracy': 0.78492, 'nav_heading_accuracy': 0.25055, 'nav_x_accuracy': 0.12275, 'active_frac': 0.19569, 'state_sd': 0.11734} 1084 s
+fly_g15 roi:GNG {'lm_perplexity': 123.5018, 'lm_accuracy': 0.14903, 'recall3_accuracy': 0.42796, 'position_accuracy': 0.77728, 'nav_heading_accuracy': 0.2499, 'nav_x_accuracy': 0.12215, 'active_frac': 0.30893, 'state_sd': 0.13807} 1091 s
+fly_g15 roi:LegNp(T2) {'lm_perplexity': 130.025, 'lm_accuracy': 0.14158, 'recall3_accuracy': 0.45255, 'position_accuracy': 0.78295, 'nav_heading_accuracy': 0.2494, 'nav_x_accuracy': 0.125, 'active_frac': 0.22407, 'state_sd': 0.10688} 1098 s
+fly_g15 roi:SLP {'lm_perplexity': 180.8486, 'lm_accuracy': 0.12197, 'recall3_accuracy': 0.54097, 'position_accuracy': 0.7298, 'nav_heading_accuracy': 0.25565, 'nav_x_accuracy': 0.1184, 'active_frac': 0.12813, 'state_sd': 0.0407} 1104 s
+fly_g15 roi:LegNp(T1) {'lm_perplexity': 136.302, 'lm_accuracy': 0.1437, 'recall3_accuracy': 0.49605, 'position_accuracy': 0.76987, 'nav_heading_accuracy': 0.2494, 'nav_x_accuracy': 0.12275, 'active_frac': 0.16797, 'state_sd': 0.11829} 1111 s
+fly_g15 roi:AVLP {'lm_perplexity': 179.6496, 'lm_accuracy': 0.12197, 'recall3_accuracy': 0.51636, 'position_accuracy': 0.69117, 'nav_heading_accuracy': 0.25505, 'nav_x_accuracy': 0.12565, 'active_frac': 0.02309, 'state_sd': 0.01517} 1117 s
+fly_g15 roi:AL {'lm_perplexity': 114.3894, 'lm_accuracy': 0.15956, 'recall3_accuracy': 0.27992, 'position_accuracy': 0.75805, 'nav_heading_accuracy': 0.2508, 'nav_x_accuracy': 0.124, 'active_frac': 0.68644, 'state_sd': 0.18792} 1124 s
+fly_g15 roi:SMP {'lm_perplexity': 181.9775, 'lm_accuracy': 0.12232, 'recall3_accuracy': 0.47481, 'position_accuracy': 0.7079, 'nav_heading_accuracy': 0.24965, 'nav_x_accuracy': 0.1158, 'active_frac': 0.02843, 'state_sd': 0.0216} 1129 s
+fly_g15 roi:ANm {'lm_perplexity': 126.1798, 'lm_accuracy': 0.14755, 'recall3_accuracy': 0.4526, 'position_accuracy': 0.76498, 'nav_heading_accuracy': 0.2552, 'nav_x_accuracy': 0.12815, 'active_frac': 0.36298, 'state_sd': 0.12634} 1136 s
+fly_g15 roi:PVLP {'lm_perplexity': 182.293, 'lm_accuracy': 0.1229, 'recall3_accuracy': 0.43761, 'position_accuracy': 0.69635, 'nav_heading_accuracy': 0.2505, 'nav_x_accuracy': 0.11265, 'active_frac': 0.00667, 'state_sd': 0.01009} 1142 s
+fly_g15 roi:PLP {'lm_perplexity': 181.1522, 'lm_accuracy': 0.1226, 'recall3_accuracy': 0.4663, 'position_accuracy': 0.69432, 'nav_heading_accuracy': 0.25155, 'nav_x_accuracy': 0.1239, 'active_frac': 0.05165, 'state_sd': 0.03428} 1147 s
+fly_g15 roi:FB {'lm_perplexity': 183.6525, 'lm_accuracy': 0.12297, 'recall3_accuracy': 0.17876, 'position_accuracy': 0.63757, 'nav_heading_accuracy': 0.2472, 'nav_x_accuracy': 0.1228, 'active_frac': 0.0, 'state_sd': 0.00363} 1152 s
+fly_g15 roi:WTct(UTct-T2) {'lm_perplexity': 150.9858, 'lm_accuracy': 0.13155, 'recall3_accuracy': 0.51849, 'position_accuracy': 0.75028, 'nav_heading_accuracy': 0.2526, 'nav_x_accuracy': 0.1231, 'active_frac': 0.11717, 'state_sd': 0.06298} 1159 s
+fly_g15 roi:gL {'lm_perplexity': 181.2229, 'lm_accuracy': 0.12245, 'recall3_accuracy': 0.57319, 'position_accuracy': 0.71592, 'nav_heading_accuracy': 0.2473, 'nav_x_accuracy': 0.12345, 'active_frac': 0.74426, 'state_sd': 0.04194} 1165 s
+fly_g15 roi:LA {'lm_perplexity': 115.2879, 'lm_accuracy': 0.15728, 'recall3_accuracy': 0.2511, 'position_accuracy': 0.72613, 'nav_heading_accuracy': 0.24545, 'nav_x_accuracy': 0.11745, 'active_frac': 0.41492, 'state_sd': 0.18425} 1172 s
+fly_g15 roi:LH {'lm_perplexity': 176.9548, 'lm_accuracy': 0.1201, 'recall3_accuracy': 0.56869, 'position_accuracy': 0.74785, 'nav_heading_accuracy': 0.24895, 'nav_x_accuracy': 0.1262, 'active_frac': 0.57413, 'state_sd': 0.05843} 1178 s
+fly_g15 roi:aL {'lm_perplexity': 181.0735, 'lm_accuracy': 0.12142, 'recall3_accuracy': 0.60549, 'position_accuracy': 0.70307, 'nav_heading_accuracy': 0.2495, 'nav_x_accuracy': 0.12235, 'active_frac': 0.91339, 'state_sd': 0.03043} 1184 s
+fly_g15 roi:SAD {'lm_perplexity': 122.4175, 'lm_accuracy': 0.14828, 'recall3_accuracy': 0.38393, 'position_accuracy': 0.76328, 'nav_heading_accuracy': 0.25335, 'nav_x_accuracy': 0.1223, 'active_frac': 0.16378, 'state_sd': 0.09285} 1191 s
+fly_g15 roi:Ov {'lm_perplexity': 114.3481, 'lm_accuracy': 0.15691, 'recall3_accuracy': 0.27672, 'position_accuracy': 0.73312, 'nav_heading_accuracy': 0.25205, 'nav_x_accuracy': 0.12775, 'active_frac': 0.67416, 'state_sd': 0.23735} 1197 s
+fly_g15 roi:AOTU {'lm_perplexity': 181.7766, 'lm_accuracy': 0.12222, 'recall3_accuracy': 0.51396, 'position_accuracy': 0.6921, 'nav_heading_accuracy': 0.2466, 'nav_x_accuracy': 0.12215, 'active_frac': 0.01332, 'state_sd': 0.01375} 1203 s
+fly_g15 roi:SPS {'lm_perplexity': 179.976, 'lm_accuracy': 0.12317, 'recall3_accuracy': 0.51448, 'position_accuracy': 0.71543, 'nav_heading_accuracy': 0.2467, 'nav_x_accuracy': 0.12955, 'active_frac': 0.00117, 'state_sd': 0.00664} 1209 s
+fly_g15 roi:LAL {'lm_perplexity': 182.0095, 'lm_accuracy': 0.12272, 'recall3_accuracy': 0.44922, 'position_accuracy': 0.69367, 'nav_heading_accuracy': 0.2534, 'nav_x_accuracy': 0.1245, 'active_frac': 0.01915, 'state_sd': 0.01362} 1214 s
+fly_g15 roi:WED {'lm_perplexity': 174.2192, 'lm_accuracy': 0.11857, 'recall3_accuracy': 0.59923, 'position_accuracy': 0.75655, 'nav_heading_accuracy': 0.2522, 'nav_x_accuracy': 0.12595, 'active_frac': 0.07406, 'state_sd': 0.03125} 1221 s
+fly_g15 roi:SIP {'lm_perplexity': 180.532, 'lm_accuracy': 0.12262, 'recall3_accuracy': 0.48539, 'position_accuracy': 0.70358, 'nav_heading_accuracy': 0.2479, 'nav_x_accuracy': 0.119, 'active_frac': 0.0461, 'state_sd': 0.02591} 1226 s
+fly_g15 roi:ICL {'lm_perplexity': 181.0446, 'lm_accuracy': 0.12277, 'recall3_accuracy': 0.41622, 'position_accuracy': 0.68212, 'nav_heading_accuracy': 0.249, 'nav_x_accuracy': 0.1213, 'active_frac': 0.0, 'state_sd': 0.00861} 1232 s
+fly_g15 roi:HTct(UTct-T3) {'lm_perplexity': 147.1627, 'lm_accuracy': 0.13063, 'recall3_accuracy': 0.5036, 'position_accuracy': 0.75713, 'nav_heading_accuracy': 0.24935, 'nav_x_accuracy': 0.123, 'active_frac': 0.06834, 'state_sd': 0.05248} 1239 s
+fly_g15 roi:IntTct {'lm_perplexity': 149.8053, 'lm_accuracy': 0.13233, 'recall3_accuracy': 0.4943, 'position_accuracy': 0.74467, 'nav_heading_accuracy': 0.24695, 'nav_x_accuracy': 0.12375, 'active_frac': 0.06107, 'state_sd': 0.06718} 1245 s
+fly_g15 roi:b'L {'lm_perplexity': 181.4052, 'lm_accuracy': 0.12132, 'recall3_accuracy': 0.58983, 'position_accuracy': 0.70882, 'nav_heading_accuracy': 0.253, 'nav_x_accuracy': 0.12345, 'active_frac': 0.71675, 'state_sd': 0.02625} 1251 s
+fly_g15 roi:CRE {'lm_perplexity': 181.9225, 'lm_accuracy': 0.12332, 'recall3_accuracy': 0.37773, 'position_accuracy': 0.67967, 'nav_heading_accuracy': 0.25345, 'nav_x_accuracy': 0.11955, 'active_frac': 0.01333, 'state_sd': 0.01452} 1256 s
+fly_g15 roi:VES {'lm_perplexity': 179.0245, 'lm_accuracy': 0.12172, 'recall3_accuracy': 0.46503, 'position_accuracy': 0.706, 'nav_heading_accuracy': 0.25095, 'nav_x_accuracy': 0.1204, 'active_frac': 0.01508, 'state_sd': 0.00929} 1262 s
+fly_g15 roi:LTct {'lm_perplexity': 168.9279, 'lm_accuracy': 0.12487, 'recall3_accuracy': 0.53004, 'position_accuracy': 0.73002, 'nav_heading_accuracy': 0.2511, 'nav_x_accuracy': 0.12545, 'active_frac': 0.01798, 'state_sd': 0.02854} 1269 s
+fly_g15 roi:IPS {'lm_perplexity': 176.4018, 'lm_accuracy': 0.11815, 'recall3_accuracy': 0.57985, 'position_accuracy': 0.75845, 'nav_heading_accuracy': 0.2508, 'nav_x_accuracy': 0.1289, 'active_frac': 0.00395, 'state_sd': 0.00893} 1275 s
+fly_g15 roi:IB {'lm_perplexity': 182.3412, 'lm_accuracy': 0.12325, 'recall3_accuracy': 0.35969, 'position_accuracy': 0.6669, 'nav_heading_accuracy': 0.24395, 'nav_x_accuracy': 0.12485, 'active_frac': 0.00666, 'state_sd': 0.00913} 1280 s
+fly_g15 roi:bL {'lm_perplexity': 181.7557, 'lm_accuracy': 0.12242, 'recall3_accuracy': 0.55438, 'position_accuracy': 0.7005, 'nav_heading_accuracy': 0.24925, 'nav_x_accuracy': 0.1244, 'active_frac': 0.8535, 'state_sd': 0.11702} 1286 s
+fly_g15 roi:EB {'lm_perplexity': 184.1564, 'lm_accuracy': 0.12322, 'recall3_accuracy': 0.17055, 'position_accuracy': 0.63152, 'nav_heading_accuracy': 0.2469, 'nav_x_accuracy': 0.123, 'active_frac': 0.0, 'state_sd': 0.00125} 1291 s
+fly_g15 roi:PRW {'lm_perplexity': 155.7331, 'lm_accuracy': 0.12965, 'recall3_accuracy': 0.5855, 'position_accuracy': 0.78038, 'nav_heading_accuracy': 0.24895, 'nav_x_accuracy': 0.12025, 'active_frac': 0.24304, 'state_sd': 0.07438} 1298 s
+fly_g15 roi:SCL {'lm_perplexity': 179.4339, 'lm_accuracy': 0.12182, 'recall3_accuracy': 0.45575, 'position_accuracy': 0.7248, 'nav_heading_accuracy': 0.24725, 'nav_x_accuracy': 0.1228, 'active_frac': 0.13888, 'state_sd': 0.0706} 1304 s
+fly_g15 roi:NO {'lm_perplexity': 184.9125, 'lm_accuracy': 0.12322, 'recall3_accuracy': 0.12137, 'position_accuracy': 0.6222, 'nav_heading_accuracy': 0.2487, 'nav_x_accuracy': 0.1252, 'active_frac': 0.0, 'state_sd': 0.00073} 1309 s
+fly_g15 roi:mVAC(T2) {'lm_perplexity': 123.3731, 'lm_accuracy': 0.14833, 'recall3_accuracy': 0.38791, 'position_accuracy': 0.76603, 'nav_heading_accuracy': 0.25, 'nav_x_accuracy': 0.1223, 'active_frac': 0.23744, 'state_sd': 0.09884} 1315 s
+fly_g15 rand150:0 {'lm_perplexity': 163.0866, 'lm_accuracy': 0.12848, 'recall3_accuracy': 0.48479, 'position_accuracy': 0.78017, 'nav_heading_accuracy': 0.25335, 'nav_x_accuracy': 0.12365, 'active_frac': 0.15051, 'state_sd': 0.08904} 1322 s
+fly_g15 rand150:1 {'lm_perplexity': 167.2939, 'lm_accuracy': 0.12638, 'recall3_accuracy': 0.48294, 'position_accuracy': 0.69635, 'nav_heading_accuracy': 0.25025, 'nav_x_accuracy': 0.1197, 'active_frac': 0.13082, 'state_sd': 0.0527} 1329 s
+fly_g15 rand150:2 {'lm_perplexity': 167.7038, 'lm_accuracy': 0.12395, 'recall3_accuracy': 0.49792, 'position_accuracy': 0.7528, 'nav_heading_accuracy': 0.2511, 'nav_x_accuracy': 0.1246, 'active_frac': 0.14483, 'state_sd': 0.053} 1338 s
+fly_g15 rand150:3 {'lm_perplexity': 161.161, 'lm_accuracy': 0.12745, 'recall3_accuracy': 0.49059, 'position_accuracy': 0.74582, 'nav_heading_accuracy': 0.24845, 'nav_x_accuracy': 0.123, 'active_frac': 0.13534, 'state_sd': 0.08187} 1347 s
+fly_g15 rand150:4 {'lm_perplexity': 168.4412, 'lm_accuracy': 0.12247, 'recall3_accuracy': 0.47058, 'position_accuracy': 0.71605, 'nav_heading_accuracy': 0.24845, 'nav_x_accuracy': 0.1219, 'active_frac': 0.09706, 'state_sd': 0.07515} 1354 s
+fly_g15 rand150:5 {'lm_perplexity': 165.1897, 'lm_accuracy': 0.12392, 'recall3_accuracy': 0.49252, 'position_accuracy': 0.731, 'nav_heading_accuracy': 0.2469, 'nav_x_accuracy': 0.12425, 'active_frac': 0.15633, 'state_sd': 0.0888} 1361 s
+fly_g15 rand150:6 {'lm_perplexity': 158.5669, 'lm_accuracy': 0.12573, 'recall3_accuracy': 0.46696, 'position_accuracy': 0.7102, 'nav_heading_accuracy': 0.24675, 'nav_x_accuracy': 0.1254, 'active_frac': 0.13539, 'state_sd': 0.0647} 1368 s
+fly_g15 rand150:7 {'lm_perplexity': 157.9092, 'lm_accuracy': 0.1272, 'recall3_accuracy': 0.48364, 'position_accuracy': 0.76842, 'nav_heading_accuracy': 0.24985, 'nav_x_accuracy': 0.1218, 'active_frac': 0.13637, 'state_sd': 0.08423} 1374 s
+fly_g15 rand150:8 {'lm_perplexity': 165.5321, 'lm_accuracy': 0.12845, 'recall3_accuracy': 0.48452, 'position_accuracy': 0.73228, 'nav_heading_accuracy': 0.2527, 'nav_x_accuracy': 0.1257, 'active_frac': 0.132, 'state_sd': 0.09127} 1381 s
+fly_g15 rand150:9 {'lm_perplexity': 162.5952, 'lm_accuracy': 0.1268, 'recall3_accuracy': 0.51001, 'position_accuracy': 0.7408, 'nav_heading_accuracy': 0.2463, 'nav_x_accuracy': 0.12315, 'active_frac': 0.11584, 'state_sd': 0.06436} 1388 s
+fly_g15 rand150:10 {'lm_perplexity': 162.4005, 'lm_accuracy': 0.12573, 'recall3_accuracy': 0.48529, 'position_accuracy': 0.7021, 'nav_heading_accuracy': 0.249, 'nav_x_accuracy': 0.122, 'active_frac': 0.10028, 'state_sd': 0.05123} 1394 s
+fly_g15 rand150:11 {'lm_perplexity': 155.6705, 'lm_accuracy': 0.12888, 'recall3_accuracy': 0.49655, 'position_accuracy': 0.7429, 'nav_heading_accuracy': 0.25205, 'nav_x_accuracy': 0.1251, 'active_frac': 0.09351, 'state_sd': 0.06451} 1401 s
+fly_g15 rand150:12 {'lm_perplexity': 160.8873, 'lm_accuracy': 0.12855, 'recall3_accuracy': 0.47644, 'position_accuracy': 0.75103, 'nav_heading_accuracy': 0.24865, 'nav_x_accuracy': 0.12095, 'active_frac': 0.13737, 'state_sd': 0.093} 1408 s
+fly_g15 rand150:13 {'lm_perplexity': 157.3024, 'lm_accuracy': 0.13135, 'recall3_accuracy': 0.48677, 'position_accuracy': 0.75697, 'nav_heading_accuracy': 0.25295, 'nav_x_accuracy': 0.124, 'active_frac': 0.14329, 'state_sd': 0.06588} 1415 s
+fly_g15 rand150:14 {'lm_perplexity': 160.9582, 'lm_accuracy': 0.12703, 'recall3_accuracy': 0.45772, 'position_accuracy': 0.7468, 'nav_heading_accuracy': 0.2522, 'nav_x_accuracy': 0.12445, 'active_frac': 0.17166, 'state_sd': 0.07013} 1421 s
+fly_g15 rand150:15 {'lm_perplexity': 159.6553, 'lm_accuracy': 0.12467, 'recall3_accuracy': 0.48026, 'position_accuracy': 0.75558, 'nav_heading_accuracy': 0.2518, 'nav_x_accuracy': 0.12345, 'active_frac': 0.14436, 'state_sd': 0.10599} 1428 s
+fly_g15 rand150:16 {'lm_perplexity': 166.4267, 'lm_accuracy': 0.12422, 'recall3_accuracy': 0.46913, 'position_accuracy': 0.74215, 'nav_heading_accuracy': 0.253, 'nav_x_accuracy': 0.1183, 'active_frac': 0.11046, 'state_sd': 0.06214} 1434 s
+fly_g15 rand150:17 {'lm_perplexity': 156.0894, 'lm_accuracy': 0.12815, 'recall3_accuracy': 0.48229, 'position_accuracy': 0.746, 'nav_heading_accuracy': 0.24525, 'nav_x_accuracy': 0.121, 'active_frac': 0.16456, 'state_sd': 0.09346} 1441 s
+fly_g15 rand150:18 {'lm_perplexity': 159.9589, 'lm_accuracy': 0.1303, 'recall3_accuracy': 0.49405, 'position_accuracy': 0.7333, 'nav_heading_accuracy': 0.24555, 'nav_x_accuracy': 0.12015, 'active_frac': 0.16739, 'state_sd': 0.08885} 1448 s
+fly_g15 rand150:19 {'lm_perplexity': 171.1362, 'lm_accuracy': 0.11922, 'recall3_accuracy': 0.46608, 'position_accuracy': 0.70762, 'nav_heading_accuracy': 0.2475, 'nav_x_accuracy': 0.1188, 'active_frac': 0.13554, 'state_sd': 0.05794} 1454 s
+fly_g15 curve 0.05 162.998 171.6625
+fly_g15 curve 0.15 128.9497 116.8783
+fly_g15 curve 0.4 103.6204 95.5919
+fly_g15 curve 1.0 89.091 82.2459
+saved fly_g15 25.0 min
+config_g15 bigram/unigram {'val_perplexity': 85.40606253016847, 'perplexity': 82.24588354494536, 'discount': 0.7, 'unigram_val': 196.21309455121104, 'unigram_test': 180.80925867771833}
+config_g15 lm all3000 {'loss': 4.47492, 'perplexity': 87.78743, 'accuracy': 0.17729, 'val_loss': 4.52263, 'wd': 0.001, 'val_perplexity': 92.07764, 'k_pca': 300} 85 s
+config_g15 lm DN {'loss': 5.03904, 'perplexity': 154.32159, 'accuracy': 0.11692, 'val_loss': 5.10562, 'wd': 0.001, 'val_perplexity': 164.9459, 'k_pca': 300} 113 s
+config_g15 lm MN {'loss': 5.03802, 'perplexity': 154.16515, 'accuracy': 0.11707, 'val_loss': 5.11265, 'wd': 0.001, 'val_perplexity': 166.10963, 'k_pca': 300} 132 s
+config_g15 lm AN {'loss': 5.03702, 'perplexity': 154.01107, 'accuracy': 0.11562, 'val_loss': 5.10743, 'wd': 0.001, 'val_perplexity': 165.24513, 'k_pca': 300} 154 s
+config_g15 lm union {'loss': 4.40342, 'perplexity': 81.73014, 'accuracy': 0.18464, 'val_loss': 4.44779, 'wd': 0.001, 'val_perplexity': 85.43752, 'k_pca': 500} 231 s
+config_g15 beyond bigram {'loss': 5.01312, 'perplexity': 150.37341, 'accuracy': 0.15118, 'val_perplexity': 162.5294, 'wd': 0.001} {'loss': 4.46521, 'perplexity': 86.93936, 'accuracy': 0.18046, 'val_perplexity': 90.93433, 'wd': 0.001}
+config_g15 recall lag 0 {'accuracy': 0.99488, 'perplexity': 1.0934}
+config_g15 recall lag 1 {'accuracy': 0.72545, 'perplexity': 2.8903}
+config_g15 recall lag 2 {'accuracy': 0.54394, 'perplexity': 6.9021}
+config_g15 recall lag 3 {'accuracy': 0.32137, 'perplexity': 20.4271}
+config_g15 recall lag 4 {'accuracy': 0.18978, 'perplexity': 51.372}
+config_g15 recall lag 5 {'accuracy': 0.14277, 'perplexity': 94.2158}
+config_g15 recall lag 6 {'accuracy': 0.13203, 'perplexity': 134.057}
+config_g15 recall lag 7 {'accuracy': 0.12715, 'perplexity': 157.3126}
+config_g15 recall lag 8 {'accuracy': 0.12387, 'perplexity': 169.8793}
+config_g15 sentence position {'accuracy': 0.80813, 'perplexity': 1.8376}

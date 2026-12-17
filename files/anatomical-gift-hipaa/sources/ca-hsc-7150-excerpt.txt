@@ -1,0 +1,58 @@
+# California Health and Safety Code, Division 7, Part 1, Chapter 3.5, Uniform Anatomical Gift Act [7150 - 7151.40]
+# Source: https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=7.&title=&part=1.&chapter=3.5.&article=
+# Typographic quotes normalised to straight quotes. leginfo.legislature.ca.gov answers the project machine with HTTP 403 (bot protection); text obtained 2026-12-07 through Keenable (fetch_page_content) from that official page.
+# Excerpt: only the provisions quoted in data/texts.csv, verbatim, in code order. Chapter 3.5 repealed and added by Stats. 2007, Ch. 629, Sec. 2, effective January 1, 2008.
+
+7150. This chapter shall be known, and may be cited, as the Uniform Anatomical Gift Act.
+
+7150.10. (a) As used in this chapter, the following terms have the following meanings:
+(3) "Anatomical gift" means a donation of all or part of a human body to take effect after the donor's death for the purpose of transplantation, therapy, research, or education.
+(4) "Decedent" means a deceased individual whose body or part is or may be the source of an anatomical gift. The term includes a stillborn infant and, subject to restrictions imposed by law other than this chapter, a fetus.
+(7) "Donor" means an individual whose body or part is the subject of an anatomical gift.
+(18) "Part" means an organ, an eye, or tissue of a human being. The term does not include the whole body.
+(19) "Person" means an individual, corporation, business trust, estate, trust, partnership, limited liability company, association, joint venture, public corporation, government or governmental subdivision, agency, or instrumentality, or any other legal or commercial entity.
+(21) "Procurement organization" means an eye bank, organ procurement organization, or tissue bank.
+(25) "Record" means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form.
+(30) "Tissue" means a portion of the human body other than an organ or an eye. The term does not include blood, unless a blood sample is needed for the purpose of research or education.
+(31) "Tissue bank" means a person that is licensed, accredited, or regulated under federal or state law to engage in the recovery, screening, testing, processing, storage, or distribution of tissue.
+
+7150.15. Subject to Section 7150.35, an anatomical gift of a donor's body or part may be made during the life of the donor for the purpose of transplantation, therapy, research, or education in the manner provided in Section 7150.20 by any of the following individuals:
+(a) The donor, if the donor is an adult or if the donor is a minor and is either of the following:
+(b) An agent of the donor, provided that the power of attorney for health care or other record expressly permits the agent to make an anatomical gift.
+
+7150.30. (d) Except as otherwise provided in subdivision (h) of Section 7150.35, in the absence of an express, contrary indication by the individual set forth in the refusal, an individual's unrevoked refusal to make an anatomical gift of the individual's body or part bars all other persons from making an anatomical gift of the individual's body or part.
+
+7150.35. (a) Except as otherwise provided in subdivision (g) and subject to subdivision (f), in the absence of an express, contrary indication by the donor, a person other than the donor is barred from making, amending, or revoking an anatomical gift of a donor's body or part if the donor made an anatomical gift of the donor's body or part under Section 7150.20 or an amendment to an anatomical gift of the donor's body or part under Section 7150.25.
+(f) In the absence of an express, contrary indication by the donor or other person authorized to make an anatomical gift under Section 7150.15, an anatomical gift of a part for one or more of the purposes set forth in Section 7150.15 is not a limitation on the making of an anatomical gift of the part for any of the other purposes by the donor or any other person under Section 7150.20 or 7150.45.
+(g) Notwithstanding subdivision (a), an individual who is between 15 and 18 years of age may make an anatomical gift for any purpose authorized in this chapter, may limit an anatomical gift to one or more of those purposes, may refuse to make an anatomical gift, or may amend or revoke an anatomical gift, only upon the written consent of the parent or guardian. If a donor who is an unemancipated minor dies, a parent of the donor who is reasonably available may revoke or amend an anatomical gift of the donor's body or part.
+
+7150.40. (a) Subject to subdivisions (b) and (c), and unless barred by Section 7150.30 or 7150.35, an anatomical gift of a decedent's body or part for the purpose of transplantation, therapy, research, or education may be made by any member of the following classes of persons who is reasonably available, in the following order of priority:
+(1) An agent of the decedent at the time of death who could have made an anatomical gift under subdivision (b) of Section 7150.15 immediately before the decedent's death.
+(2) The spouse or domestic partner of the decedent.
+(3) Adult children of the decedent.
+(4) Parents of the decedent.
+(5) Adult siblings of the decedent.
+(6) Adult grandchildren of the decedent.
+(7) Grandparents of the decedent.
+(8) An adult who exhibited special care and concern for the decedent during the decedent's lifetime.
+(9) The persons who were acting as the guardians or conservators of the person of the decedent at the time of death.
+(10) (A) Any other person having the authority to dispose of the decedent's body, including, but not limited to, a coroner, medical examiner, or hospital administrator, provided that reasonable effort has been made to locate and inform persons listed in paragraphs (1) to (9), inclusive, of their option to make, or object to making, an anatomical gift.
+
+7150.50. (a) An anatomical gift may be made to any of the following persons named in the document of gift:
+(1) A hospital, accredited medical school, dental school, college, university, or organ procurement organization, for research or education.
+(2) Subject to subdivision (b), an individual designated by the person making the anatomical gift if the individual is the recipient of the part.
+(3) An eye bank, or tissue bank.
+(f) If a document of gift specifies only a general intent to make an anatomical gift by words such as "donor," "organ donor," or "body donor," or by a symbol or statement of similar import, the gift may be used for transplantation, therapy, research, or education, and the gift passes in accordance with subdivision (g).
+(i) If an anatomical gift does not pass pursuant to subdivisions (a) to (h), inclusive, or the decedent's body or part is not used for transplantation, therapy, research, or education, custody of the body or part passes to the person under obligation to dispose of the body or part.
+
+7150.65. (b) A procurement organization shall be allowed reasonable access to information in the records of the Donate Life California Organ and Tissue Donor Registry to ascertain whether an individual who is at or near death is a donor. Personally identifiable information on a donor registry about a donor shall not be used or disclosed without the express consent of the donor or the person that made the anatomical gift for any purpose other than to determine, at or near death of the donor or a prospective donor, whether the donor or prospective donor has made, amended, or revoked an anatomical gift. A procurement organization shall not sell the information obtained from the donor registry. A procurement organization shall also comply with all state and federal laws with respect to the protection of a donor's or prospective donor's personally identifiable information.
+(e) Unless prohibited by law other than this chapter, an examination under subdivision (c) or (d) may include an examination of all medical and dental records of the donor or prospective donor.
+(h) Subject to subdivision (i) of Section 7150.50, and Section 7151.20, the rights of the person to which a part passes under Section 7150.50 are superior to the rights of all others with respect to the part. The person may accept or reject an anatomical gift in whole or in part. Subject to the terms of the document of gift and this chapter, a person that accepts an anatomical gift of an entire body may allow embalming, burial, or cremation, and use of remains in a funeral service. If the gift is of a part, the person to which the part passes under Section 7150.50, upon the death of the donor and before embalming, burial, or cremation, shall cause the part to be removed without unnecessary mutilation.
+
+7150.75. (a) Except as otherwise provided in subdivision (b), a person that, for valuable consideration, knowingly purchases or sells a part for transplantation or therapy, if removal of a part from an individual is intended to occur after the individual's death, is guilty of a felony and is subject to a fine not exceeding fifty thousand dollars ($50,000), or imprisonment not exceeding five years, or both the fine and imprisonment.
+(b) A person may charge a reasonable amount for the removal, processing, preservation, quality control, storage, transportation, implantation, or disposal of a part.
+
+7151.20. (f) The health care professional removing organs from a decedent who died under circumstances requiring an inquest shall file with the county coroner a report detailing the condition of the organs removed and their relationship, if any, to the cause of death.
+
+7151.40. (b) Following the final disposition of the remains of the donor, upon request of a person specified in Section 7100, the donee shall return the cremated remains of the donor at no cost to the person specified in Section 7100, unless the donor has previously designated otherwise in the document of gift. A person who knowingly returns the cremated remains of a person other than the donor to a person specified in Section 7100 shall be punished by imprisonment in the county jail for not more than one year.
+(c) Residual anatomical materials and human remains donated to hospitals, organ procurement organizations, accredited medical schools, dental schools, colleges, or universities for educational, research, transplantation, or therapeutic use that are no longer useful or needed for those purposes, may be disposed of by those entities through cremation, in the same manner as medical waste, and without additional burial permit requirements if the donor has specifically waived subdivision (b) of Section 7151.40.

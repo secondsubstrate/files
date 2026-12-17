@@ -1,0 +1,239 @@
+{
+ "runs_done": [
+  "R0",
+  "C1",
+  "C2",
+  "C3",
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7",
+  "A8",
+  "B1",
+  "B2",
+  "B3",
+  "F1",
+  "H1",
+  "F2",
+  "H2",
+  "F3",
+  "H3",
+  "F4",
+  "H4",
+  "A9",
+  "A10",
+  "A11",
+  "A12",
+  "A13",
+  "A14",
+  "A15",
+  "A16"
+ ],
+ "reference_sugar_hz": 67.13333333333334,
+ "gate_passed": true,
+ "arms": {
+  "A": {
+   "description": "one factor per connection, sigma 0.7132 (Holler et al. 2021, Q-078)",
+   "runs": 16,
+   "sugar_kept": 14,
+   "sugar_rel_R0_range": [
+    0.04716981132075471,
+    1.5556107249255213
+   ],
+   "P2": {
+    "kept": 8,
+    "ratio_range": [
+     0.058147882268485294,
+     0.7564766839378239
+    ],
+    "median_ratio": 0.4078734112428559,
+    "rule": 4,
+    "sentence": "Not distinguishable with this number of runs (kept in 8 of 16 runs of arm A)."
+   },
+   "P3": {
+    "kept": 6,
+    "ratio_range": [
+     0.042105263157894736,
+     0.8747056052755534
+    ],
+    "median_ratio": 0.39025292450853927,
+    "rule": 2,
+    "sentence": "The suppression does not survive weight noise of this size (lost in 10 of 16 runs of arm A)."
+   },
+   "halves": {
+    "A1-A8": {
+     "runs": 8,
+     "sugar_kept": 6,
+     "P2_kept": 4,
+     "P3_kept": 2
+    },
+    "A9-A16": {
+     "runs": 8,
+     "sugar_kept": 8,
+     "P2_kept": 4,
+     "P3_kept": 4
+    }
+   },
+   "secondary_both_mn9": {
+    "sugar_kept": 14,
+    "P2_kept": 8,
+    "P3_kept": 6
+   }
+  },
+  "B": {
+   "description": "one factor per synapse, sigma 0.7132",
+   "runs": 3,
+   "sugar_kept": 3,
+   "sugar_rel_R0_range": [
+    0.9483614697120157,
+    1.125124131082423
+   ],
+   "P2": {
+    "kept": 3,
+    "ratio_range": [
+     0.0324607329842932,
+     0.1650485436893204
+    ],
+    "median_ratio": 0.045913682277318645,
+    "rule": 3,
+    "sentence": "The suppression survives in all 3 runs of arm B."
+   },
+   "P3": {
+    "kept": 3,
+    "ratio_range": [
+     0.08743455497382199,
+     0.4924977934686673
+    ],
+    "median_ratio": 0.22497704315886133,
+    "rule": 3,
+    "sentence": "The suppression survives in all 3 runs of arm B."
+   },
+   "secondary_both_mn9": {
+    "sugar_kept": 3,
+    "P2_kept": 3,
+    "P3_kept": 3
+   }
+  },
+  "F": {
+   "description": "one factor per connection, sigma 1.1231 (fly, FlyWire counts, Q-082)",
+   "runs": 4,
+   "sugar_kept": 2,
+   "sugar_rel_R0_range": [
+    0.04319761668321747,
+    1.4746772591857
+   ],
+   "P2": {
+    "kept": 1,
+    "ratio_range": [
+     0.007536231884057971,
+     0.8275862068965517
+    ],
+    "median_ratio": 0.47104377104377104,
+    "rule": 2,
+    "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm F)."
+   },
+   "P3": {
+    "kept": 2,
+    "ratio_range": [
+     0.07884057971014492,
+     1.3055555555555556
+    ],
+    "median_ratio": 0.4436839660977592,
+    "rule": 4,
+    "sentence": "Not distinguishable with this number of runs (kept in 2 of 4 runs of arm F)."
+   },
+   "secondary_both_mn9": {
+    "sugar_kept": 4,
+    "P2_kept": 2,
+    "P3_kept": 2
+   }
+  },
+  "H": {
+   "description": "one factor per connection, sigma 0.8921 (fly, hemibrain counts, Q-082)",
+   "runs": 4,
+   "sugar_kept": 2,
+   "sugar_rel_R0_range": [
+    0.027308838133068516,
+    1.2452830188679243
+   ],
+   "P2": {
+    "kept": 1,
+    "ratio_range": [
+     0.03636363636363636,
+     0.7958532695374801
+    ],
+    "median_ratio": 0.5191596058300865,
+    "rule": 2,
+    "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H)."
+   },
+   "P3": {
+    "kept": 1,
+    "ratio_range": [
+     0.46052631578947373,
+     1.1487414187643021
+    ],
+    "median_ratio": 0.8717035217035218,
+    "rule": 2,
+    "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H)."
+   },
+   "secondary_both_mn9": {
+    "sugar_kept": 2,
+    "P2_kept": 1,
+    "P3_kept": 0
+   }
+  }
+ },
+ "sentences": [
+  {
+   "arm": "A",
+   "prediction": "P2",
+   "rule": 4,
+   "sentence": "Not distinguishable with this number of runs (kept in 8 of 16 runs of arm A)."
+  },
+  {
+   "arm": "A",
+   "prediction": "P3",
+   "rule": 2,
+   "sentence": "The suppression does not survive weight noise of this size (lost in 10 of 16 runs of arm A)."
+  },
+  {
+   "arm": "B",
+   "prediction": "P2",
+   "rule": 3,
+   "sentence": "The suppression survives in all 3 runs of arm B."
+  },
+  {
+   "arm": "B",
+   "prediction": "P3",
+   "rule": 3,
+   "sentence": "The suppression survives in all 3 runs of arm B."
+  },
+  {
+   "arm": "F",
+   "prediction": "P2",
+   "rule": 2,
+   "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm F)."
+  },
+  {
+   "arm": "F",
+   "prediction": "P3",
+   "rule": 4,
+   "sentence": "Not distinguishable with this number of runs (kept in 2 of 4 runs of arm F)."
+  },
+  {
+   "arm": "H",
+   "prediction": "P2",
+   "rule": 2,
+   "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H)."
+  },
+  {
+   "arm": "H",
+   "prediction": "P3",
+   "rule": 2,
+   "sentence": "The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H)."
+  }
+ ]
+}

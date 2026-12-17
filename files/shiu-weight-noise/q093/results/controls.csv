@@ -1,0 +1,13 @@
+measure,outcome,n_paths,rho,p_exact
+sugar_inh,both_mn9_P2_ratio,82,0.238095,0.582143
+sugar_inh,both_mn9_P3_ratio,82,0.571429,0.151141
+sugar_inh,both_mn9_sugar_rel_R0,82,0.547619,0.170982
+sugar_exc,both_mn9_P2_ratio,125,-0.0238095,0.976786
+sugar_exc,both_mn9_P3_ratio,125,0.119048,0.793006
+sugar_exc,both_mn9_sugar_rel_R0,125,0,1
+sugar_inh_mn9b,both_mn9_P2_ratio,62,0.238095,0.582143
+sugar_inh_mn9b,both_mn9_P3_ratio,62,0.571429,0.151141
+sugar_inh_mn9b,both_mn9_sugar_rel_R0,62,0.547619,0.170982
+sugar_exc_mn9b,both_mn9_P2_ratio,86,0,1
+sugar_exc_mn9b,both_mn9_P3_ratio,86,0.0952381,0.840129
+sugar_exc_mn9b,both_mn9_sugar_rel_R0,86,0.0238095,0.976786

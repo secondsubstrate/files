@@ -1,0 +1,17 @@
+what,animal,subset,value,n_pairs
+spearman_contact_vs_distance,l4,all,-0.180498,7136
+fraction_with_contact,l4,0-10,0.486453,812
+fraction_with_contact,l4,10-15,0.335807,1078
+fraction_with_contact,l4,15-25,0.308515,2525
+fraction_with_contact,l4,25-40,0.225151,1821
+fraction_with_contact,l4,>=40,0.217778,900
+fraction_with_contact,l4,all,0.300168,7136
+spearman_contact_vs_distance,adult,all,-0.174619,7136
+fraction_with_contact,adult,0-10,0.561576,812
+fraction_with_contact,adult,10-15,0.321892,1078
+fraction_with_contact,adult,15-25,0.32396,2525
+fraction_with_contact,adult,25-40,0.260297,1821
+fraction_with_contact,adult,>=40,0.251111,900
+fraction_with_contact,adult,all,0.325252,7136
+spearman_l4_vs_adult_contact,both,all,0.788918,7136
+fraction_direct_synapse_j_to_i,model mask,all,0.130045,7136

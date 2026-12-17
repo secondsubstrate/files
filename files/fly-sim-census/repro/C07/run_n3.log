@@ -1,0 +1,8 @@
+Sun Dec  6 22:31:23 +03 2026
+>>> connectome 630  w_syn x1.0
+>>> reference  task=sugar noise=0.0
+{"task": "sugar", "noise": 0.0, "method": "mag", "k": 0, "seed": 0, "n_edges": 14687178, "frac_edges": 1.0, "frac_syn": 1.0, "wall_s": 65, "sugar100__readout_full": 66.0, "sugar100__readout": 66.0, "sugar100__readout_ratio": 1.0, "sugar100__readout_trial_sd": 4.967, "sugar100__n_active_full": 367, "sugar100__n_active": 367, "sugar100__jaccard_active": 1.0, "sugar100__pearson_union": 1.0, "sugar100__pearson_fullactive": 1.0, "sugar100__mean_abs_rate_diff": 0.0}
+{"task": "sugar", "noise": 0.0, "method": "mag", "k": 10, "seed": 0, "frac_edges": 0.06094683403442104, "wall_s": 61, "sugar100__readout_ratio": 0.848, "sugar100__pearson_union": 0.831}
+=== done ===
+$S/env312/bin/python run_flylite.py --tasks sugar --noise 0 --methods mag --k  95.57s user 2.58s system 75% cpu 2:09.78 total
+Sun Dec  6 22:33:32 +03 2026

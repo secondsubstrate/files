@@ -1,0 +1,768 @@
+{
+ "seed": 20261209,
+ "nboot": 10000,
+ "nperm_small": 2000,
+ "nperm_big": 200,
+ "big": 20000,
+ "V1_lower_bits": 0.05930659212557576,
+ "rows": {
+  "R6": {
+   "n_pairs": 3893,
+   "n_clusters": 63,
+   "r": 0.09901010232154056,
+   "I_G": 0.0071062585205353725,
+   "I_history_model": 0.07520858246583709,
+   "r_ci": [
+    0.00538722575172226,
+    0.23636837425473375
+   ],
+   "I_G_ci": [
+    2.0935533356445962e-05,
+    0.04147129414153424
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0009017808284737868,
+   "I_G_corrected": 0.006204477692061586,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": true,
+   "row": "R6",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins: same pre, same post (all within-connection pairs)",
+   "gate_passed": false
+  },
+  "R6a": {
+   "n_pairs": 3893,
+   "n_clusters": 63,
+   "r": 0.0395337979589172,
+   "I_G": 0.0011282912636172958,
+   "I_history_model": 0.02909662363499275,
+   "r_ci": [
+    -0.009857157957695506,
+    0.09185904935299946
+   ],
+   "I_G_ci": [
+    0.0,
+    0.006112617496336146
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.001020665778398461,
+   "I_G_corrected": 0.00010762548521883481,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": false,
+   "row": "R6a",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, log area centred on circuit mean",
+   "gate_passed": false
+  },
+  "R6-LN-Basin": {
+   "n_pairs": 123,
+   "n_clusters": 18,
+   "r": 0.25409718210241955,
+   "I_G": 0.04814563425617235,
+   "I_history_model": 0.2114702089261309,
+   "r_ci": [
+    0.05048376071349887,
+    0.4714735026137641
+   ],
+   "I_G_ci": [
+    0.0018407804396676176,
+    0.18134539505765246
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.005536156370282514,
+   "I_G_corrected": 0.042609477885889833,
+   "p_perm": 0.001999000499750125,
+   "distinguishable_from_zero": true,
+   "row": "R6-LN-Basin",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, circuit LN-Basin alone",
+   "gate_passed": false
+  },
+  "R6-ORN-PN": {
+   "n_pairs": 2953,
+   "n_clusters": 8,
+   "r": 0.03428373102196255,
+   "I_G": 0.0008483519372071971,
+   "I_history_model": 0.025164356362876287,
+   "r_ci": [
+    -0.0716261140959067,
+    0.08186713336697071
+   ],
+   "I_G_ci": [
+    0.0,
+    0.004850909375931262
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0018597091459929516,
+   "I_G_corrected": -0.0010113572087857546,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": false,
+   "row": "R6-ORN-PN",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, circuit ORN-PN alone",
+   "gate_passed": false
+  },
+  "R6-broad-PN": {
+   "n_pairs": 166,
+   "n_clusters": 7,
+   "r": 0.18864095126564528,
+   "I_G": 0.02613730796811847,
+   "I_history_model": 0.15079380341758278,
+   "r_ci": [
+    -0.09880233971872626,
+    0.6117825866421777
+   ],
+   "I_G_ci": [
+    0.0,
+    0.3382031504702332
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.004531019309843085,
+   "I_G_corrected": 0.021606288658275383,
+   "p_perm": 0.0029985007496251873,
+   "distinguishable_from_zero": false,
+   "row": "R6-broad-PN",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, circuit broad-PN alone",
+   "gate_passed": false
+  },
+  "R6-cho-Basin": {
+   "n_pairs": 651,
+   "n_clusters": 30,
+   "r": 0.015327342915928617,
+   "I_G": 0.00016948423597904164,
+   "I_history_model": 0.011141948860076347,
+   "r_ci": [
+    -0.048256699031372884,
+    0.09318933013061606
+   ],
+   "I_G_ci": [
+    0.0,
+    0.006291722275939718
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0012194325240029768,
+   "I_G_corrected": -0.0010499482880239352,
+   "p_perm": 0.3373313343328336,
+   "distinguishable_from_zero": false,
+   "row": "R6-cho-Basin",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, circuit cho-Basin alone",
+   "gate_passed": false
+  },
+  "R6s": {
+   "n_pairs": 61,
+   "n_clusters": 52,
+   "r": 0.005666883248494279,
+   "I_G": 2.3165412991874365e-05,
+   "I_history_model": 0.004099418645149803,
+   "r_ci": [
+    -0.21477545380003754,
+    0.24640476366216008
+   ],
+   "I_G_ci": [
+    0.0,
+    0.045182798592010784
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.009854755499823979,
+   "I_G_corrected": -0.009831590086832105,
+   "p_perm": 0.4052973513243378,
+   "distinguishable_from_zero": false,
+   "row": "R6s",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "control: same release site (connector), different postsynaptic neuron",
+   "gate_passed": false
+  },
+  "R6p": {
+   "n_pairs": 1907,
+   "n_clusters": 28,
+   "r": 0.08632966692583817,
+   "I_G": 0.005396200520884171,
+   "I_history_model": 0.06512719162497731,
+   "r_ci": [
+    0.024274690562141578,
+    0.16864042835467064
+   ],
+   "I_G_ci": [
+    0.0004251869636264939,
+    0.02081220001028406
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0004130490722673178,
+   "I_G_corrected": 0.004983151448616854,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": true,
+   "row": "R6p",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "control: same presynaptic neuron, different postsynaptic neuron, different site",
+   "gate_passed": false
+  },
+  "R6q": {
+   "n_pairs": 4040,
+   "n_clusters": 20,
+   "r": 0.07895298119097241,
+   "I_G": 0.004510645972146587,
+   "I_history_model": 0.05932664405673894,
+   "r_ci": [
+    -0.01710603441452111,
+    0.13624798708655483
+   ],
+   "I_G_ci": [
+    0.0,
+    0.013516594688072732
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.00027952064487747575,
+   "I_G_corrected": 0.004231125327269112,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": false,
+   "row": "R6q",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "control: different presynaptic neuron, same postsynaptic neuron",
+   "gate_passed": false
+  },
+  "R6u": {
+   "n_pairs": 6408,
+   "n_clusters": 63,
+   "r": 0.04018299596856241,
+   "I_G": 0.001165681834962298,
+   "I_history_model": 0.029584361475843934,
+   "r_ci": [
+    -0.002632028643273833,
+    0.09222107181502111
+   ],
+   "I_G_ci": [
+    0.0,
+    0.00616109961649617
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.00041479826744539604,
+   "I_G_corrected": 0.0007508835675169021,
+   "p_perm": 0.0004997501249375312,
+   "distinguishable_from_zero": false,
+   "row": "R6u",
+   "dataset": "Barnes 2022, Drosophila larva L1 (four circuits)",
+   "measure": "twins, profiles not merged, same-connector pairs excluded",
+   "gate_passed": false
+  },
+  "R6k": {
+   "n_pairs": 63,
+   "n_clusters": 63,
+   "r": 0.4063895641984334,
+   "I_G": 0.13020768468765143,
+   "I_history_model": 0.3762058199053389,
+   "r_ci": [
+    0.17220129531949702,
+    0.5878675814733791
+   ],
+   "I_G_ci": [
+    0.021713883668498773,
+    0.3058647692726831
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.01197401633979664,
+   "I_G_corrected": 0.11823366834785479,
+   "p_perm": 0.0009995002498750624,
+   "distinguishable_from_zero": true,
+   "KSG": 0.08467674869866412,
+   "KSG_orientation_sd": 0.06629418730194998,
+   "KSG_null_mean": -0.005738660670415424,
+   "KSG_corrected": 0.09041540936907955,
+   "KSG_p_perm": 0.19760479041916168,
+   "KSG_null_95": 0.16748213597855363,
+   "row": "R6k",
+   "dataset": "Barnes 2022",
+   "measure": "one pair per connection; E1 and KSG",
+   "gate_passed": false
+  },
+  "R7": {
+   "n_pairs": 1771,
+   "n_clusters": 41,
+   "r": 0.064792432126325,
+   "I_G": 0.0030346338911140685,
+   "I_history_model": 0.04832074520690494,
+   "r_ci": [
+    -0.027075539724501455,
+    0.19914695465371388
+   ],
+   "I_G_ci": [
+    0.0,
+    0.02919104417980418
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0004088155712636683,
+   "I_G_corrected": 0.0026258183198504003,
+   "p_perm": 0.00399800099950025,
+   "distinguishable_from_zero": false,
+   "row": "R7",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "twins: same pre, same post (all within-connection pairs)",
+   "gate_passed": true
+  },
+  "R7s": {
+   "n_pairs": 148,
+   "n_clusters": 89,
+   "r": 0.06924617392082141,
+   "I_G": 0.003467204216253608,
+   "I_history_model": 0.05176422663313476,
+   "r_ci": [
+    -0.06456588491798271,
+    0.21198624869847388
+   ],
+   "I_G_ci": [
+    0.0,
+    0.03316698065210079
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.005090270312508029,
+   "I_G_corrected": -0.001623066096254421,
+   "p_perm": 0.20789605197401298,
+   "distinguishable_from_zero": false,
+   "row": "R7s",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "control: same release site (connector), different postsynaptic neuron",
+   "gate_passed": true
+  },
+  "R7p": {
+   "n_pairs": 6570,
+   "n_clusters": 6,
+   "r": 0.014653447228544367,
+   "I_G": 0.00015490690728982133,
+   "I_history_model": 0.010648437934231614,
+   "r_ci": [
+    -0.02296716013367571,
+    0.03631074538855367
+   ],
+   "I_G_ci": [
+    0.0,
+    0.0009517027655158352
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.00011670948615076629,
+   "I_G_corrected": 3.819742113905504e-05,
+   "p_perm": 0.059470264867566215,
+   "distinguishable_from_zero": false,
+   "row": "R7p",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "control: same presynaptic neuron, different postsynaptic neuron, different site",
+   "gate_passed": true
+  },
+  "R7q": {
+   "n_pairs": 4109,
+   "n_clusters": 12,
+   "r": -0.01763516430121439,
+   "I_G": 0.0002243732636290368,
+   "I_history_model": null,
+   "r_ci": [
+    -0.07096790106220228,
+    -0.004259689572955299
+   ],
+   "I_G_ci": [
+    0.0,
+    0.0
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.00021524072309391258,
+   "I_G_corrected": 9.132540535124222e-06,
+   "p_perm": 0.7571214392803598,
+   "distinguishable_from_zero": false,
+   "row": "R7q",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "control: different presynaptic neuron, same postsynaptic neuron",
+   "gate_passed": true
+  },
+  "R7br": {
+   "n_pairs": 41,
+   "n_clusters": 28,
+   "r": 0.3240775892978168,
+   "I_G": 0.08004139071751304,
+   "I_history_model": 0.2825352230949944,
+   "r_ci": [
+    -0.10546065677982183,
+    0.6108657107360732
+   ],
+   "I_G_ci": [
+    0.0,
+    0.33691187949561696
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.018471588611424367,
+   "I_G_corrected": 0.06156980210608867,
+   "p_perm": 0.01649175412293853,
+   "distinguishable_from_zero": false,
+   "row": "R7br",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "twins on the same branch piece (authors' split), all pairs",
+   "gate_passed": true
+  },
+  "R7u": {
+   "n_pairs": 1799,
+   "n_clusters": 41,
+   "r": 0.06527911409308404,
+   "I_G": 0.0030804916616460156,
+   "I_history_model": 0.04869623212693539,
+   "r_ci": [
+    -0.027423136028727143,
+    0.19950913091152178
+   ],
+   "I_G_ci": [
+    0.0,
+    0.02929950529324636
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0003892587953085128,
+   "I_G_corrected": 0.0026912328663375026,
+   "p_perm": 0.001999000499750125,
+   "distinguishable_from_zero": false,
+   "row": "R7u",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "twins, profiles not merged, same-connector pairs excluded",
+   "gate_passed": true
+  },
+  "R7bd": {
+   "n_pairs": 25,
+   "n_clusters": 25,
+   "r": 0.18914338799069413,
+   "I_G": 0.026279295051798397,
+   "I_history_model": 0.15124063857785633,
+   "r_ci": [
+    -0.24392134245164362,
+    0.5713839497336054
+   ],
+   "I_G_ci": [
+    0.0,
+    0.28510324495049355
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.03258616629571254,
+   "I_G_corrected": -0.006306871243914141,
+   "p_perm": 0.191904047976012,
+   "distinguishable_from_zero": false,
+   "row": "R7bd",
+   "dataset": "eLife RP 108643, Drosophila larva L1 mdIV->LN",
+   "measure": "authors' set: branch pieces with exactly two contacts",
+   "gate_passed": true
+  },
+  "R7k": {
+   "n_pairs": 41,
+   "not_computed": "fewer than 50 pairs",
+   "row": "R7k",
+   "dataset": "eLife RP 108643 L1",
+   "measure": "one pair per connection; E1 and KSG",
+   "gate_passed": true
+  },
+  "R8": {
+   "n_pairs": 34033,
+   "n_clusters": 54,
+   "r": 0.009859210018927457,
+   "I_G": 7.01212884801611e-05,
+   "I_history_model": 0.007147207794011524,
+   "r_ci": [
+    -0.001689612374314115,
+    0.019657010910744923
+   ],
+   "I_G_ci": [
+    0.0,
+    0.00027878116400958166
+   ],
+   "n_permutations": 200,
+   "I_G_null_mean": 2.548559775104454e-05,
+   "I_G_corrected": 4.463569072911655e-05,
+   "p_perm": 0.04477611940298507,
+   "distinguishable_from_zero": false,
+   "row": "R8",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "twins: same pre, same post (all within-connection pairs)",
+   "gate_passed": true
+  },
+  "R8s": {
+   "n_pairs": 741,
+   "n_clusters": 426,
+   "r": 0.09499663355775935,
+   "I_G": 0.006539250847751574,
+   "I_history_model": 0.07200246806371938,
+   "r_ci": [
+    0.027146776351064127,
+    0.16171268695778826
+   ],
+   "I_G_ci": [
+    0.0005317919733126412,
+    0.019114995957339214
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.0009812681218958408,
+   "I_G_corrected": 0.005557982725855733,
+   "p_perm": 0.0074962518740629685,
+   "distinguishable_from_zero": true,
+   "row": "R8s",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "control: same release site (connector), different postsynaptic neuron",
+   "gate_passed": true
+  },
+  "R8p": {
+   "n_pairs": 172879,
+   "n_clusters": 6,
+   "r": -0.001755823402261742,
+   "I_G": 2.2238571104532753e-06,
+   "I_history_model": null,
+   "r_ci": [
+    -0.006735660578851205,
+    0.001260969669825118
+   ],
+   "I_G_ci": [
+    0.0,
+    1.1469755752366377e-06
+   ],
+   "n_permutations": 200,
+   "I_G_null_mean": 7.0513398361235895e-06,
+   "I_G_corrected": -4.827482725670314e-06,
+   "p_perm": 0.48258706467661694,
+   "distinguishable_from_zero": false,
+   "row": "R8p",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "control: same presynaptic neuron, different postsynaptic neuron, different site",
+   "gate_passed": true
+  },
+  "R8q": {
+   "n_pairs": 82330,
+   "n_clusters": 12,
+   "r": -0.0013031566948261883,
+   "I_G": 1.2250059301135313e-06,
+   "I_history_model": null,
+   "r_ci": [
+    -0.008415971055880904,
+    0.005344278198871975
+   ],
+   "I_G_ci": [
+    0.0,
+    2.0602923989263337e-05
+   ],
+   "n_permutations": 200,
+   "I_G_null_mean": 9.92005418183372e-06,
+   "I_G_corrected": -8.69504825172019e-06,
+   "p_perm": 0.5124378109452736,
+   "distinguishable_from_zero": false,
+   "row": "R8q",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "control: different presynaptic neuron, same postsynaptic neuron",
+   "gate_passed": true
+  },
+  "R8br": {
+   "n_pairs": 233,
+   "n_clusters": 150,
+   "r": 0.18275071358955142,
+   "I_G": 0.024502925663217618,
+   "I_history_model": 0.14557594129908166,
+   "r_ci": [
+    0.047491126969738416,
+    0.317277207815026
+   ],
+   "I_G_ci": [
+    0.0016287700293207278,
+    0.07653460032803085
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.003113372288224479,
+   "I_G_corrected": 0.02138955337499314,
+   "p_perm": 0.004997501249375313,
+   "distinguishable_from_zero": true,
+   "row": "R8br",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "twins on the same branch piece (authors' split), all pairs",
+   "gate_passed": true
+  },
+  "R8u": {
+   "n_pairs": 34567,
+   "n_clusters": 54,
+   "r": 0.009346923579851028,
+   "I_G": 6.302326504396512e-05,
+   "I_history_model": 0.006774088140227803,
+   "r_ci": [
+    -0.002576689248603677,
+    0.018935184269839013
+   ],
+   "I_G_ci": [
+    0.0,
+    0.0002586791854329382
+   ],
+   "n_permutations": 200,
+   "I_G_null_mean": 1.764631976914126e-05,
+   "I_G_corrected": 4.5376945274823864e-05,
+   "p_perm": 0.029850746268656716,
+   "distinguishable_from_zero": false,
+   "row": "R8u",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "twins, profiles not merged, same-connector pairs excluded",
+   "gate_passed": true
+  },
+  "R8bd": {
+   "n_pairs": 125,
+   "n_clusters": 125,
+   "r": 0.18335026556111006,
+   "I_G": 0.024666748263477478,
+   "I_history_model": 0.14610533184519742,
+   "r_ci": [
+    0.025316901618920952,
+    0.3263218222377067
+   ],
+   "I_G_ci": [
+    0.00046249354017757505,
+    0.08121882613252696
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.005652642771646717,
+   "I_G_corrected": 0.01901410549183076,
+   "p_perm": 0.01649175412293853,
+   "distinguishable_from_zero": true,
+   "row": "R8bd",
+   "dataset": "eLife RP 108643, Drosophila larva L3 mdIV->LN",
+   "measure": "authors' set: branch pieces with exactly two contacts",
+   "gate_passed": true
+  },
+  "R8k": {
+   "n_pairs": 54,
+   "n_clusters": 54,
+   "r": 0.0813181856570912,
+   "I_G": 0.0047858578390325476,
+   "I_history_model": 0.06118141230977945,
+   "r_ci": [
+    -0.17690456247903816,
+    0.3102787281295045
+   ],
+   "I_G_ci": [
+    0.0,
+    0.07302044642691806
+   ],
+   "n_permutations": 2000,
+   "I_G_null_mean": 0.012335993622245104,
+   "I_G_corrected": -0.007550135783212557,
+   "p_perm": 0.24887556221889057,
+   "distinguishable_from_zero": false,
+   "KSG": -0.022402594397858744,
+   "KSG_orientation_sd": 0.08294911297480646,
+   "KSG_null_mean": -0.0010365146261986672,
+   "KSG_corrected": -0.021366079771660076,
+   "KSG_p_perm": 0.5489021956087824,
+   "KSG_null_95": 0.1954929601552981,
+   "row": "R8k",
+   "dataset": "eLife RP 108643 L3",
+   "measure": "one pair per connection; E1 and KSG",
+   "gate_passed": true
+  }
+ },
+ "gate_G4_barnes": {
+  "edges": 80,
+  "slope": 15622.929157664816,
+  "intercept": -7392.569893036427,
+  "R2": 0.8799084715271968,
+  "slope_unit_power_of_10": null,
+  "pass": false
+ },
+ "gate_G4_diagnostic_post_hoc": {
+  "count_area_edges": 80,
+  "count_area_contacts": 540.0,
+  "w=1/n": {
+   "slope_um2": 0.015622929157664816,
+   "intercept_um2": -0.007392569893036424,
+   "R2": 0.8799084715271968,
+   "through_origin_slope_um2": 0.014527733617955717,
+   "through_origin_R2_uncentred": 0.903223521677718
+  },
+  "w=1/n^2": {
+   "slope_um2": 0.013553653018305627,
+   "intercept_um2": -0.002085961238921609,
+   "R2": 0.6747526845772054,
+   "through_origin_slope_um2": 0.01274024654711586,
+   "through_origin_R2_uncentred": 0.8075529833206496
+  },
+  "unweighted": {
+   "slope_um2": 0.017884841573847184,
+   "intercept_um2": -0.022660478702267395,
+   "R2": 0.9632207375540425,
+   "through_origin_slope_um2": 0.01697882509974498,
+   "through_origin_R2_uncentred": 0.9628005929509456
+  }
+ },
+ "D4_nonpositive_rows_dropped": 0,
+ "gate_G5a": {
+  "median_ratio_l3_l1": 0.8057202938985756,
+  "pass": true
+ },
+ "gate_G5b_l1": {
+  "n_pairs": 25,
+  "r": 0.19009301071606444,
+  "p": 0.3627472782804476,
+  "paper_reading": false,
+  "notebook_reading": true,
+  "pass": true,
+  "rows_without_piece": 0
+ },
+ "D5_l1_nonpositive_rows_dropped": 0,
+ "gate_G5b_l3": {
+  "n_pairs": 125,
+  "r": 0.18492324502982183,
+  "p": 0.038963172765295095,
+  "paper_reading": false,
+  "notebook_reading": true,
+  "pass": true,
+  "rows_without_piece": 0
+ },
+ "D5_l3_nonpositive_rows_dropped": 0,
+ "words": {
+  "W1_R6": "distinguishable from zero",
+  "WC1_R6": "in the fly larva twins share almost nothing",
+  "WC2_R6": "one release site does not make the sizes of its contacts on different neurons more alike than random pairs",
+  "W1_R6s": "not distinguished from zero",
+  "W1_R6p": "distinguishable from zero",
+  "W1_R6q": "not distinguished from zero",
+  "W1_R7": "not distinguished from zero",
+  "WC1_R7": "in the fly larva twins share almost nothing",
+  "WC2_R7": "one release site does not make the sizes of its contacts on different neurons more alike than random pairs",
+  "W1_R7s": "not distinguished from zero",
+  "W1_R7p": "not distinguished from zero",
+  "W1_R7q": "not distinguished from zero",
+  "W1_R8": "not distinguished from zero",
+  "WC1_R8": "in the fly larva twins share almost nothing",
+  "WC2_R8": "contacts of one release site on different neurons are alike in size (0.007 bits); more alike than contacts of the same presynaptic neuron at different sites - the size reads the release site",
+  "W1_R8s": "distinguishable from zero",
+  "W1_R8p": "not distinguished from zero",
+  "W1_R8q": "not distinguished from zero"
+ },
+ "inputs": {
+  "barnes_zip_sha256": "84b7ceaa192d8ff074216799bb17a2993f400ccc4acb706af653648cbb7f7eed",
+  "allmicro_csv_sha256": "10d165249b262110df6f9bb929dd493ebfaca695600c12c9975c4c3c04145126",
+  "d5_commit": "8c2482020262f9a3601443d9e75c09253c01a974",
+  "d5_pickles_sha256": {
+   "l1": "d92fdfd623f0c398a855af3332add71e17fadc4cadba53d24784ebe9a175a46e",
+   "l3": "ef6f5f5cacb05462fbcedb29f2958e0e36a61e36a5f5e425484e8c8c1b2899eb"
+  },
+  "catmaid_skeletons": "fetched on first run into inputs/fly/skeletons/ (see RUNLOG for hashes)"
+ },
+ "skeleton_sha256": {
+  "l1_12468812.json": "cb28ca06664c9514c8ce1e5d8277e4be3a9699c0d99c946e73af1318f95635db",
+  "l1_2637812.json": "4336a498a204d08683ee3fa142f7b04f7600c2c67ea40e4fde4626f0fc2289eb",
+  "l1_3040481.json": "03df20ccc87ba6e2dfcd5a76e718a3b35a0d9c8667bb93dd5bed363f9a564c6a",
+  "l1_3041612.json": "3f9af38fc546c10f4e0aa47885379ea15d06df809b4987204075153e0b6abff8",
+  "l1_3074106.json": "b7cd57fd6509b206340ee955b3487d2121fff64bbb10e02f1277f151e6e78082",
+  "l1_3546334.json": "c651bcfe29643cc8a42c7bfdfb3a51f539e188caf2958a16929434c97178522a",
+  "l1_3546835.json": "a89ce1b6dac0990c53862ee6c19bfee6e5f523a43f277fb8c303896447896683",
+  "l1_4049878.json": "bf37b6e480d8c0facaed894fdeb3005b37dc9f23f7213ec09a0901fc1e2f3a96",
+  "l1_4102844.json": "8bc18e974c6d0fdef5063ac37c419049429fa2d06b7637b0834fb6f7621f8f2f",
+  "l1_4778439.json": "1640badd409d6c4c9a3bc164add99029b468bbc46f3797b3144244e43ef4cde0",
+  "l1_5690362.json": "8a65556a8ea752707b4b40dc7d27f89eeabb67996de91082d201a96183bb9017",
+  "l1_6535161.json": "c847e87797967b2f1cb0f1e0d4790f2fb841ee8750841b8d66ce80e3cac1a483",
+  "l3_1078668.json": "3669f25b42b85311c54d03fb0b2b8e8b7ca6f2fecbc2da874bad47782158875d",
+  "l3_1083314.json": "46ee4d2d82833464e7d7d3c42b11dfa2e70bbfd9b92dcdf2687ca8162d9cbf68",
+  "l3_1584165.json": "5a7476a6917cc4ef2117584330d54146b9abbc66db2f9b63d60b3eb01c7edb5c",
+  "l3_1587380.json": "40a0512b0316b283435968454bdf0b6e6a05d921d2ac3c83c2adb01be1963f4a",
+  "l3_1591487.json": "11eca82edbdc598bd8014c413005c2e19cf78cd3ab54fdd9cac2fdfd60196f66",
+  "l3_1591495.json": "f8d6aa66b70ec1960599133e44276b269b9595abc08108c10473bf3078d288bc",
+  "l3_1717121.json": "4718d2b9843d9d710d5f644983ed8d668caff9d7c195475e84e204f1cc6755da",
+  "l3_1725730.json": "f53698eece2e9b01c84303a242a4438365440bd641ba5438a323506517e0c74b",
+  "l3_1771441.json": "e50801f5a82e2a4c307f74c0eac8ab34594bf2491f08a0497632264375b64d8b",
+  "l3_1868541.json": "fcc5503ccb941c730a12e22951b8e1955bc2c97cdb413833f88f5ddd6205e10b",
+  "l3_36675.json": "c0584c663237e4813c962608f9e61b3dd9e278ca81854da9af8dbbc22b1e8083",
+  "l3_406883.json": "47a2d4251af0333c11220ca741f62eb420718fe4eba64faed135f965c272afde"
+ }
+}

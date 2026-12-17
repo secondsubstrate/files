@@ -1,0 +1,46 @@
+URL: https://cms.wellcome.org/sites/default/files/2023-06/Connectomics-scaling-up-connectomics_0.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; report page https://wellcome.org/insights/reports/scaling-connectomics is dated 21 June 2023)
+---
+technology might be able to deliver a connectome, but the
+      timescales and costs remain uncertain. In the short to medium term,
+      targeted investment to develop key technologies and strategies
+      across the connectomics pipeline are still necessary both to de-risk
+      the project and reduce the uncertainty in costs and timelines.
+   2 	A whole mouse connectome should be a flagship goal on a
+       10–15-year timeline. However, this should be part of a broader effort
+       to develop a connectomics ecosystem. Whole smaller brains (as well
+       as small pieces of mouse brain) should be used as stepping stones;
+       this will drive technology development and demonstration at all
+[...]
+The recent advent of fly connectomes, following several decades of
+intense work on the structure and function of Drosophila brain circuits and
+behaviour, has clearly had a transformative impact. This process is still
+ongoing since finished connectomes for the adult brain and nerve cord are
+only expected over the next year. While many early adopters are already
+contributing to the completion and analysis of these datasets, the majority
+are limited to the partial hemibrain connectome (Scheffer et al., 2020).
+[...]
+A mouse brain connectome would therefore be an invaluable resource
+to a wide sector of the research community. As a terrestrial mammal and
+common disease model, it would be a significant step closer to humans,
+whose 3,000x larger brains will likely remain off limits to connectomics for
+several decades. In contrast, the mouse brain, while 500 times the volume
+imaged with today’s state of the art, is both tempting and appears
+technologically within reach. Therefore the question is not whether
+[...]
+important practical implications for how technology should be deployed.
+
+A whole mouse connectome should be a goal on a 10–15
+year timeline. However, it is crucial that this is part of a
+broader effort to develop a connectomics ecosystem.
+There is almost universal agreement that a mouse connectome will be both
+useful and expensive. As with many things, the debate is principally at
+what point the utility exceeds the expense. If a mouse connectome could
+be delivered for a total cost of 20 million dollars over the next 5 years,
+we should start today. If the price tag were 20 billion dollars, enthusiasm
+would naturally be muted. The cost of the first mouse connectome will
+[...]
+and the best justification for the eventual investment required to obtain
+a whole mouse connectome. Finally, although a mouse connectome is
+probably still a decade off, we should think carefully about what we will
+do when we have one. Data analysis will be a major challenge. It therefore

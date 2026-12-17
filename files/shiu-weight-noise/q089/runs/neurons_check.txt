@@ -1,0 +1,9 @@
+neu_sugar: 21 neurons
+neu_bitter: 21 neurons
+neu_ir94e: 18 neurons
+id_mn9: 720575940660219265
+Shilo cache/neurons.json sha256 71922186a520f4b5af2e7938596dd9503b4ad30df2f1f98ddace1d6580782bd9
+neu_sugar: identical to Shilo (IDs and order): True
+neu_bitter: identical to Shilo (IDs and order): True
+neu_ir94e: identical to Shilo (IDs and order): True
+id_mn9 identical to Shilo: True

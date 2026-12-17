@@ -1,0 +1,8 @@
+series,years_per_10x,basis,note
+"Consumer graphics cards, peak FP32 per $ (2025 $), best at each year end 2008-2025",11.88,least squares over 18 year-end values,sample not exhaustive: a missing card could move the frontier either way
+"Consumer graphics cards, peak FP32 per $ (2025 $), record-setting cards",11.31,"least squares over 14 record-setting cards, 2007-11-15 to 2025-06-05",
+"Consumer graphics cards, peak FP32 per $ (2025 $), best of 2008 to best of 2025",12.05,"ATI Radeon HD 4850 ($199, 2008-06-25) -> AMD Radeon RX 9060 XT 8 GB ($299, 2025-06-05)",
+"TOP500 No. 1, Rmax, every list",4.34,"least squares, 60 lists, 1997-06 to 2026-11",
+"Moravec's own table, MIPS per 1997 $, record-setting machines 1990-1997",4.72,13 machines,the 1998 paper: 'computer performance in the late 1990s seems to be doubling every 12 months'
+"Needed by Kurzweil's $1,000 dates: 1e12 by 2009 (K99a) to 2e16 by 2023 (K01b), in 2001 $",3.24,"both thresholds per $1,000 of 2001",what the forecasts needed
+Assumed by Moravec 1998: doubling every 12 months,3.32,'doubling every 12 months',what the forecast assumed

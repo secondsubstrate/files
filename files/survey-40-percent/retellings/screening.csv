@@ -1,0 +1,49 @@
+id,url,included,reason
+C01,https://osf.io/preprints/psyarxiv/keq7w_v1,yes,
+C02,https://neurobiology.substack.com/p/how-likely-is-brain-preservation,yes,
+C03,https://www.theguardian.com/science/2024/dec/01/with-brain-preservation-nobody-has-to-die-meet-the-neuroscientist-who-believes-life-could-be-eternal,yes,
+C04,https://www.psychologytoday.com/us/blog/your-internet-brain/202412/we-still-dont-know-what-memories-are-made-of,yes,
+C05,https://www.iflscience.com/can-we-live-forever-how-digitizing-the-connectome-could-preserve-us-indefinitely-77130,yes,
+C06,https://www.thetimes.com/uk/science/article/should-you-freeze-your-brain-these-scientists-think-its-worth-a-shot-2tlr6sd7r,no,"The Times (2024): paywalled, text not retrieved."
+C07,https://preservinghope.substack.com/p/the-memory-decoding-challenge,yes,
+C08,https://www.iflscience.com/can-a-brain-be-preserved-and-uploaded-neuroscientist-survey-reveals-surprising-40-percent-probability-that-yes-it-could-79775,yes,
+C09,https://futurism.com/neoscope/neuroscientists-memories-dead-brains,yes,
+C10,https://gizmodo.com/this-survey-asked-neuroscientists-if-memories-can-be-extracted-from-the-dead-heres-what-they-said-2000622267,yes,
+C11,https://medicalxpress.com/news/2025-06-neuroscientists-steadfastly-uncertain-brain-encodes.html,yes,
+C12,https://sciencenewstoday.org/what-are-memories-made-of-if-even-neuroscientists-cant-agree,yes,
+C13,https://www.lesswrong.com/posts/57RHfyshWcJnPmgcv/neuroscientist-survey-says-p-brain-preservation-works-is,yes,
+C14,https://www.news-medical.net/news/20250821/Neuroscientists-split-on-whether-memories-can-be-extracted-from-preserved-brains.aspx,yes,
+C15,https://preservinghope.substack.com/p/according-to-doctors-how-feasible,yes,
+C16,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0348216,yes,
+C17,https://www.popularmechanics.com/science/a69989900/upload-your-brain,yes,
+C18,https://kantenna.com/topic/whole-brain-emulation-memory-after-death-eternal-life,yes,
+C19,https://arxiv.org/abs/2510.15745,no,State of Brain Emulation Report 2025: no number from this survey.
+C20,https://press.asimov.com/articles/brains,no,Asimov Press: no number from this survey.
+C21,https://alleninstitute.org/news/how-far-are-we-from-a-human-brain-simulation-and-what-does-that-mean-for-science,no,Allen Institute: no number from this survey.
+C22,https://gizmodo.com/neurosurgeons-are-weirdly-optimistic-about-cryonics-for-life-extension-survey-finds-2000761355,no,Gizmodo (physicians' survey): no number from the neuroscientists' survey.
+C23,https://www.epocrates.com/online/article/1-in-4-doctors-say-brain-preservation-after-death-could-work,no,Epocrates (physicians' survey): no number from the neuroscientists' survey.
+C24,https://www.lesswrong.com/posts/nhL92v8hpfFpbyb3q/brain-preservation-as-existential-risk-reduction,yes,
+C25,https://cryonicssociety.org/could-cryonics-reduce-the-danger-of-ai,yes,
+C26,https://mcgovern.mit.edu/2026/09/02/can-and-should-consciousness-be-uploaded-to-a-machine,no,MIT McGovern: no number from this survey.
+C27,https://newhumanist.org.uk/articles/afterlife-freeze-and-upload,no,"New Humanist (also Eurozine): cites the 2125 timeline and the physicians' 25.5%, not 40/41/62."
+C28,https://www.iflscience.com/could-a-human-brain-be-preserved-and-brought-back-in-the-future-us-doctor-survey-estimates-a-255-percent-probability-it-could-work-85137,no,"IFLScience (physicians' survey story): original of C30, same sentence; counted once (C30, whose saved text has no link markup inside the sentence)."
+C29,https://talkred.com/2026/11/could-preserved-human-brains-one-day-return-u-s-doctors-put-the-odds-at-a-stunning-25-5,yes,
+C30,https://www.discovermagazine.com/reviving-a-preserved-human-brain-may-sound-far-fetched-but-doctors-estimate-a-25-5-percent-chance-49980,yes,
+C31,https://wisevoter.com/world/us/2026/11/19/physicians-doubt-brain-preservation-revival-survey,yes,
+C32,https://thequietbreakthrough.com/articles/doctors-put-the-odds-that-a-preserved-brain-could-be-revived-at-one,no,The Quiet Breakthrough (physicians' survey): no number from the neuroscientists' survey.
+C33,http://cryonicssociety.org/futurenews?p=29,no,"Cryonics Society FutureNews index page: reports results of the physicians' survey (median 25.5%, about 28 percent finding it plausible); no section 4 number (full page read on re-fetch; see protocol deviation 9)."
+C34,https://www.nature.com/articles/s44287-026-00320-8,no,Nature Reviews Electrical Engineering (digital twin brains): no number from this survey.
+C35,https://link.springer.com/article/10.1186/s12910-026-01586-1,no,"BMC Medical Ethics 2026: reports results of the physicians' survey (median 25.5%, 27.9% and 47.0% plausibility shares); no section 4 number (full text read on re-fetch; see protocol deviation 9)."
+C36,https://arxiv.org/abs/2507.17274,no,Practitioner forecasts of biostasis (arXiv 2507.17274): 40/41/62 figures belong to its own survey.
+C37,https://arxiv.org/abs/2611.00186,no,Neurons Are All You Need (arXiv 2611.00186): cites the article without a number.
+C38,https://www.mdpi.com/2673-6756/5/2/16/htm,yes,
+C39,https://doi.org/10.1073/pnas.2610776123,no,PNAS 2026 global survey: publisher page not retrievable; read at PubMed Central and counted as C47.
+C40,https://www.mdpi.com/1422-0067/27/13/6090/htm,no,"IJMS 2026: cites the survey for 'over 70% of 312 neuroscientists' on how memories are maintained, not 40/41/62 (full text read on re-fetch; see protocol deviation 9)."
+C41,https://www.lesswrong.com/posts/3i5GMhpGbDwef9Rns/nectome-all-that-i-know,no,LessWrong 'Nectome: all that I know': 40% figures unrelated to this survey.
+C42,https://medrxiv.org/content/10.64898/2025.12.03.25341583v1.full,no,medRxiv preprint of C16: same sentence; counted once (C16).
+C43,https://preservinghope.substack.com/p/id-accepted-losing-my-husband-until,yes,
+C44,https://mintresearch.org/newsletters/yinai/2026-08-28/,yes,
+C45,https://www.cryodao.org/project/neuroscience-of-learning-and-memory-study-for-brain-preservation,no,"CryoDAO project page: gives a 40% median, but the date of that passage could not be established (project initiated 20.8.2024; page undated)."
+C46,https://www.taipeitimes.com/News/feat/archives/2024/12/03/2003827865,no,Taipei Times: reprint of C03 (same sentence); counted once.
+C47,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389498/,yes,
+C48,https://www.lesswrong.com/posts/Ek4Qk6iyKv9MNF8QD/i-d-accepted-losing-my-husband-until-others-started-getting,no,LessWrong linkpost of C43 (same story); counted once.

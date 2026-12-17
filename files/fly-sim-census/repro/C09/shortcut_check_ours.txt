@@ -1,0 +1,17 @@
+per condition, median over 10 seeds. direct = share of sensory output weight landing on descending neurons;
+hops = median shortest path sensory->DN; h1/h2/h3 = normalised input influence reaching DNs in 1/2/3 steps
+--- smell
+  A: direct 0.0001  hops 3.0  h1 0.0067  h2 0.1934  h3 0.3785
+  N1: direct 0.1067  hops 1.0  h1 7.3063  h2 6.1015  h3 4.2216
+  N2: direct 0.1065  hops 1.0  h1 7.0282  h2 5.3508  h3 3.9026
+  N3: direct 0.0631  hops 1.0  h1 6.0820  h2 6.5541  h3 4.4357
+--- vision
+  A: direct 0.3814  hops 2.0  h1 10.9325  h2 3.7790  h3 1.8913
+  N1: direct 0.1078  hops 2.0  h1 2.4480  h2 2.0040  h3 1.3658
+  N2: direct 0.1279  hops 2.0  h1 2.8135  h2 2.3299  h3 1.5894
+  N3: direct 0.2111  hops 2.0  h1 1.2099  h2 1.3200  h3 1.1866
+--- taste
+  A: direct 0.1213  hops 2.0  h1 4.7626  h2 3.2532  h3 1.8178
+  N1: direct 0.1126  hops 1.0  h1 4.2323  h2 2.9568  h3 2.0747
+  N2: direct 0.0933  hops 2.0  h1 3.4353  h2 3.1337  h3 2.1194
+  N3: direct 0.0655  hops 2.0  h1 0.6944  h2 0.6893  h3 0.5024

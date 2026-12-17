@@ -1,0 +1,33 @@
+row,code,A,B,final,reason
+5,SELF,1,0,1,SELF definition includes wanting to avoid one's own death; fear of own death is given as the reason
+22,SELF,1,0,0,rule 4: the answer itself doubts the upload would be the respondent; benefit is to the upload
+22,OTHER,0,1,1,"with SELF removed, the reason in favour (growth, no suffering for the upload) fits no code"
+43,SELF,1,0,1,SELF definition: immortality stated as a reason for the choice counts as wanted
+43,NONE,0,1,0,follows from SELF
+55,SELF,1,0,0,rule 4 (changed after the independent check): curiosity about the process is not clearly a wish for one's own life or experience to go on
+55,OTHER,0,1,1,follows
+44,CLOSE,1,0,1,"CLOSE definition lists their grief; the bereaved left behind are close people (rule 3 met); kept after the independent check questioned it under rule 3 (without this row: 7 in all, 1 among No)"
+44,RISK,0,1,0,"RISK covers harm to society, not grief of the bereaved (that is CLOSE)"
+15,LEGACY,1,0,0,rule 4: who would benefit is not stated
+58,LEGACY,1,0,1,"rule 1: benefit to society is the stated consideration, even as a reason against"
+79,LEGACY,0,1,0,"rule 4: text unclear, neither benefit nor risk is clear"
+79,RISK,1,0,0,rule 4: as above
+79,OTHER,0,0,1,"with LEGACY and RISK removed, the answer still gives a reason; added by reconciliation"
+75,FINITE,1,0,0,"rule 4: states death is final, not that life should end or that longer life is unwanted"
+75,OTHER,0,1,1,follows
+76,FINITE,1,0,0,"rule 4: tiredness with the world in old age, not an explicit rejection of longer life"
+76,OTHER,0,1,1,follows
+78,OTHER,0,1,1,a second reason (own mental health) fits no code
+74,OTHER,0,1,0,choosing one's fate rather than dying is covered by SELF; nothing left over
+12,NOT_ME,1,0,0,"rule 4: says death stays inevitable, not that the upload would not be the respondent"
+12,OTHER,0,1,1,follows
+56,NO_BODY,1,0,0,code what is written: the literal text rejects an embodied existence; coder A had assumed a typo
+56,OTHER,0,1,1,follows
+63,NO_BODY,1,0,1,NO_BODY definition: being trapped in technology is an unappealing existence without a body
+63,RISK,0,1,0,no named risk or harm
+63,UNSURE,0,1,1,UNSURE definition: the answer says the respondent is not sure whether they would want it
+70,NO_BODY,1,0,1,objection that one could not live without a body = not a real life (NO_BODY definition)
+70,UNSURE,0,1,0,"the questions are objections, not a request for more information"
+20,RISK,0,1,1,RISK definition includes consequences for society; the answer names progress of the future
+26,NONE,1,0,0,the answer gives a reason (no need)
+26,OTHER,0,1,1,follows

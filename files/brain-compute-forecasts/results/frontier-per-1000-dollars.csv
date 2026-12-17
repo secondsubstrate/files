@@ -1,0 +1,6 @@
+as_of,fp32_per_1000_usd2005,fp32_card,fp16m_per_1000_usd2005,fp16m_card,lowfp_per_1000_usd2005,lowfp_card
+end of 2009,9.675e+12,"ATI Radeon HD 4770 ($109, 2009-04-28)",,,,
+end of 2019,3.895e+13,"AMD Radeon RX 580 4 GB ($199, 2017-04-18)",1.95e+14,"NVIDIA GeForce RTX 2060 ($349, 2019-01-15)",,
+end of 2020,5.644e+13,"NVIDIA GeForce RTX 3080 ($699, 2020-09-17)",2.258e+14,"NVIDIA GeForce RTX 3080 ($699, 2020-09-17)",,
+end of 2023,1.261e+14,"AMD Radeon RX 7600 ($269, 2023-05-25)",8.568e+14,"Intel Arc A580 ($179, 2023-10-10)",1.238e+15,"NVIDIA GeForce RTX 4090 ($1599, 2022-09-20 FP8)"
+end of 2025,1.411e+14,"AMD Radeon RX 9060 XT 8 GB ($299, 2025-06-05)",8.568e+14,"Intel Arc A580 ($179, 2023-10-10)",3.385e+15,"NVIDIA GeForce RTX 5060 ($299, 2025-05-19 FP4)"

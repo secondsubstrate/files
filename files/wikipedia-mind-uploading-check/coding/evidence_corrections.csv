@@ -1,0 +1,3 @@
+id,evidence,why
+W14,"r7: ""Given the complexities and conceptual issues of consciousness we will not examine criteria 6abc""; Table 10 (""Estimates of computational capacity of the human brain"") lists (Kurzweil, 1999) at level 4: 100 billion neurons, 1,000 connections, 200 calculations per second",Coder 1 wrote 'Table 7'; the estimate is in Table 10 (review pass 2).
+W23,"r30 (Sandberg 2013, Springer chapter): the publisher's pages returned a 39-word challenge page to our fetcher, the DOI led to the same, and the author's site did not answer; no open copy found",Coder 1 wrote 'preview only' and 'an aggregator tried'; the fetch log shows a challenge page and a failed author-site request (review pass 2).

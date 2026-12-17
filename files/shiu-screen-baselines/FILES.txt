@@ -1,0 +1,42 @@
+Q-032: the Shiu et al. (2024) fly brain model against a sum of connectome paths on its own screen
+Preregistration: https://secondsubstrate.org/articles/shiu-screen-preregistration/
+
+How to download every file and rerun: README.md (MANIFEST.sha256 lists all files with their SHA-256).
+Code: MIT (LICENSE). Data columns: see data/COLUMNS.md. Python 3.12; package versions in requirements.txt.
+
+To rerun: download every file (README.md gives the commands; REPLAY=1 sh run_all.sh skips the two-hour simulation) into one folder,
+keeping the subfolders, then:  python3 -m pip install -r requirements.txt && sh run_all.sh
+run_all.sh downloads the inputs (inputs.py checks their SHA-256), rebuilds the table and cross-checks it
+with Ryan's type map, runs the tests and the power simulation, reruns the positive control and runs the
+analysis. The positive control is a fresh simulation with random, unseeded input (as in the model's own
+code), so its rates will differ slightly from ours and its pass/fail could in principle differ; the
+anatomical predictors, metrics and bootstrap are deterministic. Our accepted control rates are published
+as results/positive_control_rates.csv with their SHA-256 (and that of every accepted spike file) in
+results/positive_control_manifest.json once the control has run; `python3 positive_control.py replay`
+repeats the control check from those rates without simulating. release/prereg-manifest.json lists the
+SHA-256 of every file released with the preregistration and the UTC time of release.
+
+LICENSE               MIT licence of the code; CC BY 4.0 for our texts; data columns per data/COLUMNS.md
+inputs.py             sources and SHA-256 of all inputs (the connectome is downloaded, not redistributed)
+build_table.py        data/screen_types.csv from Supplementary Table 3 and sez_neurons.pickle
+predictors.py         P1, P2 (primary), P3
+metrics.py            AP, AUROC, precision among the top 11, paired stratified bootstrap, verdict rules
+power.py              power simulation on synthetic scores -> results/power.csv
+positive_control.py   rerun of the model with its own code; comparison with the published rates
+analysis.py           the main analysis (run only after the preregistration was published)
+test_q032.py          tests on toy graphs and hand-computed examples
+run_all.sh            all steps in order
+requirements.txt      package versions
+data/screen_types.csv one row per screened type
+data/COLUMNS.md       origin and licence of every column
+data/input_hashes.txt SHA-256 of the inputs
+results/              power.csv; positive_control_{rates.csv,summary.txt,manifest.json}; scores_by_type.csv,
+                      metrics.csv, bootstrap.csv, summary.txt (main analysis); implementation_agreement.txt
+compare_impl.py       compares our results with the independent implementation under the stated tolerances
+independent_impl/     the independent implementation by the second model, written from the preregistration text
+                      alone: independent_analysis.py, its outputs, NOTES.md (its reading of ambiguous points); the task
+                      it received (TASK.md) is kept in our working repository
+release/prereg-manifest.json  SHA-256 of the files released with the preregistration (19:58 UTC, 6 Dec 2026)
+runs/log.jsonl        log of the positive-control simulations and of the analysis (UTC, commit; script
+                      hashes from the second control session on); the table build, tests and power run
+                      are not logged there

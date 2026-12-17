@@ -1,0 +1,6 @@
+URL: https://www.science.org/content/article/complete-map-fruit-fly-brain-circuitry-unveiled
+Retrieved: 2026-12-07 (science.org refuses both direct download and the Keenable fetcher; passage as shown in the Keenable search index of this page)
+---
+Rodrigo Pérez Ortega, 'Complete map of fruit fly brain circuitry unveiled', Science news, 2 October 2024
+
+Researchers predict the technology developed for FlyWire—in particular, the integration of AI with crowdsourcing for proofreading—will help speed similar projects. The zebrafish connectome is expected to be finished in the next few years. And Helmstaedter predicts mouse and human brains (with approximately 500 and 600,000 times more neurons, respectively, than the fly’s) could come after that: “In the next decade, we’ll see tremendous progress, and possibly the first full whole mammalian brain connectome.”

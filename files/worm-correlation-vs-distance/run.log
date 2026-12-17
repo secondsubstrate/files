@@ -1,0 +1,43 @@
+Tue Dec  8 20:59:59 UTC 2026
+reproduction ok {
+ "n_no": 18536,
+ "n_uni": 1240,
+ "n_bi_c": 180,
+ "n_bi_e": 128,
+ "hl_no_vs_uni": -0.015661212385618805,
+ "U_no_vs_uni": 10286460.0,
+ "p_no_vs_uni": 5.80375214555597e-10,
+ "hl_no_vs_bi_c": -0.014288537641086138,
+ "U_no_vs_bi_c": 1520228.0,
+ "p_no_vs_bi_c": 0.040194294555136345,
+ "hl_bi_c_vs_bi_e": -0.05212249762154965,
+ "U_bi_c_vs_bi_e": 8918.0,
+ "p_bi_c_vs_bi_e": 0.0007305059389743275,
+ "median_no": 0.09627988749308775,
+ "median_uni": 0.11395417690076576,
+ "median_bi_c": 0.11464459935514662,
+ "median_bi_e": 0.1721309368400386
+}
+primary done
+secondary done
+{
+ "primary/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "primary/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "primary/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "primary/uni": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "primary/bi_c": "1b: the difference survives within distance strata; distance does not account for it",
+ "class_pairs/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "class_pairs/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "class_pairs/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "neuron_distance/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "neuron_distance/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "neuron_distance/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "strata_50/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "strata_50/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "strata_50/elec": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "baseline_only/any": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "baseline_only/chem": "1a: the difference survives within distance strata, but distance accounts for part of it",
+ "baseline_only/elec": "1a: the difference survives within distance strata, but distance accounts for part of it"
+}
+nice -n 10 .venv/bin/python analysis.py  372.18s user 14.93s system 77% cpu 8:22.66 total
+Tue Dec  8 21:08:21 UTC 2026

@@ -1,0 +1,75 @@
+kind,id,url,date,method,http,words
+texts,C01,https://www.lesswrong.com/posts/MnroTdcCCZoFSXEHy/a-case-that-whole-brain-emulation-research-is-net-harmful-by,2026-12-07,forum-graphql,200,8985
+texts,C02,https://www.lesswrong.com/posts/STbrbCypsobBwaghf,2026-12-07,forum-graphql,200,11850
+sources,SOBE2025,https://arxiv.org/pdf/2510.15745,2026-12-07,curl+pdftotext,200,51151
+sources,WIRED2026,https://archive.is/20260721221950/https://www.wired.com/story/jeff-bezos-is-funding-a-wild-hunt-for-the-brains-core-algorithm/,2026-12-07,curl,200,103
+sources,FLOURISH,https://flourishlabs.ai/,2026-12-07,curl,200,28
+sources,ASTERA,https://astera.org/neuroscientist-doris-tsao-joins-astera-to-lead-its-new-neuroscience-program/,2026-12-07,curl,200,1302
+sources,LAPPALAINEN2024,https://www.nature.com/articles/s41586-024-07939-3,2026-12-07,curl,200,17047
+sources,COWLEY2024,https://www.nature.com/articles/s41586-024-07451-8,2026-12-07,curl,200,28468
+sources,SCHONS_ASIMOV,https://press.asimov.com/articles/brains,2026-12-07,curl,200,6125
+sources,GERSHMAN2024,https://gershmanlab.com/pubs/NeuroAI_critique.pdf,2026-12-07,curl+pdftotext,200,3660
+sources,HOLLER2021,https://www.nature.com/articles/s41586-020-03134-2,2026-12-07,curl,200,5748
+sources,SOBE2025_final,https://brainemulation.mxschons.com/assets/State-of-Brain-Emulation-Report-2025.pdf,2026-12-07,curl+pdftotext,200,75770
+texts,C08,https://alignmentforum.org/posts/ybmDkJAj3rdrrauuu/connectomics-seems-great-from-an-ai-x-risk-perspective,2026-12-07,forum-graphql,200,3433
+texts,C07,https://www.lesswrong.com/posts/PTkd8nazvH9HQpwP8/building-brain-inspired-agi-is-infinitely-easier-than,2026-12-07,forum-graphql,200,2279
+texts,C04,https://aisafety.info/questions/7605,2026-12-07,curl,200,478
+texts,C10,https://intelligence.org/files/SS11Workshop.pdf,2026-12-07,curl+pdftotext,200,1976
+texts,C05,https://carboncopies.org/Events/Workshops/Topic/AISafety/Summary,2026-12-07,curl,200,3317
+texts,C03,https://80000hours.org/problem-profiles/whole-brain-emulation,2026-12-07,curl,200,1289
+texts,C14,https://alexmennen.com/index.php/2016/08/17/superintelligence-via-whole-brain-emulation,2026-12-07,curl,404,0
+texts,C13,https://blog.amaranth.foundation/p/towards-magnanimous-agi,2026-12-07,curl,200,1639
+texts,C11,https://foresight.org/wp-content/uploads/2025/10/2023-WBE-Workshop-Report-s17.pdf,2026-12-07,curl+pdftotext,200,7227
+texts,C12,https://en.wikipedia.org/wiki/Brain_upload,2026-12-07,curl,200,11136
+texts,C06,https://arxiv.org/pdf/2411.18526,2026-12-07,curl+pdftotext,200,73063
+texts,C17,https://aisafety.info/questions/8GJ3/Will-whole-brain-emulation-arrive-before-other-forms-of-AGI,2026-12-07,curl,200,548
+texts,C18,https://lesswrong.com/posts/K8jyKcDQbfBjmiAoM/on-restraining-ai-development-for-the-sake-of-safety,2026-12-07,forum-graphql,200,18840
+texts,C09,https://informatica.si/index.php/informatica/article/view/1874/1101,2026-12-07,curl+pdftotext,200,6040
+texts,C20,https://lesswrong.com/posts/4MeomxkQ8KEzsLKTW/exploring-whole-brain-emulation,2026-12-07,forum-graphql,200,471
+texts,C15,https://thekurzweillibrary.com/if-uploads-come-first,2026-12-07,curl,200,7299
+texts,C16,https://arxiv.org/pdf/2508.00536v1,2026-12-07,curl+pdftotext,200,32037
+texts,C21,https://lesswrong.com/posts/HX8F7uueCq3G3ESM2/my-current-thoughts-on-the-ai-strategic-landscape,2026-12-07,forum-graphql,200,4324
+texts,C22,https://lesswrong.com/posts/FEFQSGLhJFpqmEhgi/does-davidad-s-uploading-moonshot-work,2026-12-07,forum-graphql,200,7668
+texts,C23,https://alignmentforum.org/posts/kBgySGcASWa4FWdD9/paths-and-waystations-in-ai-safety-1,2026-12-07,forum-graphql,200,5184
+texts,C24,https://alignmentforum.org/posts/4basF9w9jaPZpoC8R/intro-to-brain-like-agi-safety-1-what-s-the-problem-and-why,2026-12-07,forum-graphql,200,8565
+texts,C27,https://arxiv.org/html/1805.01109v2,2026-12-07,curl,200,14049
+texts,C25,https://forum.effectivealtruism.org/posts/ySCqffZTKtZp97JFB,2026-12-07,curl,429,0
+texts,C19,https://lesswrong.com/lw/1s3/hedging_our_bets_the_case_for_pursuing_whole,2026-12-07,curl,200,24018
+texts,C26,https://forum.effectivealtruism.org/posts/Ayu5im98u8FeMWoBZ,2026-12-07,curl,429,0
+texts,C30,https://arxiv.org/html/2510.12844,2026-12-07,curl,404,0
+texts,C31,https://philarchive.org/archive/MANEAM-4,2026-12-07,curl,403,0
+texts,C35,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6541058,2026-12-07,curl,403,0
+texts,C33,https://lesswrong.com/posts/qgttsmkESTwjjEE4E/the-state-of-brain-emulation-report-2025-launched,2026-12-07,forum-graphql,200,1230
+texts,C32,https://lesswrong.com/posts/wByPb6syhxvqPCutu/8-examples-informing-my-pessimism-on-uploading-without,2026-12-07,forum-graphql,200,3477
+texts,C28,https://arxiv.org/pdf/2409.07878.pdf,2026-12-07,curl+pdftotext,200,14980
+texts,C34,https://press.asimov.com/articles/brains,2026-12-07,curl,200,6125
+texts,C37,https://direct.mit.edu/daed/article/155/1-2/122/137112/From-Pixels-to-Minds-Mapping-amp-Understanding-the,2026-12-07,curl,403,0
+texts,C36,https://alignment.miraheze.org/wiki/Whole_brain_emulation,2026-12-07,curl,200,499
+texts,C38,https://arxiv.org/pdf/2611.38988,2026-12-07,curl+pdftotext,200,6352
+texts,C14,https://www.lesswrong.com/posts/jMKZKc2GiFGegRXvN/superintelligence-via-whole-brain-emulation,2026-12-07,forum-graphql,200,954
+texts,C25,https://forum.effectivealtruism.org/posts/ySCqffZTKtZp97JFB/digital-people-could-make-ai-safer,2026-12-07,curl,429,0
+texts,C26,https://forum.effectivealtruism.org/posts/Ayu5im98u8FeMWoBZ/my-personal-cruxes-for-working-on-ai-safety,2026-12-07,curl,429,0
+texts,C19,https://www.lesswrong.com/posts/v5AJZyEY7YFthkzax/hedging-our-bets-the-case-for-pursuing-whole-brain-emulation,2026-12-07,forum-graphql,200,929
+texts,H01,https://www.lesswrong.com/posts/evtKwDCgtQQ7ozLn4/randal-koene-on-brain-understanding-before-whole-brain,2026-12-07,forum-graphql,200,835
+texts,C25,https://www.lesswrong.com/posts/ySCqffZTKtZp97JFB,2026-12-07,curl,404,0
+texts,C25,https://forum.effectivealtruism.org/posts/ySCqffZTKtZp97JFB/digital-people-could-make-ai-safer,2026-12-07,keenable (excerpts),200,640
+sources,LW_PRAGMATISM,https://www.lesswrong.com/posts/yaz8nx4ogZmiqHzt7/what-just-happened-pragmatism-and-pessimization,2026-12-07,forum-graphql,200,9816
+sources,LW_CELEGANS,https://www.lesswrong.com/posts/mHqQxwKuzZS69CXX5/whole-brain-emulation-no-progress-on-c-elegans-after-10,2026-12-07,forum-graphql,200,1635
+sources,NMI2020,https://www.nature.com/articles/s42256-020-0187-0,2026-12-07,curl,200,4377
+sources,WIRED2026,https://www.wired.com/story/jeff-bezos-is-funding-a-wild-hunt-for-the-brains-core-algorithm/,2026-12-07,keenable (extraction prompt),200,173
+sources,ROADMAP2008,https://futureofhumanityinstitute.org/s/2008-3.pdf,2026-12-07,curl+pdftotext,200,48171
+sources,SHULMAN_SALAMON2011,https://slideserve.com/latona/whole-brain-emulation-as-a-platform-for-creating-safe-agi,2026-12-07,curl,403,0
+sources,SANDBERG2014_MC,http://www.aleph.se/papers/Monte%20Carlo%20model%20of%20brain%20emulation%20development.pdf,2026-12-07,curl,404,0
+sources,NEUROTECH2023,https://www.lesswrong.com/posts/KQSpRoQBz7f6FcXt3/distillation-of-neurotech-and-alignment-workshop-january-1,2026-12-07,forum-graphql,200,4304
+sources,SANDBERG2014_MC,https://futureofhumanityinstitute.org/s/2014-1.pdf,2026-12-07,curl+pdftotext,200,4157
+sources,HANSON2024,https://x.com/robinhanson/status/1822071348992303350,2026-12-07,keenable (extraction prompt),200,46
+sources,KARPINSKI2018,https://www.sciencedirect.com/science/article/pii/S0160289616303324,2026-12-07,keenable (extraction prompt),200,35
+sources,ELIFE2015,https://api.elifesciences.org/articles/07582,2026-12-07,elife-api,200,12833
+sources,LU2023_FULL,https://arxiv.org/pdf/2308.01241,2026-12-07,curl+pdftotext,200,9396
+sources,OROURKE2012,https://pmc.ncbi.nlm.nih.gov/articles/PMC3670986/,2026-12-07,curl,200,14727
+sources,KOENE_BI103,https://braininspired.co/podcast/103/,2026-12-07,audio + AI transcription (local),200,859
+sources,YUDKOWSKY2016,https://www.youtube.com/watch?v=EUjc1WuyPT8,2026-12-07,audio + AI transcription (local),200,1087
+sources,SHULMAN_SALAMON2011,https://www.youtube.com/watch?v=Cul4-p7joDk,2026-12-07,audio + AI transcription (local),200,1573
+sources,MCINTYRE2023,https://www.youtube.com/watch?v=sJQtDLNqZz8,2026-12-07,audio + AI transcription (local),200,1566
+sources,NEUROTECH2023_FIG2,"https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/KQSpRoQBz7f6FcXt3/bcpeslpn1a2xvrojd5y6",2026-12-07,image read by the worker,200,0
+sources,OROURKE2012,https://pmc.ncbi.nlm.nih.gov/articles/PMC3670986/,2026-12-07,curl,200,14727

@@ -1,0 +1,72 @@
+source,decision,case,reason
+/articles/anatomical-gift-and-hipaa-preserved-brains/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/brain-bank-consent-forms/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/brain-compute-forecasts-scorecard/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/brain-simulation-forecasts-scorecard/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/connectome-forecasts-scorecard/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/emulation-and-ai-risk-premises/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/example-draft/,exclude,,"draft, never published"
+/articles/fly-connectome-simulations-census-2026/,exclude,,reruns reproduce published numbers of simulated outputs or structural quantities; no comparison of a predictor against measured function
+/articles/fly-model-out-of-sample/,include,C5,Shiu et al. 2024 model on later experiments: vs always answering response
+/articles/fly-synapse-count-epsp/,include,C7,Liu et al. 2022: synapse density predicts EPSP; count alone and the mean as references (ours)
+/articles/legal-map/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/neural-data-laws-and-preserved-brains/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/oregon-assisted-dying-and-preservation/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/permutation-city-ai-column/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/reality-map/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/right-to-leave/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/right-to-leave-prior-work/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/roadmap-2008-hardware-scorecard/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/shiu-linear-preregistration/,exclude,,preregistration without results
+/articles/shiu-linear-results/,include,C5,Shiu et al. 2024 screen: model vs linear sum on its own weights
+/articles/shiu-screen-preregistration/,exclude,,preregistration without results; its results pages are screened
+/articles/shiu-screen-results/,include,C5,"Shiu et al. 2024 screen: model vs signed path sum, distance, synapse overlap"
+/articles/shiu-screen-weight-noise/,include (one comparison only),C5,"page is a weight-noise test (excluded as such) but reports the constant no answer, 92 of 106, against the model; only that comparison is used"
+/articles/sobe-2025-recording-data-notes/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/state-of-the-field-001/,exclude,,"summary/review page, no check of its own"
+/articles/state-personhood-laws-and-emulation/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/survey-40-percent-neuroscientists/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/synapse-bits-precision/,exclude,,"precision of synapse sizes, not structure to function"
+/articles/synapse-size-strength-ten-connections/,include,C8,Holler et al. 2021: synapse size predicts strength; mean of the other connections as reference (ours)
+/articles/uploading-survey-numbers/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/wikipedia-mind-uploading-check/,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/articles/worm-contact-vs-distance/,include,C2,Ravi project page: membrane contact predicts responses beyond distance and synapses; distance control shown by the author
+/articles/worm-correlation-vs-distance/,include,C4,"Atanas, Kim et al. 2023 Fig. 5A: connected neurons more correlated; matching on distance (ours)"
+/articles/worm-distance-checks/,exclude,,summary page
+/articles/worm-paths-vs-distance/,include,C3,Sale and Richardson: path operator vs direct synapses (authors) and vs distance and random diagrams (ours)
+/articles/worm-spontaneous-activity-distance/,exclude,,"the work's predictor is its measured response atlas, not the connectome: the claim does not go from structure to function (rule, item 1); kept on the page as a check set apart from the table"
+/articles/worm-wiring-or-proximity/,include,C1,"Creamer, Leifer and Pillow: connectome-constrained model vs shuffled control; our split by distance"
+/articles/zapbench-before-connectome/,exclude,,"benchmark of activity prediction, no connectome-based claim yet"
+/registry/#SS-0005,exclude,,"statement of a position, no check"
+/registry/#SS-0030,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0034,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0035,include,C1,check of the case; see table
+/registry/#SS-0037,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0045,include,C2,check of the case; see table
+/registry/#SS-0048,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0055,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0056,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0057,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0058,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0059,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0061,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0066,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0069,exclude,,"benchmark, no connectome-based claim"
+/registry/#SS-0070,exclude,,"the work's predictor is its measured response atlas, not the connectome: the claim does not go from structure to function (rule, item 1); kept on the page as a check set apart from the table"
+/registry/#SS-0071,include,C8,check of the case; see table
+/registry/#SS-0072,include,C3,check of the case; see table
+/registry/#SS-0073,exclude,,"trial search, no comparison of a model with a reference"
+/registry/#SS-0074,include,C7,check of the case; see table
+/registry/#SS-0075,include,C5,check of the case; only its unperturbed constant-answer comparison is used (see the page row)
+/registry/#SS-0076,include,C4,check of the case; see table
+/registry/#SS-0077,exclude,,"precision of synapse sizes, not structure to function"
+/registry/#SS-0078,exclude,,"information between twin synapses, not structure to function"
+/registry/#SS-0079,exclude,,"census of studies, no check of a claim"
+/registry/#SS-0080,include,C5,check of the case; see table
+/registry/#SS-0081,include,C5,check of the case; see table
+/registry/#SS-0082,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0083,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0084,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0088,include,C6,check of the case; see table
+/registry/#SS-0090,exclude,,"claim not from structure to function (law, forecasts, surveys, fiction, policy, encyclopedia)"
+/registry/#SS-0006,include (notes only),C5,kind fact; its notes report 101 of 106 against 92 of 106 for always answering no

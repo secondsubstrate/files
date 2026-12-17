@@ -1,0 +1,660 @@
+{
+ "reproduced": true,
+ "class_level_reproduced": true,
+ "n_nodes": 302,
+ "n_classes": 119,
+ "released_rows": 1131,
+ "released_rows_matched_to_nodes": 1131,
+ "n_boot": 2000,
+ "seed": 20261208,
+ "verdict": "distance does no worse than the path operator",
+ "primary": {
+  "all|allzones|auc_path": [
+   0.6372,
+   0.6002,
+   0.6692
+  ],
+  "all|allzones|auc_dist": [
+   0.7661,
+   0.7431,
+   0.7868
+  ],
+  "all|allzones|auc_direct": [
+   0.562,
+   0.5468,
+   0.5752
+  ],
+  "all|allzones|path_minus_dist": [
+   -0.1289,
+   -0.162,
+   -0.0948
+  ],
+  "unsyn|allzones|auc_path": [
+   0.6026,
+   0.565,
+   0.6402
+  ],
+  "unsyn|allzones|auc_dist": [
+   0.7563,
+   0.7322,
+   0.7781
+  ],
+  "unsyn|allzones|path_minus_dist": [
+   -0.1537,
+   -0.1902,
+   -0.114
+  ],
+  "all|allzones|strat_path": [
+   0.5552,
+   0.5216,
+   0.5871
+  ],
+  "unsyn|allzones|strat_path": [
+   0.5287,
+   0.4928,
+   0.5668
+  ],
+  "all|near|strat_path": [
+   0.5568,
+   0.5153,
+   0.5951
+  ],
+  "all|mid|strat_path": [
+   0.5734,
+   0.5105,
+   0.6351
+  ],
+  "all|far|strat_path": [
+   0.5477,
+   0.5106,
+   0.5843
+  ],
+  "all|near_minus_far|strat_path": [
+   0.0091,
+   -0.0396,
+   0.0541
+  ],
+  "unsyn|near|strat_path": [
+   0.5212,
+   0.4725,
+   0.5703
+  ],
+  "unsyn|far|strat_path": [
+   0.5326,
+   0.4957,
+   0.5718
+  ],
+  "model|M_d|auc": [
+   0.7617,
+   0.738,
+   0.783
+  ],
+  "model|M_p|auc": [
+   0.63,
+   0.5916,
+   0.6634
+  ],
+  "model|M_dp|auc": [
+   0.7678,
+   0.7437,
+   0.7901
+  ],
+  "model|INC|path_added_to_distance": [
+   0.006,
+   -0.002,
+   0.0129
+  ],
+  "model|INC|distance_added_to_path": [
+   0.1377,
+   0.1084,
+   0.1665
+  ],
+  "model|INC|path_added_to_distance_and_obs": [
+   0.0032,
+   0.0001,
+   0.0067
+  ],
+  "all|allzones|auc_path_within_obs": [
+   0.6147,
+   0.5832,
+   0.6491
+  ],
+  "all|allzones|auc_dist_within_obs": [
+   0.7398,
+   0.7138,
+   0.7664
+  ]
+ },
+ "secondary": {
+  "openworm_positions": {
+   "all|allzones|auc_path": [
+    0.6372,
+    0.6002,
+    0.6692
+   ],
+   "all|allzones|auc_dist": [
+    0.7421,
+    0.7146,
+    0.7663
+   ],
+   "all|allzones|auc_direct": [
+    0.562,
+    0.5468,
+    0.5752
+   ],
+   "all|allzones|path_minus_dist": [
+    -0.1049,
+    -0.1344,
+    -0.0747
+   ],
+   "unsyn|allzones|auc_path": [
+    0.6026,
+    0.565,
+    0.6402
+   ],
+   "unsyn|allzones|auc_dist": [
+    0.7355,
+    0.7088,
+    0.7606
+   ],
+   "unsyn|allzones|path_minus_dist": [
+    -0.1329,
+    -0.1645,
+    -0.0982
+   ],
+   "all|allzones|strat_path": [
+    0.5546,
+    0.5196,
+    0.5855
+   ],
+   "unsyn|allzones|strat_path": [
+    0.5233,
+    0.4858,
+    0.5621
+   ],
+   "all|near|strat_path": [
+    0.5483,
+    0.5119,
+    0.5794
+   ],
+   "all|mid|strat_path": [
+    0.5531,
+    0.4986,
+    0.6022
+   ],
+   "all|far|strat_path": [
+    0.5623,
+    0.5029,
+    0.6223
+   ],
+   "all|near_minus_far|strat_path": [
+    -0.0141,
+    -0.0819,
+    0.0546
+   ],
+   "unsyn|near|strat_path": [
+    0.5038,
+    0.4598,
+    0.5464
+   ],
+   "unsyn|far|strat_path": [
+    0.5429,
+    0.4863,
+    0.6051
+   ],
+   "model|M_d|auc": [
+    0.7365,
+    0.7089,
+    0.7606
+   ],
+   "model|M_p|auc": [
+    0.63,
+    0.5916,
+    0.6634
+   ],
+   "model|M_dp|auc": [
+    0.7434,
+    0.7137,
+    0.7694
+   ],
+   "model|INC|path_added_to_distance": [
+    0.0069,
+    -0.0011,
+    0.0145
+   ],
+   "model|INC|distance_added_to_path": [
+    0.1133,
+    0.0877,
+    0.1381
+   ],
+   "model|INC|path_added_to_distance_and_obs": [
+    0.0047,
+    -0.0004,
+    0.01
+   ],
+   "all|allzones|auc_path_within_obs": [
+    0.6147,
+    0.5832,
+    0.6491
+   ],
+   "all|allzones|auc_dist_within_obs": [
+    0.7235,
+    0.6967,
+    0.7515
+   ]
+  },
+  "head_only_le_200um": {
+   "all|allzones|auc_path": [
+    0.6357,
+    0.599,
+    0.668
+   ],
+   "all|allzones|auc_dist": [
+    0.747,
+    0.7221,
+    0.7679
+   ],
+   "all|allzones|auc_direct": [
+    0.561,
+    0.5455,
+    0.5743
+   ],
+   "all|allzones|path_minus_dist": [
+    -0.1113,
+    -0.1432,
+    -0.0775
+   ],
+   "unsyn|allzones|auc_path": [
+    0.6022,
+    0.5643,
+    0.6396
+   ],
+   "unsyn|allzones|auc_dist": [
+    0.7359,
+    0.7102,
+    0.7575
+   ],
+   "unsyn|allzones|path_minus_dist": [
+    -0.1337,
+    -0.1692,
+    -0.0937
+   ],
+   "all|allzones|strat_path": [
+    0.5562,
+    0.5227,
+    0.5877
+   ],
+   "unsyn|allzones|strat_path": [
+    0.5302,
+    0.495,
+    0.568
+   ],
+   "all|near|strat_path": [
+    0.5517,
+    0.5115,
+    0.59
+   ],
+   "all|mid|strat_path": [
+    0.5792,
+    0.5188,
+    0.6396
+   ],
+   "all|far|strat_path": [
+    0.5503,
+    0.514,
+    0.5877
+   ],
+   "all|near_minus_far|strat_path": [
+    0.0014,
+    -0.046,
+    0.0454
+   ],
+   "unsyn|near|strat_path": [
+    0.5177,
+    0.4707,
+    0.5664
+   ],
+   "unsyn|far|strat_path": [
+    0.5338,
+    0.4975,
+    0.5723
+   ],
+   "model|M_d|auc": [
+    0.7414,
+    0.7168,
+    0.7619
+   ],
+   "model|M_p|auc": [
+    0.6286,
+    0.5912,
+    0.6613
+   ],
+   "model|M_dp|auc": [
+    0.7486,
+    0.7226,
+    0.7709
+   ],
+   "model|INC|path_added_to_distance": [
+    0.0072,
+    -0.0014,
+    0.0151
+   ],
+   "model|INC|distance_added_to_path": [
+    0.12,
+    0.0907,
+    0.1473
+   ],
+   "model|INC|path_added_to_distance_and_obs": [
+    0.0035,
+    0.0001,
+    0.0072
+   ],
+   "all|allzones|auc_path_within_obs": [
+    0.613,
+    0.5829,
+    0.645
+   ],
+   "all|allzones|auc_dist_within_obs": [
+    0.71,
+    0.6847,
+    0.7365
+   ]
+  },
+  "far_ge_25um": {
+   "all|allzones|auc_path": [
+    0.6372,
+    0.6002,
+    0.6692
+   ],
+   "all|allzones|auc_dist": [
+    0.7661,
+    0.7431,
+    0.7868
+   ],
+   "all|allzones|auc_direct": [
+    0.562,
+    0.5468,
+    0.5752
+   ],
+   "all|allzones|path_minus_dist": [
+    -0.1289,
+    -0.162,
+    -0.0948
+   ],
+   "unsyn|allzones|auc_path": [
+    0.6026,
+    0.565,
+    0.6402
+   ],
+   "unsyn|allzones|auc_dist": [
+    0.7563,
+    0.7322,
+    0.7781
+   ],
+   "unsyn|allzones|path_minus_dist": [
+    -0.1537,
+    -0.1902,
+    -0.114
+   ],
+   "all|allzones|strat_path": [
+    0.5563,
+    0.5221,
+    0.5884
+   ],
+   "unsyn|allzones|strat_path": [
+    0.5286,
+    0.4921,
+    0.567
+   ],
+   "all|near|strat_path": [
+    0.5568,
+    0.5153,
+    0.5951
+   ],
+   "all|mid|strat_path": [
+    0.5462,
+    0.4951,
+    0.5893
+   ],
+   "all|far|strat_path": [
+    0.579,
+    0.5312,
+    0.6291
+   ],
+   "all|near_minus_far|strat_path": [
+    -0.0222,
+    -0.0793,
+    0.0308
+   ],
+   "unsyn|near|strat_path": [
+    0.5212,
+    0.4725,
+    0.5703
+   ],
+   "unsyn|far|strat_path": [
+    0.5683,
+    0.5232,
+    0.6179
+   ],
+   "all|allzones|auc_path_within_obs": [
+    0.6147,
+    0.5832,
+    0.6491
+   ],
+   "all|allzones|auc_dist_within_obs": [
+    0.7398,
+    0.7138,
+    0.7664
+   ]
+  },
+  "strata_50": {
+   "all|allzones|auc_path": [
+    0.6372,
+    0.6002,
+    0.6692
+   ],
+   "all|allzones|auc_dist": [
+    0.7661,
+    0.7431,
+    0.7868
+   ],
+   "all|allzones|auc_direct": [
+    0.562,
+    0.5468,
+    0.5752
+   ],
+   "all|allzones|path_minus_dist": [
+    -0.1289,
+    -0.162,
+    -0.0948
+   ],
+   "unsyn|allzones|auc_path": [
+    0.6026,
+    0.565,
+    0.6402
+   ],
+   "unsyn|allzones|auc_dist": [
+    0.7563,
+    0.7322,
+    0.7781
+   ],
+   "unsyn|allzones|path_minus_dist": [
+    -0.1537,
+    -0.1902,
+    -0.114
+   ],
+   "all|allzones|strat_path": [
+    0.5471,
+    0.513,
+    0.5802
+   ],
+   "unsyn|allzones|strat_path": [
+    0.5227,
+    0.4865,
+    0.561
+   ],
+   "all|near|strat_path": [
+    0.5388,
+    0.498,
+    0.5789
+   ],
+   "all|mid|strat_path": [
+    0.5606,
+    0.4976,
+    0.6231
+   ],
+   "all|far|strat_path": [
+    0.5471,
+    0.5103,
+    0.5841
+   ],
+   "all|near_minus_far|strat_path": [
+    -0.0083,
+    -0.0555,
+    0.0377
+   ],
+   "unsyn|near|strat_path": [
+    0.509,
+    0.4622,
+    0.559
+   ],
+   "unsyn|far|strat_path": [
+    0.5319,
+    0.496,
+    0.5711
+   ],
+   "all|allzones|auc_path_within_obs": [
+    0.6147,
+    0.5832,
+    0.6491
+   ],
+   "all|allzones|auc_dist_within_obs": [
+    0.7398,
+    0.7138,
+    0.7664
+   ]
+  },
+  "class_level_operator": {
+   "all|allzones|auc_path": [
+    0.6377,
+    0.6014,
+    0.6695
+   ],
+   "all|allzones|auc_dist": [
+    0.7661,
+    0.7431,
+    0.7868
+   ],
+   "all|allzones|auc_direct": [
+    0.562,
+    0.5468,
+    0.5752
+   ],
+   "all|allzones|path_minus_dist": [
+    -0.1283,
+    -0.1602,
+    -0.0975
+   ],
+   "unsyn|allzones|auc_path": [
+    0.6055,
+    0.5674,
+    0.6428
+   ],
+   "unsyn|allzones|auc_dist": [
+    0.7563,
+    0.7322,
+    0.7781
+   ],
+   "unsyn|allzones|path_minus_dist": [
+    -0.1508,
+    -0.1879,
+    -0.113
+   ],
+   "all|allzones|strat_path": [
+    0.5561,
+    0.5215,
+    0.5869
+   ],
+   "unsyn|allzones|strat_path": [
+    0.5288,
+    0.4937,
+    0.5652
+   ],
+   "all|near|strat_path": [
+    0.5627,
+    0.518,
+    0.6032
+   ],
+   "all|mid|strat_path": [
+    0.5739,
+    0.5071,
+    0.6402
+   ],
+   "all|far|strat_path": [
+    0.5459,
+    0.5098,
+    0.5818
+   ],
+   "all|near_minus_far|strat_path": [
+    0.0169,
+    -0.0355,
+    0.0633
+   ],
+   "unsyn|near|strat_path": [
+    0.5211,
+    0.4726,
+    0.57
+   ],
+   "unsyn|far|strat_path": [
+    0.5297,
+    0.494,
+    0.5676
+   ],
+   "model|M_d|auc": [
+    0.7617,
+    0.738,
+    0.783
+   ],
+   "model|M_p|auc": [
+    0.6321,
+    0.5947,
+    0.6645
+   ],
+   "model|M_dp|auc": [
+    0.768,
+    0.7441,
+    0.7905
+   ],
+   "model|INC|path_added_to_distance": [
+    0.0062,
+    -0.001,
+    0.0126
+   ],
+   "model|INC|distance_added_to_path": [
+    0.1359,
+    0.1081,
+    0.1652
+   ],
+   "model|INC|path_added_to_distance_and_obs": [
+    0.0028,
+    0.0002,
+    0.0058
+   ],
+   "all|allzones|auc_path_within_obs": [
+    0.6114,
+    0.5819,
+    0.6448
+   ],
+   "all|allzones|auc_dist_within_obs": [
+    0.7398,
+    0.7138,
+    0.7664
+   ]
+  }
+ },
+ "spearman_distance_vs_observation_count": -0.1792,
+ "spearman_distance_vs_path_operator": -0.2891,
+ "spearman_skuhersky_vs_openworm_distance": 0.9089,
+ "auc_observation_count": 0.7094,
+ "pairs_over_200um": 2106
+}

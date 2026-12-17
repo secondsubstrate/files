@@ -1,0 +1,11 @@
+URL: https://www.nature.com/news/polopoly_fs/7.34377!/file/Tomorrows_World_graphic_spread_POSTER.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -raw)
+---
+A full brain-activity map and connectome
+by 2020 and by 2040 it will be routine to read
+and write data to billions of neurons. By 2040,
+1 billion people will have their whole genome
+sequenced and get constant updates of their
+immunomes and microbiomes.
+GEORGE CHURCH
+Geneticist at Harvard Medical School, Cambridge, Massachusetts

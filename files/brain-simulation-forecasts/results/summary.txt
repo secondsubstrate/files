@@ -1,0 +1,46 @@
+Q-033 brain-simulation forecasts, status 2026-12-07
+
+BB05   due 2007-06-06: late (first met by S02 on 2007-11-26, +0.47 y)
+M06a   due 2008-02-01: on time (first met by S02 on 2007-11-26, -0.18 y)
+M06b   due 2011-02-01: not reached
+M06c   due 2016-02-01: not reached
+M09    due 2019-07-22: not reached
+MOD09  due 2019-12-31: not reached
+SA12   due 2019-12-31: not reached
+DIE13  due 2023-08-02: not reached
+HBPm   due 2020-12-31: not reached
+HBPh   due 2024-12-31: not reached
+BBP22  due 2024-12-31: not reached
+FENG21 due 2021-12-31: not reached
+
+other readings:
+BB05   loose  due 2007-06-06: on time (first met by S01a on 2006-02-01, -1.34 y)
+M06b   loose  due 2011-02-01: late (first met by S11 on 2025-08-15, +14.54 y)
+M09    loose  due 2019-07-22: late (first met by S07b on 2022-05-06, +2.79 y)
+SA12   loose  due 2019-12-31: late (first met by S07b on 2022-05-06, +2.35 y)
+DIE13  loose  due 2023-08-02: on time (first met by S07b on 2022-05-06, -1.24 y)
+HBPm   loose  due 2020-12-31: late (first met by S11b on 2025-09-20, +4.72 y)
+HBPh   loose  due 2024-12-31: on time (first met by S07b on 2022-05-06, -2.66 y)
+FENG21 loose  due 2021-12-31: late (first met by S07b on 2022-05-06, +0.34 y)
+SA12   alt deadline 2020-12-31: not reached
+
+tally (main, 12 forecasts): on time 1, late 1, not reached 10
+tally with one year of grace: on time 2, late 0, not reached 10
+tally with loose readings where defined: on time 4, late 5, not reached 3
+
+largest simulation in our list at the target's level of detail (any species or extent), neurons as a fraction of the target:
+  M06b   deadline 2011-02-01: S02 1e+04 (rat, microcircuit) = 0.000181
+  M06b   now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.163
+  M09    deadline 2019-07-22: S05a 1.024e+06 (generic, network) = 1.19e-05
+  M09    now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.000105
+  SA12   deadline 2019-12-31: S05a 1.024e+06 (generic, network) = 1.19e-05
+  SA12   now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.000105
+  HBPm   deadline 2020-12-31: S05a 1.024e+06 (generic, network) = 0.0146
+  HBPm   now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.129
+  HBPh   deadline 2024-12-31: S09 4.2e+06 (rat, region) = 4.88e-05
+  HBPh   now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.000105
+  BBP22  deadline 2024-12-31: S09 4.2e+06 (rat, region) = 0.042
+  BBP22  now      2026-12-07: S11 9e+06 (mouse, whole_cortex) = 0.09
+
+most synapses in a whole-human-brain simulation: S12 1e+14 = 0.0962 of Diesmann's 1.04e15 and 0.5 of Modha's 2e14
+fastest simulation with >= 2e10 neurons and a reported speed: S08, 60x slower than real time (1e+13 synapses = 0.05 of Modha's 2e14)

@@ -1,0 +1,4 @@
+object_id,page,line,code,reason
+O56,site/content/articles/connectome-forecasts-scorecard.md,79,link,"Row WT23m quotes the report's total cost, $7.5–21.7 billion (p. 20), verbatim; it equals the Figure 5 parts (box $6–20bn for proofreading plus up to $1bn hosting, plus imaging and segmentation), so nothing in Q-090 limits it (rule W5: checked, no change to the row). Same source as the result and no link yet: a link added to the Sources line under the table."
+O56,site/public/files/corrections-vs-git/q069/final.csv,10,none,"Historical coding of an earlier SS-0043 edit (Q-069); a record of what was coded then, not a statement about the cost."
+O56,site/public/files/corrections-vs-git/q069/units.csv,10,none,"Same: list of units of the Q-069 check; not a statement about the cost."

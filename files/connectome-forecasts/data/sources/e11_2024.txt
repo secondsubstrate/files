@@ -1,0 +1,10 @@
+URL: https://www.e11.bio/blog/roadmap
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+December 3, 2024
+[...]
+Today, we still have much work to do before optical connectomics with PRISM can be scaled up to large brain volumes or an entire mouse brain. But by eliminating human-dependent image analysis and proofreading as cost bottlenecks, an optical mouse connectome should be possible on a significantly shorter timescale than current estimates — we predict it could happen in just five years.
+
+What we plan to do next at E11 Bio:
+
+1.  Demonstrate that PRISM can scale to increasingly large brain volumes. In early 2025, our initial preprint will document a beta version of our key methods, followed by the periodic release of increasingly large-scale optical connectomic data drops. We aim to optimize our methods and protocols to support a roughly 10x increase in barcode diversity and image volume each year, putting us on track for an entire mouse connectome within 5 years from today.

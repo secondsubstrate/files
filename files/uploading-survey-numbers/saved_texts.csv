@@ -1,0 +1,5 @@
+id,file,sha256,bytes,words,url,fetched_on,method,note
+caviola_saad_2025,raw/caviola_saad_2025.pdf,378cd45126374eec417d51d37631587decb7fd97901f4313bf68251ace95a244,5286289,,https://arxiv.org/abs/2508.00536,2026-12-07,curl,
+caviola_saad_2025,raw/caviola_saad_2025.txt,524796992120585190fa471f96bec029f41a599dd235c8c3599f5199fb2d5e4f,240413,32037,https://arxiv.org/abs/2508.00536,2026-12-07,curl + pdftotext,
+philpapers_4914,raw/philpapers_4914.md,394d2b721a6b6ef3d354929aad855d399b89cd46c1c9ae7ae3fafd3f6695ead8,831,119,https://survey2020.philpeople.org/survey/results/4914,2026-11-22,Keenable search index (the index acquired its copy on 2026-11-22; we read it on 2026-12-07),
+philpapers_5094,raw/philpapers_5094.md,438cc2c8777c89acae0f28d7f2b74c444372be92387b4959ae44aadf7a65b269,854,116,https://survey2020.philpeople.org/survey/results/5094,2026-12-07,Keenable fetch (live),

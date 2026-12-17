@@ -1,0 +1,14 @@
+          source                      comparison  matching  tuned_neurons  weight_dissim_tuned  jaccard_tuned  share_dist
+       filtering           mcns vs mcns_neuprint neuron ID            152                0.003          0.121       0.013
+       filtering         fafb vs fafb_unfiltered neuron ID            155                0.061          0.223       0.023
+    proofreading                mcns_v09 vs mcns neuron ID            152                0.000          0.000       0.000
+    proofreading               banc_v626 vs banc neuron ID            140                0.082          0.132       0.049
+synapse detector            fafb vs fafb_buhmann neuron ID            155                0.358          0.257       0.072
+synapse detector fafb_unfiltered vs fafb_buhmann neuron ID            155                0.304          0.336       0.065
+   between flies               mcns vs hemibrain  rank map            152                0.542          0.293       0.085
+   between flies               hemibrain vs fafb  rank map            155                0.803          0.570       0.090
+   between flies                    fafb vs banc  rank map            151                1.107          0.646       0.097
+   between flies                    mcns vs fafb  rank map            155                0.826          0.561       0.075
+   between flies               hemibrain vs banc  rank map            151                0.974          0.542       0.105
+   between flies                    mcns vs banc  rank map            151                1.037          0.547       0.137
+PYTHONPATH=code $V/python code/alt_metrics.py  0.99s user 0.18s system 6% cpu 18.230 total

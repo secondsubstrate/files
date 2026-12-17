@@ -1,0 +1,53 @@
+URL: https://www.cs.miami.edu/home/odelia/teaching/compneuro2016/syllabus/BRAIN2025_NIH.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; copy of the NIH report of 5 June 2014 (braininitiative.nih.gov refused our download))
+---
+June 5, 2014
+[...]
+The first five years of the BRAIN Initiative (FY16‐20) are envisioned primarily to support
+technology development and validation, with the creation of new methods followed by their
+maturation and integration in the service of important scientific questions. Technology
+development will continue throughout the BRAIN Initiative, perhaps peaking around year 5
+[...]
+
+2e. Implementation
+
+Methods for structural mapping at all levels remain inadequate. We therefore focus in the first
+five years on developing new techniques and improving promising ones. As methods improve,
+we anticipate that they will be increasingly useful for high‐throughput comparison of circuits in
+[...]
+2e‐iii. The Micro‐Connnectome
+
+Short‐term goals (1‐5 years)
+
+Tests of competing EM approaches – e.g., FIB, ATUM, SBF, TEMCA – are already underway, as
+are efforts to generate sample connectomes ‐ e.g. of C. elegans larvae, fly optic lobe, and
+mouse retina. A major contribution of the BRAIN Initiative should be to spur improvements in
+segmentation and reconstruction methods because these are the bottlenecks in micro‐
+connectomic research. Machine learning, crowd‐sourcing and other promising approaches
+could be pursued in parallel. Importantly, segmentation methods developed in this effort will
+be applicable to light as well as electron microscopic data sets.
+
+We also recommend exploring the possibility that super‐resolution light microscopic methods
+could be improved to the point of providing micro‐connectomic (nanometer‐level) mapping of
+at least some circuits.
+
+Although segmentation algorithms will continue to mature, we anticipate that within a few
+years methods will be sufficiently developed to support collection of a few large data sets that
+will not only be immediately useful but also provide a way to explore how micro‐connectomes
+can be used in conjunction with other types of data. We propose this challenge: Monitor the
+behavior of an individual zebrafish over a protracted period (at least several hours) while
+simultaneously recording activity from as many neurons as possible. Then, prepare the brain of
+that same zebrafish, submit it to volume EM or ultra‐high resolution light microscopy with
+multiple molecular labels, and reconstruct many and perhaps all connections in its brain.
+
+Long‐term goals (6‐10 years)
+
+As segmentation methods improve further, it will be possible to complete sparse
+reconstructions of key areas in brains of normal animals and in selected animal models of
+human brain disorders. Likewise, we anticipate that initial segmentation of key areas within
+normal and pathological human brain will be feasible within 10 years.
+
+An aspirational goal, dependent on decreased cost and increased speed, will be to reconstruct
+key areas from multiple individuals, thereby mapping individual variations in connectivity, first
+
+                                                                                                72

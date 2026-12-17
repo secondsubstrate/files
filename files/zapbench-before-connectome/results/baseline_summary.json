@@ -1,0 +1,40 @@
+{
+ "tolerance": 0.0001,
+ "split_functions": "zapbench_splits.py (verbatim copy)",
+ "nan_in_traces": 0,
+ "nan_in_stimulus": 0,
+ "baselines": {
+  "mean_C4": {
+   "n_compared_test": 256,
+   "max_abs_diff_test": 2.0095188506263906e-08,
+   "n_compared_held_out": 32,
+   "max_abs_diff_held_out": 1.73172804707189e-08,
+   "reproduced": true,
+   "exact_1e-6": true
+  },
+  "mean_C256": {
+   "n_compared_test": 256,
+   "max_abs_diff_test": 1.8470972910911154e-08,
+   "n_compared_held_out": 32,
+   "max_abs_diff_held_out": 1.9241108685508213e-08,
+   "reproduced": true,
+   "exact_1e-6": true
+  },
+  "stimulus_C4": {
+   "n_compared_test": 256,
+   "max_abs_diff_test": 1.4105079076953686e-08,
+   "n_compared_held_out": 32,
+   "max_abs_diff_held_out": 1.0049962390068501e-08,
+   "reproduced": true,
+   "exact_1e-6": true
+  },
+  "stimulus_C256": {
+   "n_compared_test": 256,
+   "max_abs_diff_test": 1.4105079076953686e-08,
+   "n_compared_held_out": 32,
+   "max_abs_diff_held_out": 1.0049962390068501e-08,
+   "reproduced": true,
+   "exact_1e-6": true
+  }
+ }
+}

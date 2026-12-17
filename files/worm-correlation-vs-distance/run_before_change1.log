@@ -1,0 +1,53 @@
+Tue Dec  8 20:48:38 UTC 2026
+first attempt outside tolerance: {"n_no": 19828, "n_uni": 1318, "n_bi_c": 184, "n_bi_e": 136, "hl_no_vs_uni": -0.016604414229748288, "U_no_vs_uni": 11625988.0, "p_no_vs_uni": 1.9036010160914143e-11, "hl_no_vs_bi_c": -0.012746165575462055, "U_no_vs_bi_c": 1669914.0, "p_no_vs_bi_c": 0.04797113544994212, "hl_bi_c_vs_bi_e": -0.03507509693681588, "U_bi_c_vs_bi_e": 10404.0, "p_bi_c_vs_bi_e": 0.009990286570374485, "median_no": 0.09348222203410336, "median_uni": 0.11091060270025489, "median_bi_c": 0.11197747700257724, "median_bi_e": 0.1367833206682998}
+reproduction NOT reproduced {
+ "n_no": 18740,
+ "n_uni": 1302,
+ "n_bi_c": 184,
+ "n_bi_e": 136,
+ "hl_no_vs_uni": -0.016849059139011212,
+ "U_no_vs_uni": 10822368.0,
+ "p_no_vs_uni": 8.921017663602411e-12,
+ "hl_no_vs_bi_c": -0.014228829313327562,
+ "U_no_vs_bi_c": 1559738.0,
+ "p_no_vs_bi_c": 0.025842540300452077,
+ "hl_bi_c_vs_bi_e": -0.038457688967641554,
+ "U_bi_c_vs_bi_e": 10244.0,
+ "p_bi_c_vs_bi_e": 0.005575616190486226,
+ "median_no": 0.09181279568838356,
+ "median_uni": 0.10981249019272864,
+ "median_bi_c": 0.11197747700257724,
+ "median_bi_e": 0.1367833206682998
+}
+nice -n 10 .venv/bin/python analysis.py  24.04s user 1.71s system 68% cpu 37.521 total
+Tue Dec  8 20:49:16 UTC 2026
+{'attempt': 1, 'class_a': 'AVA', 'class_b': 'RIM', 'paper': 0.905527, 'ours': 0.905527, 'animals_with_both': 17}
+{'attempt': 1, 'class_a': 'AVE', 'class_b': 'RIM', 'paper': 0.878399, 'ours': 0.878399, 'animals_with_both': 17}
+{'attempt': 1, 'class_a': 'AVA', 'class_b': 'AVE', 'paper': 0.865896, 'ours': 0.865896, 'animals_with_both': 37}
+{'attempt': 1, 'class_a': 'RIB', 'class_b': 'SIBV', 'paper': 0.52585, 'ours': 0.52585, 'animals_with_both': 6}
+{'attempt': 2, 'class_a': 'AVA', 'class_b': 'RIM', 'paper': 0.905527, 'ours': 0.905527, 'animals_with_both': 17}
+{'attempt': 2, 'class_a': 'AVE', 'class_b': 'RIM', 'paper': 0.878399, 'ours': 0.878399, 'animals_with_both': 17}
+{'attempt': 2, 'class_a': 'AVA', 'class_b': 'AVE', 'paper': 0.865896, 'ours': 0.865896, 'animals_with_both': 37}
+{'attempt': 2, 'class_a': 'RIB', 'class_b': 'SIBV', 'paper': 0.52585, 'ours': 0.52585, 'animals_with_both': 6}
+post hoc: our 20 largest bi_e rows (paper prints 6 AVA-RIM, 8 AVE-RIM, 2 AVA-AVE, then RIB-SIBV 0.5258)
+0.9055 AVAL RIMR
+0.9055 AVAR RIML
+0.9055 AVAR RIMR
+0.9055 RIML AVAR
+0.9055 RIMR AVAL
+0.9055 RIMR AVAR
+0.8784 AVEL RIML
+0.8784 AVEL RIMR
+0.8784 AVER RIML
+0.8784 AVER RIMR
+0.8784 RIML AVEL
+0.8784 RIML AVER
+0.8784 RIMR AVEL
+0.8784 RIMR AVER
+0.8659 AVAL AVEL
+0.8659 AVEL AVAL
+0.5258 RIBL SIBVL
+0.5258 RIBR SIBVL
+0.5258 RIBR SIBVR
+0.5258 SIBVL RIBL
+classes in bi_e rows: ['ADA', 'AFD', 'AIA', 'AIY', 'AIZ', 'ASE', 'ASG', 'ASH', 'ASI', 'AVA', 'AVD', 'AVE', 'AVK', 'AWA', 'AWB', 'AWC', 'BAG', 'IL2', 'OLQD', 'OLQV', 'RIB', 'RIC', 'RIM', 'RIR', 'RMD', 'RMDD', 'RMDV', 'RMF', 'RMG', 'RMH', 'SAAD', 'SAAV', 'SIBD', 'SIBV', 'SMBD', 'SMBV', 'SMDD', 'URB', 'URX']

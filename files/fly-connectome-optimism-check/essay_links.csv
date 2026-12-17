@@ -1,0 +1,30 @@
+order,url,anchor_text,kind,table_row
+1,https://www.thetransmitter.org/connectome/beyond-wiring-diagrams-inside-a-19-million-effort-to-expand-access-to-connectome-technology/,attention-getting demonstrations,news; not a fly simulation claim,
+2,https://doi.org/10.7554/eLife.57443,several,connectome; not a fly simulation claim,
+3,https://doi.org/10.1038/s41592-021-01330-0,connectomes,connectome; not a fly simulation claim,
+4,https://doi.org/10.1038/s41586-026-10735-w,published,connectome; not a fly simulation claim,
+5,https://doi.org/10.1098/rstb.1986.0056,connectome,worm connectome; not a fly simulation claim,
+6,https://www.the-scientist.com/the-mind-of-a-worm-how-scientists-mapped-the-c-elegans-connectome-75274,40 years,news; not a fly simulation claim,
+7,https://doi.org/10.1038/s41586-023-06683-4,own admission,worm; not a fly simulation claim,
+8,https://doi.org/10.1016/j.neuron.2023.09.043,neuropeptides,worm; not a fly simulation claim,
+9,https://doi.org/10.1038/nature11081,compartmentalization,worm; not a fly simulation claim,
+10,https://doi.org/10.1073/pnas.1621274114,gap junctions,worm; not a fly simulation claim,
+11,https://doi.org/10.1016/j.neuron.2012.08.039,body-environment interactions,worm; not a fly simulation claim,
+12,https://www.thetransmitter.org/systems-neuroscience/digital-sphinx-raises-questions-about-connectome-models/,one telling example,news about E1; read for row E1,E1
+13,https://doi.org/10.64898/2026.03.20.713233,"C. elegans connectome, connected to a fly body",caution about connectome simulations,E1
+14,https://doi.org/10.1016/j.cell.2024.03.016,inferred alongside connectomes,method (transmitter prediction); not a fly simulation claim,
+15,https://doi.org/10.1002/cne.24932,gap junctions,worm; not a fly simulation claim,
+16,https://doi.org/10.1016/j.celrep.2023.113058,neuropeptides,worm; not a fly simulation claim,
+17,https://doi.org/10.1073/pnas.2201699120,physiological compartmentalization,worm; not a fly simulation claim,
+18,https://doi.org/10.1098/rstb.2017.0379,brain,worm simulation; not a fly simulation claim,
+19,https://doi.org/10.1038/s43588-024-00738-w,simulations,worm simulation; not a fly simulation claim,
+20,https://doi.org/10.3389/fnbeh.2017.00008,reproduced the ring attractor,fly simulation,E2
+21,https://doi.org/10.1038/s41586-024-07939-3,recapitulated known responses to visual stimuli,fly simulation,E3
+22,https://doi.org/10.7554/eLife.90511.4,recapitulates the structure of individual variation,fly simulation,E4
+23,https://doi.org/10.1038/s41586-024-07763-9,food-induced feeding,fly simulation,E5
+24,https://doi.org/10.48550/arXiv.2610.33881,chemical gradient navigation,fly simulation,E6
+25,https://doi.org/10.1038/s41586-026-11195-y,adult,fly simulation,E7
+26,https://doi.org/10.64898/2026.08.31.748252,larval flies,fly simulation,E8
+27,https://doi.org/10.1016/j.neuron.2017.01.030,facilitate the specificity of memory,"circuit function, no simulation named; not a fly simulation claim",
+28,https://doi.org/10.7554/eLife.66039,"facilitate navigation,","connectome analysis, not cited as a simulation; not a fly simulation claim",
+29,https://doi.org/10.7554/eLife.57443,little obvious large-scale organization,connectome; not a fly simulation claim,

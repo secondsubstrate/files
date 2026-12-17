@@ -1,0 +1,10 @@
+URL: https://www.hhmi.org/news/unveiling-the-biggest-and-most-detailed-map-of-the-fly-brain-yet
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; the release is dated 22 January 2020)
+---
+Today, a team of Janelia researchers reports hitting a critical milestone: they’ve traced the path of every neuron in a portion of the female fruit fly brain they’ve dubbed the “hemibrain.” The map encompasses 25,000 neurons – roughly a third of the fly brain, by volume – but its impact is outsized. It includes regions of keen interest to scientists — those that control functions like learning, memory, smell, and navigation. With more than 20 million neural connections pinpointed so far, it’s the biggest and most detailed map of the fly brain ever completed.
+[...]
+The connectome project team, known as FlyEM, is making the data — and all of the tools necessary to use it — available for free. They describe the work in a paper posted to bioRxiv on January 21, 2020. And they’re currently on track to complete a connectome of the entire fly nervous system by 2022.
+[...]
+The images used for the wiring diagram – all from a single female fly – have already been collected. But the scopes are still running strong: they’re now collecting data from a male fly’s brain. This time, the goal is to capture the entire central nervous system. If all goes without a hitch, the scopes will finish that task by the end of 2020.
+[...]
+Plaza and his team will continue to refine their connectome and publish updated versions. Researchers interested in how neurons in these already-mapped regions connect to the rest of the brain will have to wait a couple of years for the full connectome to be completed. But the current data are already revealing insights and opening new questions.

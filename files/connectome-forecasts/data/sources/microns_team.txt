@@ -1,0 +1,4 @@
+URL: https://www.microns-explorer.org/team
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+NOTE: These titles and affiliations were accurate at the time that the IARPA project formally ended and data was made public in July 2021, we are not regularly updating titles or affiliations. Many members of the team have moved on to new roles, and new institutions, of particular note the Tolias laboratory and several members of the team are now located at Stanford University.

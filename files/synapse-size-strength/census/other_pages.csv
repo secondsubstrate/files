@@ -1,0 +1,8 @@
+page,status,sentence_start,code,action
+/articles/reality-map/,published,"A wiring diagram also does not say how strong each connection is: a paper cited for reading strength from synapse size measured both in ten connections",consistent,none (does not say the data are the only ones)
+docs/drafts/q-080-shiu-screen-weight-noise.md,draft,"σ = 0.71 was measured on ten connections between pyramidal cells of one layer of mouse cortex",consistent,none
+docs/drafts/q-085-synapse-bits-precision.md,draft,"The only data set we know of with both numbers for the same synapses is Holler et al. (2021)",caveat,"edited in the draft: 'only open data set ... in mammalian brain tissue' and a pointer to the census"
+docs/drafts/q-085-synapse-bits-precision.md,draft,"In the one data set where both were measured for the same cortical connections",caveat,"edited in the draft: 'the one open data set'"
+/articles/synapse-bits-precision/ (line 87),published,"A census of published studies that measured both the size and the function of the same synapses found one other study",link,the sentence added by this task (Q-087)
+/articles/synapse-bits-precision/ (line 131),published,"The median pair CV of PSD size is 0.28 ... random pairs of the same synapses",none,'same synapses' pattern match; twin-synapse sizes, not size against function
+/articles/worm-wiring-or-proximity/ (line 65),published,"The paper's main data set is of another kind: responses to direct stimulation of single neurons",none,pattern match only ('same synapses' or similar); worm causal responses

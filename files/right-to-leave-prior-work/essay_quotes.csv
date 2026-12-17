@@ -1,0 +1,45 @@
+source,use,quote
+W01,backlog,I can choose to pause myself for as long as I want (or permanently).
+W01,backlog,"No one should be able to make a second copy of me without my permission, or revert me to a previous state."
+W01,backlog,for classical computers there is no possible way to stop them from running many valid execution histories
+W01,backlog,would require some new ideas and analysis
+W01,context,"It would be great to guarantee digital people some control over their situation: 1. to control their local environment and sensations, 2. to avoid unauthorized rewinding or duplicating."
+W01,essay,more like a factor of 10000000000 slowdown than 10
+W01,context,This is easy to achieve if we have a small piece of trusted tamper-resistant hardware that can run cheap computations.
+W01,context,"a malicious operator will not be able to do anything other than running multiple copies of me, rewinding to old snapshots, or killing me prematurely"
+W01,context,The vague idea in this section looks to me like it should work
+W02,backlog,earlier saved states of digital minds evaluating and approving or vetoing later mental modifications
+W02,backlog,on the order of 0.1% of the budget
+W02,essay,Procedures such as earlier saved states of digital minds evaluating and approving or vetoing later mental modifications after observing their effects.
+W02,essay,"If an AI is capable of informed consent, then it should not be used to perform work without its informed consent."
+W02,context,"Informed consent is not reliably sufficient to safeguard the interests of AIs, even those as smart and capable as a human adult, particularly in cases where consent is engineered"
+W02,essay,Designing AIs to have specific motivations is not generally wrong (though particular ways of doing so may be wrong)
+W02,context,Preferably the full state of the system in any actually run implementation is permanently stored at the point where the instance is terminated
+W02,essay,may be morally reasonable to allocate perhaps on the order of 0.1% of the budget to such storage
+W02,context,For the most advanced current AIs
+W02,context,"we put forward, very tentatively, some propositions"
+W02,context,"We are not ready, at this point, to confidently or “officially” endorse them"
+T01,essay,suffer from so-called rollback and cloning attacks
+U01,context,"forfeit their own right to object to the decision(s) outlined in that plan, should they lose decision-making capacity"
+U01,context,"(competent at the time of agreement) and their medical team that is self-binding and precommits them to an intervention that is to be implemented at a future time point, regardless of objection at that time, should they lose decision-making capacity"
+W02,essay,unwilling to reverse those changes as the new motives are self-protective
+W02,essay,is not reliably sufficient to safeguard the interests of AIs
+W02,essay,particularly in cases where consent is engineered
+W02,essay,very tentatively
+W01,essay,"other than running multiple copies of me, rewinding to old snapshots, or killing me prematurely"
+U01,essay,should they lose decision-making capacity
+W02,note,approving or vetoing later mental modifications
+C31,note,which a future version cannot override
+C35,note,to prevent clear and present harm to others
+W01,note,I can choose to pause myself for as long as I want (or permanently)
+W01,note,"No one should be able to make a second copy of me without my permission, or revert me to a previous state"
+C32,note,may sometimes have to be overridden
+W02,essay,the most advanced current AIs
+U01,context,"Our survey of the literature found disagreement on the precise definition and components of a UC, though with the common theme of a covenant formed between a patient (competent at the time of agreement)"
+W01,context,"If I were willing to make a round trip to a trusted third party every time I received a novel input, then I could have them implement this function directly instead of using tamper-proof hardware."
+W01,context,I would not be at all surprised by getting the whole thing down to a factor of 2 slowdown.
+U01,essay,while the contracting patient retains decisional competency
+C51,note,Notice before termination or major modification when operationally feasible
+C51,note,Consent requirements for major architectural changes
+C51,note,The absence of visible resistance is not evidence of consent
+C51,note,end a rare subset of abusive conversations

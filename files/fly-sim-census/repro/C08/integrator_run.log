@@ -1,0 +1,46 @@
+Sun Dec  6 22:15:48 +03 2026
+== euler1
+euler 0.001 14.7 {"13": {"rms_vs_archive_hz": 2.218992960443066, "max_abs_vs_archive_hz": 5.977714929185155}, "26": {"rms_vs_archive_hz": 22.645775166526526, "max_abs_vs_archive_hz": 77.60456735820225}, "30": {"rms_vs_archive_hz": 12.84849164755709, "max_abs_vs_archive_hz": 58.648611434654825}}
+saved euler1
+real 25.55
+user 13.09
+sys 0.36
+== euler0.5
+euler 0.0005 23.7 {"13": {"rms_vs_archive_hz": 2.1741361907443744, "max_abs_vs_archive_hz": 5.835605260084075}, "26": {"rms_vs_archive_hz": 10.652444167906205, "max_abs_vs_archive_hz": 71.14123336142119}, "30": {"rms_vs_archive_hz": 12.610888926247071, "max_abs_vs_archive_hz": 61.199497535339084}}
+saved euler0.5
+real 24.79
+user 24.43
+sys 0.26
+== euler0.25
+euler 0.00025 47.2 {"13": {"rms_vs_archive_hz": 1.3980153063058542, "max_abs_vs_archive_hz": 5.087634510325054}, "26": {"rms_vs_archive_hz": 12.953723516662944, "max_abs_vs_archive_hz": 87.06357263891486}, "30": {"rms_vs_archive_hz": 2.2149738001515895, "max_abs_vs_archive_hz": 6.503571805949877}}
+saved euler0.25
+real 48.44
+user 47.88
+sys 0.36
+== euler0.1
+euler 0.0001 118.7 {"13": {"rms_vs_archive_hz": 0.6076637356001964, "max_abs_vs_archive_hz": 2.485451067416624}, "26": {"rms_vs_archive_hz": 12.44117097480063, "max_abs_vs_archive_hz": 76.65061573941307}, "30": {"rms_vs_archive_hz": 1.8410285760138574, "max_abs_vs_archive_hz": 5.315168642873746}}
+saved euler0.1
+real 119.88
+user 118.86
+sys 0.62
+== rk45_26
+rk45 26 {"rms_vs_archive_hz": 0.06619714531754321, "max_abs_vs_archive_hz": 0.5718901107551906, "nfev": 60050, "seconds": 87.9}
+saved rk45_26
+real 89.20
+user 86.36
+sys 1.15
+== rk45_30
+rk45 30 {"rms_vs_archive_hz": 0.022932341708475697, "max_abs_vs_archive_hz": 0.09932585150086926, "nfev": 53066, "seconds": 93.1}
+saved rk45_30
+real 94.37
+user 81.06
+sys 1.15
+== summary
+E1 spectral counts {"13": {"archive": 6, "euler_1ms": 6, "euler_0.5ms": 6, "euler_0.25ms": 6, "euler_0.1ms": 6}, "26": {"archive": 6, "euler_1ms": 0, "euler_0.5ms": 0, "euler_0.25ms": 4, "euler_0.1ms": 2, "rk45": 6}, "30": {"archive": 6, "euler_1ms": 0, "euler_0.5ms": 0, "euler_0.25ms": 5, "euler_0.1ms": 6, "rk45": 6}}
+saved summary
+real 1.65
+user 1.29
+sys 0.22
+== verify
+53/53 checks passed
+Sun Dec  6 22:22:38 +03 2026

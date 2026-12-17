@@ -1,0 +1,7 @@
+id,url,live_source,live_words,saved_words,shared,gap_before,gap_after,before_tail,after_head,verdict
+r7,https://www.futureofhumanityinstitute.org/s/2008-3.pdf,curl pdf,49759,49767,1.0,0,0,,,same beginning and end
+r25,https://on.theverge.com/24216748/replika-ceo-eugenia-kuyda-ai-companion-chatbots-dating-friendship-decoder-podcast-interview,curl html,12694,12434,0.974,0,0,,,same beginning and end
+r26,https://www.reuters.com/technology/ai-chatbot-characterai-with-no-revenue-raises-150-mln-led-by-andreessen-horowitz-2023-03-23/,not readable,0,423,,,,,,"live page not readable on 2026-12-07 (curl 401, page reader 403); the copy itself runs from the headline and dateline to the reporters' credit line"
+r38,https://pmc.ncbi.nlm.nih.gov/articles/PMC6914248/,curl html,7082,6988,0.982,0,64,,follow ncbi ncbi on x formerly known as twitter ncbi on facebook ncbi on linkedin ncbi on github ncbi rss feed connect with nlm nlm on x formerly known as twitter nlm on facebook nlm on youtube national library of medicine 8600 rockville pike bethesda md 20894 web policies foia hhs vulnerability disclosure help accessibility careers nlm nih hhs usa,same; after the copy only the PubMed Central footer
+r31,https://web.archive.org/web/20120204045807/http:/www.merkle.com/merkleDir/brainAnalysis.html,file,18317,18326,1.0,0,0,,,same beginning and end
+r32,https://consc.net/papers/uploading.pdf,curl pdf,7638,7646,1.0,0,0,,,same beginning and end

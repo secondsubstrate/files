@@ -1,0 +1,38 @@
+variable,label,level,n,agree_3_4,share_agree,small
+research_area,D5 primary research area,Several,891,214,24.02,
+research_area,D5 primary research area,Clinical,365,93,25.48,
+research_area,D5 primary research area,Cognitive,353,65,18.41,
+research_area,D5 primary research area,Mol and Cell,283,62,21.91,
+research_area,D5 primary research area,Other,220,40,18.18,
+research_area,D5 primary research area,Systems,178,31,17.42,
+research_area,D5 primary research area,Translational,114,26,22.81,
+research_area,D5 primary research area,Computational,72,13,18.06,
+research_area,D5 primary research area,Developmental,64,15,23.44,
+research_area,D5 primary research area,Genetics,31,9,29.03,
+research_area,D5 primary research area,Philosophy,22,3,13.64,yes
+research_area,D5 primary research area,Prefer not to answer,13,1,7.69,yes
+research_area,D5 primary research area,Ethics,8,0,0.0,yes
+research_area,D5 primary research area,(blank),3,0,0.0,yes
+age_range,D2 age band,40-49,733,172,23.47,
+age_range,D2 age band,50-59,660,139,21.06,
+age_range,D2 age band,60-69,491,90,18.33,
+age_range,D2 age band,30-39,350,100,28.57,
+age_range,D2 age band,70-79,239,44,18.41,
+age_range,D2 age band,80+,76,12,15.79,
+age_range,D2 age band,18-29,43,11,25.58,
+age_range,D2 age band,(blank),25,4,16.0,yes
+lived,D8 world region lived longest,Western Europe,1118,190,16.99,
+lived,D8 world region lived longest,North America,737,161,21.85,
+lived,D8 world region lived longest,(blank),204,44,21.57,
+lived,D8 world region lived longest,Eastern Europe,130,38,29.23,
+lived,D8 world region lived longest,South America,104,33,31.73,
+lived,D8 world region lived longest,East Asia,102,48,47.06,
+lived,D8 world region lived longest,Oceania,90,17,18.89,
+lived,D8 world region lived longest,Middle East,47,14,29.79,
+lived,D8 world region lived longest,South Asia,31,11,35.48,
+lived,D8 world region lived longest,Central Am. Caribbean,16,3,18.75,yes
+lived,D8 world region lived longest,Other,15,3,20.0,yes
+lived,D8 world region lived longest,Sub-Saharan Africa,13,6,46.15,yes
+lived,D8 world region lived longest,Northern Africa,5,2,40.0,yes
+lived,D8 world region lived longest,Prefer not to answer,3,1,33.33,yes
+lived,D8 world region lived longest,Central Asia,2,1,50.0,yes

@@ -1,0 +1,10 @@
+quantity,paper,ours,difference,within_tolerance
+auc_direct_all,0.562,0.562,-0.0,True
+auc_path_all,0.637,0.6372,0.0002,True
+auc_path_unsyn,0.603,0.6026,-0.0004,True
+auc_class_all,0.638,0.6377,-0.0003,True
+auc_class_unsyn,0.605,0.6055,0.0005,True
+n_pairs,28989,28989,0,True
+n_responses,1098,1098,0,True
+n_unsyn,26537,26537,0,True
+n_responses_unsyn,874,874,0,True

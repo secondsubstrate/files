@@ -1,0 +1,8 @@
+URL: https://doi.org/10.1101/2025.07.31.667571
+Retrieved: 2026-12-07 (api.biorxiv.org/details/biorxiv/10.1101/2025.07.31.667571)
+---
+Distributed control circuits across a brain-and-cord connectome
+Versions posted: 2025-08-01, 2025-08-02, 2026-02-14
+Published as: 10.1038/s41586-026-10735-w
+
+Just as genomes revolutionized molecular genetics, connectomes (maps of neurons and synapses) are transforming neuroscience. To date, the only species with complete connectomes are worms1-3 and sea squirts4 (103-104 synapses). By contrast, the fruit fly is more complex (108 synaptic connections), with a brain that supports learning and spatial memory5,6 and an intricate ventral nerve cord analogous to the vertebrate spinal cord7-11. Here we report the first densely reconstructed adult fly connectome that unites the brain and ventral nerve cord, and we leverage this resource to investigate principles of neural control. We show that effector neurons (motor neurons, endocrine cells and efferent neurons targeting the viscera) are primarily influenced by sensory neurons in the same body part, forming local feedback loops. These local loops are linked by long-range circuits involving ascending and descending neurons organized into behavior-centric modules. Single ascending and descending neurons are often positioned to influence the voluntary movements of multiple body parts, together with the endocrine cells or visceral organs that support those movements. Brain regions involved in learning and navigation supervise these circuits. These results reveal an architecture that is distributed, parallelized and embodied, reminiscent of distributed control architectures in engineered systems12,13.

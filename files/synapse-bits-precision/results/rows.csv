@@ -1,0 +1,28 @@
+row,what,range_R,CV,N,bits,bits_95_low,bits_95_high
+gate,"ten pairs a-j, four-trial mean head volume (paper: CV 0.083, N 26.3, 4.72 bits)",60.0,0.0829,26.3,4.72,,
+R1a,bootstrap 95% over pairs,60.0,,26.3,4.72,3.65,5.40
+R1b,"order statistics x(2)-x(9), coverage 0.979",60.0,,26.3,4.72,3.27,5.71
+R1b,"order statistics x(3)-x(8), coverage 0.891",60.0,,26.3,4.72,4.11,5.36
+R1c,13 pairs (with triplet k-m),60.0,0.0889,24.7,4.63,3.27,5.36
+R1c,9 pairs (without the pair with a negative trial-1 volume),60.0,0.0770,28.2,4.82,4.11,5.71
+R1c,trial 1 head volumes only,60.0,0.0856,25.5,4.67,3.82,4.95
+R1c,trial 2 only,60.0,0.1052,21.1,4.40,3.62,4.96
+R1c,trial 3 only,60.0,0.0761,28.5,4.83,3.65,5.32
+R1c,trial 4 only,60.0,0.0833,26.2,4.71,3.63,5.18
+R2,range 60 (paper),60.0,0.0829,26.3,4.72,,
+R2,max/min of 287 complete spines,165.2,0.0829,32.8,5.04,,
+R2,1st-99th percentile of 287,48.6,0.0829,25.0,4.64,,
+R2,2.5th-97.5th percentile of 287,29.5,0.0829,21.7,4.44,,
+R2,max/min of the 20 paired spines,23.6,0.0829,20.3,4.34,,
+R2,max/min of all spines incl. clipped,289058.2,0.0829,80.8,6.34,,
+R2vii,median max/min of 20 spines drawn from the 287,25.8,0.0829,20.9,4.38,,
+R2vii,median max/min of 50 spines drawn from the 287,47.2,0.0829,24.8,4.63,,
+R2vii,median max/min of 100 spines drawn from the 287,67.2,0.0829,27.0,4.76,,
+R2vii,median max/min of 200 spines drawn from the 287,149.9,0.0829,32.2,5.01,,
+R3,pair CV minus segmentation floor F4=0.0192,60.0,0.0807,27.0,4.75,,
+R4,"strength given size (Holler spread), range 60",60.0,0.8213,4.2,2.06,1.30,2.49
+R4,"strength given size, range of 287 spines",165.2,0.8213,5.2,2.38,1.61,2.81
+R5,"cortex, 160 dual connections, spine head volume",60.0,0.3142,8.3,3.05,2.88,3.33
+R5,"cortex, 189 connections with 2+ synapses",60.0,0.3482,7.7,2.94,2.83,3.14
+R5,"cortex, dual connections, cleft size",60.0,0.2800,9.1,3.19,2.79,3.39
+R5,"cortex, 2+ synapses, cleft size",60.0,0.3505,7.6,2.93,2.74,3.26

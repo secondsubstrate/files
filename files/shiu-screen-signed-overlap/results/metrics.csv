@@ -1,0 +1,17 @@
+set,predictor,AP,AUROC,precision_top11
+106 types (primary),model,0.7215,0.8494,0.9091
+106 types (primary),P2,0.4231,0.6941,0.4545
+106 types (primary),O_frac_5 (Q-083b),0.2729,0.7780,0.1818
+106 types (primary),S_frac_5,0.5488,0.7601,0.5455
+106 types (primary),S_frac_5_nt,0.5675,0.7663,0.6364
+106 types (primary),S_count_5,0.5172,0.7585,0.7273
+106 types (primary),S_gauss_5,0.5463,0.7500,0.5455
+106 types (primary),U_frac_5_check,0.2729,0.7780,0.1818
+"103 types without gnome, OinkT, weaver",model,0.7226,0.8491,0.9091
+"103 types without gnome, OinkT, weaver",P2,0.4243,0.6926,0.4545
+"103 types without gnome, OinkT, weaver",O_frac_5 (Q-083b),0.2731,0.7713,0.1818
+"103 types without gnome, OinkT, weaver",S_frac_5,0.5503,0.7608,0.5455
+"103 types without gnome, OinkT, weaver",S_frac_5_nt,0.5690,0.7673,0.6364
+"103 types without gnome, OinkT, weaver",S_count_5,0.5187,0.7592,0.7273
+"103 types without gnome, OinkT, weaver",S_gauss_5,0.5477,0.7504,0.5455
+"103 types without gnome, OinkT, weaver",U_frac_5_check,0.2731,0.7713,0.1818

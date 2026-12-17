@@ -1,0 +1,7 @@
+matched types: 106 of 106  (need all)
+Spearman (ours vs published 50 Hz mean): 0.9647  (need >= 0.9)
+same direction (rate > 0 or not): 105 of 106  (need >= 102)
+confusion matrix from published rates, paper's count reconstructed (TP/FP/FN/TN): 10/1/4/91  (need 10/1/4/91)
+confusion matrix from published rates, literal 'mean > 0': 10/3/4/89
+PASSED: True
+types where the directions differ: peahen (published 0.0167, ours 0.0000)

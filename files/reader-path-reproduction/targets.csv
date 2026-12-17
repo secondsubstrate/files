@@ -1,0 +1,73 @@
+bundle,task,page,target_id,quantity,page_value,tolerance
+research/q-025,Q-025,fly-model-out-of-sample,Q025-1,"MN9 rate, connectome 630, 21 sugar neurons at 100 Hz (Hz) - the one simulated checkpoint",66.6,"stochastic, unseeded: within 20% of the authors' 67.0 Hz (the protocol's own baseline rule), i.e. 53.6-80.4"
+research/q-025,Q-025,fly-model-out-of-sample,Q025-2,"cases agreeing, corrected set (from published rates, score_cases.py)",9 of 15,exact
+research/q-025,Q-025,fly-model-out-of-sample,Q025-3,"cases agreeing, registered set",6 of 12,exact
+research/q-025,Q-025,fly-model-out-of-sample,Q025-4,"responses present that the model missed, corrected set",6 of 11,exact
+research/q-025,Q-025,fly-model-out-of-sample,Q025-5,unit tests of the bundle,pass,exact
+files/fly-sim-census,Q-026,fly-connectome-simulations-census-2026,Q026-1,works in the census,74,exact
+files/fly-sim-census,Q-026,fly-connectome-simulations-census-2026,Q026-2,works with a single author,59,exact
+files/fly-sim-census,Q-026,fly-connectome-simulations-census-2026,Q026-3,works first posted as Zenodo records,59,exact
+files/fly-sim-census,Q-026,fly-connectome-simulations-census-2026,Q026-4,"works silent on a comparison with randomised wiring / with real flies",27 of 74 / 31 of 74,exact
+files/fly-sim-census,Q-026,fly-connectome-simulations-census-2026,Q026-5,"reruns: reproduced / outside tolerance (read from reproductions.csv; the five third-party reruns themselves are not repeated)",4 / 1,exact
+files/roadmap-2008-scorecard,Q-027,roadmap-2008-hardware-scorecard,Q027-1,"12 due table forecasts, 2007-08 dollars: on time / late / not reached",4 / 2 / 6,exact
+files/roadmap-2008-scorecard,Q-027,roadmap-2008-hardware-scorecard,Q027-2,"same, nominal dollars",4 / 1 / 7,exact
+files/roadmap-2008-scorecard,Q-027,roadmap-2008-hardware-scorecard,Q027-3,"computing power bought by $1M in 2019 as a fraction of the forecast 1e18 FLOP/s",about 1/1000,"shortfall factor between 500 and 2000"
+files/roadmap-2008-scorecard,Q-027,roadmap-2008-hardware-scorecard,Q027-4,"memory bought by $1M in 2019 as a fraction of the forecast 8000 TB",about 1/20,"shortfall factor between 15 and 30"
+files/brain-compute-forecasts,Q-029,brain-compute-forecasts-scorecard,Q029-1,"13 forecasts: on time / late / not reached",5 / 4 / 4,exact
+files/brain-compute-forecasts,Q-029,brain-compute-forecasts-scorecard,Q029-2,"shortfall factor of Kurzweil's $1,000 forecasts for 2019, 2020, about 2023 at 32-bit precision",about 80 to 440,"smallest and largest factor round to 80 and 440 at two significant figures"
+files/brain-compute-forecasts,Q-029,brain-compute-forecasts-scorecard,Q029-3,"ratio of the improvement rate the dates needed to the observed GPU rate",more than 3,greater than 3
+files/brain-simulation-forecasts,Q-033,brain-simulation-forecasts-scorecard,Q033-1,"12 forecasts, main reading: on time / late / not reached","1 / 1 / 10 (summary: two met, both about a single rat cortical column)",exact
+files/brain-simulation-forecasts,Q-033,brain-simulation-forecasts-scorecard,Q033-2,"with one year of grace",2 / 0 / 10,exact
+files/brain-simulation-forecasts,Q-033,brain-simulation-forecasts-scorecard,Q033-3,"loose readings",4 / 4 / 4,exact
+files/connectome-forecasts,Q-058,connectome-forecasts-scorecard,Q058-1,"12 due forecasts: on time / late / not reached",5 / 5 / 2,exact
+files/connectome-forecasts,Q-058,connectome-forecasts-scorecard,Q058-2,"shortest and longest delay among the five late",seven months to almost six years,"shortest 0.5-0.7 y, longest 5.5-6.0 y"
+files/connectome-forecasts,Q-058,connectome-forecasts-scorecard,Q058-3,"forecasts not yet due",6,exact
+files/connectome-forecasts,Q-058,connectome-forecasts-scorecard,Q058-4,"second model's blind ratings equal to our current verdicts (agreement.csv)",12 of 14,exact
+files/worm-wiring-or-proximity,Q-030,worm-wiring-or-proximity,Q030-1,"connectome minus shuffled, pairs 15 um or farther (delta, 95% interval)","+0.006 (-0.027 to +0.040)","seeded bootstrap: equal after rounding to 3 decimals"
+files/worm-wiring-or-proximity,Q-030,worm-wiring-or-proximity,Q030-2,"share of measured pairs 15 um or farther",80%,rounds to 80%
+files/worm-wiring-or-proximity,Q-030,worm-wiring-or-proximity,Q030-3,"sign of the advantage for pairs under 15 um, interval excludes zero",positive,exact
+files/worm-wiring-or-proximity,Q-030,worm-wiring-or-proximity,Q030-4,"SHA-256 of third-party inputs",match the pinned values,exact
+files/worm-contact-vs-distance,Q-037,worm-contact-vs-distance,Q037-1,"partial correlation given distance, two contact maps (95% interval)","0.022 (-0.007 to 0.051); 0.025 (-0.005 to 0.054)","seeded bootstrap: equal after rounding to 3 decimals"
+files/worm-contact-vs-distance,Q-037,worm-contact-vs-distance,Q037-2,"given distance and synapses",0.007 and 0.010,equal after rounding to 3 decimals
+files/worm-contact-vs-distance,Q-037,worm-contact-vs-distance,Q037-3,analysis pairs,"7,136",exact
+files/worm-contact-vs-distance,Q-037,worm-contact-vs-distance,Q037-4,"SHA-256 of third-party inputs",match the pinned values,exact
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-1,"average precision: model / P2",0.72 / 0.42,"deterministic: equal after rounding to 2 decimals"
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-2,"AP difference and 95% interval",+0.30 (+0.03 to +0.52),equal after rounding to 2 decimals
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-3,"AUROC: model / P2; difference and interval","0.85 / 0.69; +0.16 (-0.02 to +0.36)",equal after rounding to 2 decimals
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-4,overall verdict,not distinguishable on this sample,exact
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-5,"positive control replayed from the published rates: rank correlation; same direction (the two-hour simulation is not repeated)",0.965; 105 of 106,exact at the printed precision
+files/shiu-screen-baselines,Q-032,shiu-screen-results,Q032-6,"SHA-256 of third-party inputs",match the pinned values,exact
+files/survey-40-percent,Q-036,survey-40-percent-neuroscientists,Q036-1,"medians recomputed from the OSF data (decoding, second question, emulation)",41 / 62 / 40,exact
+files/survey-40-percent,Q-036,survey-40-percent-neuroscientists,Q036-2,"respondents; gave the decoding estimate; gave the emulation estimates",312; 226; 223,exact
+files/survey-40-percent,Q-036,survey-40-percent-neuroscientists,Q036-3,texts quoting the number,26,exact
+files/survey-40-percent,Q-036,survey-40-percent-neuroscientists,Q036-4,"as asked / revival or uploading / about people / '40% of neuroscientists'",4 / 11 / 8 / 3,exact
+files/survey-40-percent,Q-036,survey-40-percent-neuroscientists,Q036-5,"agreement of the two codings","159 of 182 cells; kappa 0.72 (people), 0.60 (in principle), 0.66 (exact), 0.13 (other question)",exact; kappa at 2 decimals
+files/uploading-survey-numbers,Q-047,uploading-survey-numbers,Q047-1,"agree answers / all answers to the uploading item",572 of 2617 (21.86%),exact
+files/uploading-survey-numbers,Q-047,uploading-survey-numbers,Q047-2,"SHA-256 of the downloaded data file",matches the pinned value,exact
+files/state-personhood-laws,Q-034,state-personhood-laws-and-emulation,Q034-1,"states with a law in force denying personhood to AI; texts read",4; 7,exact
+files/state-personhood-laws,Q-034,state-personhood-laws-and-emulation,Q034-2,table check script and its tests,pass,exact
+files/permutation-city-ai-column,Q-035,permutation-city-ai-column,Q035-1,"rows; rows that change status (D / U)",11; 9 (8 / 1),exact
+files/permutation-city-ai-column,Q-035,permutation-city-ai-column,Q035-2,row check script and its tests,pass,exact
+files/right-to-leave-prior-work,Q-045,right-to-leave-prior-work,Q045-1,works compared; works conflicting on deletion or changing a mind,22; 9,exact
+files/right-to-leave-prior-work,Q-045,right-to-leave-prior-work,Q045-2,"agreement of two codings: cells, percent, kappa","85 of 110 (77%), kappa 0.65",exact; kappa at 2 decimals
+files/right-to-leave-prior-work,Q-045,right-to-leave-prior-work,Q045-3,"agreement on whether a work speaks to a principle",92% (kappa 0.81),at the printed precision
+files/right-to-leave-prior-work,Q-045,right-to-leave-prior-work,Q045-4,"first 21 works alone","81 of 105, kappa 0.65 and 0.83",at the printed precision
+files/right-to-leave-exit-literature,Q-060,right-to-leave-prior-work,Q060-1,objections; quotations,12; 26,exact
+files/right-to-leave-exit-literature,Q-060,right-to-leave-prior-work,Q060-2,"agreement of two codings",9 of 12 (kappa 0.54),exact; kappa at 2 decimals
+files/neural-data-laws,Q-046,neural-data-laws-and-preserved-brains,Q046-1,texts read; US texts defining neural data; of them defined only by activity,13; 8; 7,exact
+files/neural-data-laws,Q-046,neural-data-laws-and-preserved-brains,Q046-2,"agreement of two readers",39 of 52,exact
+files/anatomical-gift-hipaa,Q-048,anatomical-gift-and-hipaa-preserved-brains,Q048-1,"agreement of two readers",32 of 35,exact
+files/anatomical-gift-hipaa,Q-048,anatomical-gift-and-hipaa-preserved-brains,Q048-2,table check script and its tests,pass,exact
+files/oregon-assisted-dying-preservation,Q-050,oregon-assisted-dying-and-preservation,Q050-1,texts read; agreement of two readers,10; 65 of 70,exact
+files/oregon-assisted-dying-preservation,Q-050,oregon-assisted-dying-and-preservation,Q050-2,table check script and its tests,pass,exact
+files/brain-bank-consent-forms,Q-051,brain-bank-consent-forms,Q051-1,documents read; agreement of two readers; quotations added by the second reader,6; 57 of 72; 14,exact
+files/brain-bank-consent-forms,Q-051,brain-bank-consent-forms,Q051-2,table check script and its tests,pass,exact
+files/legal-map,Q-052,legal-map,Q052-1,"agreement of two readers on the new reading; differences settled",34 of 40; 6,exact
+files/legal-map,Q-052,legal-map,Q052-2,"map build and table check scripts and their tests",pass,exact
+files/wikipedia-mind-uploading-check,Q-061,wikipedia-mind-uploading-check,Q061-1,"statements: supported / differs / overtaken / no supporting reference / could not check",60: 29 / 13 / 3 / 7 / 8,exact
+files/wikipedia-mind-uploading-check,Q-061,wikipedia-mind-uploading-check,Q061-2,"agreement of two coders","49 of 60 (82%), kappa 0.71",exact; kappa at 2 decimals
+files/wikipedia-mind-uploading-check,Q-061,wikipedia-mind-uploading-check,Q061-3,candidates extracted,86,exact
+files/emulation-and-ai-risk,Q-062,emulation-and-ai-risk-premises,Q062-1,texts; premises; checkable; checked,20; 103; 29; 25,exact
+files/emulation-and-ai-risk,Q-062,emulation-and-ai-risk-premises,Q062-2,"confirmed / in part / contradicted / not checked",16 / 9 / 0 / 4,exact
+files/emulation-and-ai-risk,Q-062,emulation-and-ai-risk-premises,Q062-3,"agreement on kind; on checkability (first 87 premises)","79 of 87 (kappa 0.85); 76 of 87 (kappa 0.72)",exact; kappa at 2 decimals
+files/emulation-and-ai-risk,Q-062,emulation-and-ai-risk-premises,Q062-4,premises that are arguments,68,exact

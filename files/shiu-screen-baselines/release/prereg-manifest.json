@@ -1,0 +1,26 @@
+{
+ "released_utc": "2026-12-06T19:58:38+00:00",
+ "page_source": {
+  "path": "site/content/articles/shiu-screen-preregistration.md",
+  "sha256": "c5b8fbb3dc00793c7622b0be89a710ded0c489a7460b7f6b5758136f014a3d7e"
+ },
+ "files": {
+  "FILES.txt": "74129dca6ef1c31363dc94a54f22f6db0653064e985f8eb56c7903d58f9295d7",
+  "LICENSE": "95dfb3d67853863dec6e1788ee95e35c5cfc0f3decb0947fd0319a41947b4e7e",
+  "analysis.py": "13f71c36d7165ba0d2bf2eb103afa82c7f86ca2f04da9e5868c9a215a8e328fc",
+  "build_table.py": "0e2db1dfe9980b0a8dfeeb5fa33ba0a4234cb61f5269736c8110fee03474fb66",
+  "data/COLUMNS.md": "235f4554039a621fa018bff7638926f7a738d41c3752de68c0ac9c3afa03cba2",
+  "data/input_hashes.txt": "33f5ef50678ace9f163b236d67de57072f83723da5b0a714e84f77bfa2e75530",
+  "data/screen_types.csv": "928b5754d874dc6269e05f775835bd459e24bdff663a772d126687f650e85051",
+  "inputs.py": "16ca429d761475f93a3074eaacacd9f7dd0da37b06f6fdbe512580659b94bb98",
+  "metrics.py": "cef5cc03be35c05395d16006eca763a4f98a41e48f34f8421536adf165825aec",
+  "positive_control.py": "2014b0fc2fd290b295ea5cc5e73b0b74f3f826691d99330bc5db74bf78f497b0",
+  "power.py": "1aad047019c6065bb357dc25db14c850c9c47fbd0d1de048cfa1d4d8fd6dae0e",
+  "predictors.py": "c2e42738ba87a706aced69e95318cd09be0f6401228bc64a9adf0e8d9ea4befa",
+  "requirements.txt": "4f6e41b202e29c30b2881796300c6c680e71422685fb46ebf9c38d2a0ebee761",
+  "results/power.csv": "e9e24e4e304d27b1fa9a56834286f43f395fad6bfdc282e08bf72a917a01e0b4",
+  "run_all.sh": "002fd8ff73dd0560947d3ca40a1c67b9472c9e7074bcbfe80fe5f632e7adc305",
+  "runs/log.jsonl": "547551f38b0e602c8a75283a8e9e9cf2b44d92f2fd253e8229478c4382029439",
+  "test_q032.py": "db72bcee240ecc5313cf48e7055e56ec43ecf4943c745984ad239c1f15cad2ad"
+ }
+}

@@ -1,0 +1,12 @@
+URL: https://www.janelia.org/fish-firewire
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; the page carries no date (copyright line: 2026))
+---
+Fish Fire&Wire: A whole-brain dense connectome with function, behavior, and structure
+
+Three institutions have worked together to generate the first vertebrate whole brain connectome and integrate it with the animal’s behavior and neural activity. Investigators at Janelia, Google, and Harvard have constructed at single synapse resolution the wiring diagram of a young behaving zebrafish. The neuronal activity of the same animal’s brain was also recorded while the animal underwent a set of behaviors. These two data sets were superimposed allowing “firing and wiring” to be directly linked. Because sensory structures and muscle outputs are included, behaviors can be tracked from sensation to action. The data is now available for analysis under terms provided by the developers.
+[...]
+This project is a collaboration between researchers at Janelia Research Campus, researchers in the Molecular and Cellular Biology department at Harvard University, and a team at Google Research. The teams performed whole-brain light-sheet imaging in a behaving zebrafish, stained, sectioned and imaged the same animal to obtain a high-throughput, high-resolution serial electron microscope volume.  Automated segmentation, synapse detection, and light-to-vEM registration pipelines were then deployed with the help of pilot manual reconstructions. The result was a reconstructed fish brain including peripheral sensory and motor structures.
+
+Several members of this collaboration had previously participated in generating dense connectomes in multiple organisms. As a consequence, the collaboration brought together considerable experience in connectomics technology, in computational image processing for stitching, alignment and segmentation, and in human annotation to proofread and augment the automated segmentation. A group of annotators is in the process of spending ~35 proofreader years to complete the project.
+
+The work is not yet complete but it is anticipated that a relatively complete “snapshot” of the draft connectome with associated activity data will be released by the end of July. We encourage interested researchers who seek access before publication, to do so via  the form linked below.

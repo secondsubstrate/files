@@ -1,0 +1,8 @@
+URL: https://www.biorxiv.org/content/10.1101/2025.10.09.680999v2.full
+Retrieved: 2026-12-07 (read through the Keenable fetcher (the site refuses direct download); passage as returned)
+---
+Berg et al., Sexual dimorphism in the complete connectome of the Drosophila male central nervous system, bioRxiv version 2
+
+Using 7 enhanced focused ion beam scanning electron microscopy (eFIB-SEM) systems over 13 months, we generated an image volume of 160 teravoxels at 8×8×8 nm isotropic resolution (0.082 mm3 total volume) encompassing the central brain, optic lobes, and ventral nerve cord (VNC, insect spinal cord analogue) (Fig 1a).
+[...]
+In total, we identified, proofread and annotated 166,691 neurons (including sensory axons) across the entire volume (Fig 1b).

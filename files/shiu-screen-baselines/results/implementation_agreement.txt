@@ -1,0 +1,34 @@
+OK   types: 106 vs 106
+OK   labels: identical required
+OK   P1: identical after rounding required
+OK   P2: identical after rounding required
+OK   P3: max |diff| 0.000e+00 vs tolerance 4.020e-08
+OK   model score: max |diff| 0.000e+00
+OK   AP model: ours 0.721520, theirs 0.721520
+OK   AUROC model: ours 0.849379, theirs 0.849379
+OK   precision_top11 model: ours 0.909091, theirs 0.909091
+OK   AP P1: ours 0.366558, theirs 0.366558
+OK   AUROC P1: ours 0.666149, theirs 0.666149
+OK   precision_top11 P1: ours 0.412924, theirs 0.412924
+OK   AP P2: ours 0.423050, theirs 0.423050
+OK   AUROC P2: ours 0.694099, theirs 0.694099
+OK   precision_top11 P2: ours 0.454545, theirs 0.454545
+OK   AP P3: ours 0.519337, theirs 0.519337
+OK   AUROC P3: ours 0.718168, theirs 0.718168
+OK   precision_top11 P3: ours 0.545455, theirs 0.545455
+OK   dAP_lo model-P2: ours +0.0327, theirs +0.0327
+OK   dAP_hi model-P2: ours +0.5183, theirs +0.5183
+OK   dAUROC_lo model-P2: ours -0.0233, theirs -0.0233
+OK   dAUROC_hi model-P2: ours +0.3571, theirs +0.3571
+OK   dAP_lo model-P1: ours +0.1332, theirs +0.1332
+OK   dAP_hi model-P1: ours +0.5854, theirs +0.5854
+OK   dAUROC_lo model-P1: ours +0.0606, theirs +0.0606
+OK   dAUROC_hi model-P1: ours +0.3067, theirs +0.3067
+OK   dAP_lo model-P3: ours -0.0742, theirs -0.0742
+OK   dAP_hi model-P3: ours +0.4453, theirs +0.4453
+OK   dAUROC_lo model-P3: ours -0.0609, theirs -0.0609
+OK   dAUROC_hi model-P3: ours +0.3424, theirs +0.3424
+OK   verdict AP: ours 'model better', theirs 'model better'
+OK   verdict AUROC: ours 'not distinguishable on this sample', theirs 'not distinguishable on this sample'
+OK   verdict overall: ours 'not distinguishable on this sample', theirs 'not distinguishable on this sample'
+ALL TOLERANCES MET: True

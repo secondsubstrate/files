@@ -1,0 +1,64 @@
+row,quantity,text_on_this_page,source,text_on_source
+1,real minus shuffled under 10 um,+0.18 (0.06 to 0.29) under 10 µm,worm-wiring-or-proximity,0.18 higher than the shuffled model's (95% interval 0.06 to 0.29)
+1,real minus shuffled 15 um and more,**+0.006 (−0.027 to +0.040)** for pairs 15 µm or more apart,worm-wiring-or-proximity,+0.006 (−0.027 to +0.040)
+1,share of far pairs,80% of the pairs,worm-wiring-or-proximity,"These are 8,826 of the 11,010 held-out pairs scored in the current release (80%)"
+1,preprint version,"(preprint, version 4, 2026)",worm-wiring-or-proximity,In version 4 of their preprint
+1,earlier release far advantage,"An earlier release, outside the protocol, shows a small far advantage",worm-wiring-or-proximity,"With the earlier model release, a small far advantage appears"
+2,Ravi partial correlation,(partial correlation 0.04),worm-contact-vs-distance,"a small effect, partial correlation 0.04"
+2,contact given distance,"given distance: 0.022 and 0.025, intervals include zero",SS-0045,partial Spearman correlation 0.022 (95% interval -0.007 to 0.051) and 0.025 (-0.005 to 0.054)
+2,contact given distance and counts,0.019 and 0.019 (−0.012 to 0.049 and −0.010 to 0.049),worm-contact-vs-distance,**0.019 (−0.012 to 0.049)** and **0.019 (−0.010 to 0.049)**
+2,0.04 inside with counts,"with counts, 0.04 is inside our intervals",worm-contact-vs-distance,"with synapse counts, 0.040 is inside our intervals"
+2,pre-registered replication,the pre-registered test did not replicate,worm-contact-vs-distance,this pre-registered test does **not replicate** the claim
+2,presence control bound,"with presence instead of counts, 0.040 lies just above both upper bounds",worm-contact-vs-distance,Ravi's 0.040 lies just above both upper bounds
+2,broader atlas,the broader atlas gives small positive values,worm-contact-vs-distance,Other summaries of the responses: small positive values
+3,operator AUC,(AUC 0.637),SS-0072,against 0.637 for the operator
+3,direct synapses,direct synapses (0.562),worm-paths-vs-distance,against 0.562 for direct synapses
+3,distance AUC,**0.766 (0.743 to 0.787)**,SS-0072,AUC 0.766 (95% interval 0.743 to 0.787) for distance
+3,operator added to distance,+0.006 (−0.002 to +0.013),SS-0072,raises cross-validated AUC by 0.006 (-0.002 to +0.013)
+3,random diagrams,"beats all 1,000 distance-keeping random diagrams",worm-distance-checks,"the real diagram is above all 1,000 of either kind"
+3,random diagrams average,0.637 against an average of 0.578,worm-distance-checks,AUC 0.637 against an average of 0.578
+4,AUC all pairs,AUC 0.567 over all class pairs,SS-0076,the AUC of connected against unconnected pairs (ties counting half) is 0.567 over all pairs
+4,AUC within bands,**0.561 (0.536 to 0.573)**,SS-0076,0.561 (95% interval 0.536-0.573) within bands
+4,margin kept,about 90% of the margin above chance remains,SS-0076,about 90% of the AUC margin above 0.5 remains
+4,absolute correlations,(absolute correlations),worm-correlation-vs-distance,then taken as an absolute value
+5,screen size,which of 106 cell types,SS-0006,Screen base rate: 14 of the 106 screened cell types elicited proboscis extension in real flies
+5,accuracy claim,with over 90% accuracy,SS-0006,the model predicted activation phenotypes with more than 90% accuracy
+5,84 percent,84% elsewhere,SS-0006,without the screen it is 49 of 58 (84%)
+5,always no,"Always ""no"": 92 of 106; the model: 101",SS-0006,"That is 101 of 106 correct, against 92 of 106 for always predicting 'no extension'"
+5,model AP AUROC,Average precision: model 0.72,SS-0080,"the model's published MN9 rates rank them better (AP 0.72, AUROC 0.85)"
+5,path sum,two path sums 0.42 and 0.36,shiu-linear-results,AP 0.36 against 0.42
+5,overlap,synapse overlap with MN9's inputs 0.27,SS-0080,"ranks them above chance (AUROC 0.78, AP 0.27)"
+5,distance,distance 0.13,SS-0080,"does not rank the types above chance (AUROC 0.50, AP 0.13)"
+5,verdict path sum,**not distinguishable on this sample**,SS-0081,the overall verdict is 'not distinguishable on this sample'
+5,later experiments,On 27 later experiments: 19 agree,fly-model-out-of-sample,it agreed with 19 of 27
+5,always response,"always ""response"" also 19",fly-model-out-of-sample,Always guessing 'response' would also have agreed with 19
+5,positives,Row 5 is one screen with 14 positive types,SS-0080,14 types made flies extend the proboscis
+5,shortest path column,"a ""Shortest Path"" column",shiu-screen-results,"published ""Shortest Path"" column"
+5,AP verdict sums,The model beat the sums and overlap by average precision,shiu-linear-results,AP favoured the model and AUROC was inconclusive
+5,AP verdict overlap,by AUROC the gaps were undecided,shiu-screen-results,"the model is better by AP, not distinguishably by AUROC"
+5,distance verdict,better than distance on both,shiu-screen-results,the model ranks the screen better than distance
+5,direct wiring rule,a direct-wiring rule 15,fly-model-out-of-sample,a rule that only asks for a direct excitatory connection with 15
+5,missed excitations,missed 8 of 18 excitations,fly-model-out-of-sample,it missed 8 of the 18 excitations that were there
+5,no false excitation,predicted none absent,fly-model-out-of-sample,the model predicted no excitation that an experiment did not find
+6,accuracy,72.4% of evaluated neurons,SS-0088,for 72.4% of the evaluated neurons
+6,shuffles,"above 1,000 shuffled networks",SS-0088,"significantly above the null distribution from 1,000 shuffled networks"
+6,21 of 29,72.4% is **21 of 29**,SS-0088,72.4% is 21 of 29 evaluated entries
+6,20 of 29,**20 of 29**,SS-0088,the all-excited answer scores 20 of 29 (69.0%)
+6,not run,We did not run the model,SS-0088,We did not run the model
+6,candidates,"the 29 entries are candidate identities, not recorded cells",SS-0088,The 29 are candidate identities rather than recorded cells
+6,p value,(permutation p = 0.025),SS-0088,permutation p = 0.025
+6,figure six,*Not shown (Fig. 6):*,SS-0088,the Figure 6 comparisons do not include answering 'excited' for every neuron
+7,r2 paper,"(r² 0.77, 135 connection types of the fly)",fly-synapse-count-epsp,with r² = 0.77 over 135 connection types
+7,reproduces,Density reproduces (0.765),fly-synapse-count-epsp,r² of density against amplitude over the 135 connections is 0.765 (paper: 0.77)
+7,out of sample,"density explains **71%** of the variance, count **51%**, the mean alone −1%",fly-synapse-count-epsp,"""count × constant"" explains 51% of the variance (error 0.71 mV root mean square), ""density × constant"" 71% (0.54 mV); the mean alone explains nothing"
+7,mean alone,the mean alone −1%,fly-synapse-count-epsp,mean of the others (no anatomy) | — | −0.01
+8,Spearman,(Spearman 0.73),SS-0071,Spearman correlation 0.73
+8,ten connections,In ten connections of mouse cortex,SS-0071,In the ten connections between layer 2/3 pyramidal neurons of mouse somatosensory cortex
+8,LOO with size,Leave-one-out median relative error **18%** with size,SS-0071,a line fitted to nine connections predicts the tenth with a median relative error of 18%
+8,LOO without size,**63%** without,SS-0071,against 63% when size is ignored
+8,spread,"five connections within 5%, the other five off by 31% to 473%",SS-0071,"(five within 5%, the other five off by 31% to 473%)"
+8,synapse size measure,(summed postsynaptic density area),synapse-size-strength-ten-connections,summed postsynaptic density area
+8,no held-out error reported,none found in the material open to us,synapse-size-strength-ten-connections,we found no error for a connection held out of the fit
+related,pairs,on 205 pairs,SS-0070,on the 205 neuron pairs for which the atlas makes a prediction
+related,difference,**+0.16 (−0.10 to +0.39)**,SS-0070,a difference of +0.16 (-0.10 to +0.39)
+related,verdict,not distinguishable,SS-0070,'not distinguishable on these data'

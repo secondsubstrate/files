@@ -1,0 +1,21 @@
+premise_id,field,coder_a,coder_b,final,reason
+C01-4,type,established,argument,argument,A causal claim about a decade of research that no single source settles; the factual part is what the linked post documents.
+C01-4,checkable,yes,no,yes,"Kept checkable for the named part only (what the linked source documents), under the protocol's rule for arguments with a factual part. Leaving it unchecked would drop the one premise that concerns AI companies, including the maker of the model writing this."
+C02-2,type,established,argument,established,"The sentence states measurements and prices as fact ('took', 'costs'); the last sentence is arithmetic on them. Both coders marked it checkable."
+C02-7,type,argument,forecast,argument,"An estimate of the effect of a hypothetical investment, derived in the text's appendix; conditional, not a statement about what will happen."
+C08-6,type,established,open,established,"'My sense is' marks an impression, but the sentence is about how a named 2011 report treated the question, and both coders marked it checkable."
+C09-4,checkable,no,yes,no,The factual part (psychology and psychiatry exist and assess antisocial tendencies) is not in dispute and the text names no source; the comparison with screening AI is the argument.
+C09-6,checkable,no,yes,yes,"Changed after the independent review (pass 2, finding 3). 'Much of the information processing' is a contested generalisation that no single source settles, but the text cites a source for a narrower factual part (that synapses play an active role in information processing, its reference 17), and the protocol allows a check of a named part. That source was not read; the verdict records this."
+C10-3,checkable,no,yes,no,"The report is the first-hand record of what its own workshop agreed. A text is not counted as the check of its own statement (protocol, deviation of 2026-12-07)."
+C10-4,checkable,no,yes,no,Same: the report is the primary record of the estimate. What was asked and how the number was produced is described on the page instead of scored.
+C10-7,checkable,no,yes,no,Same as C10-4 (added premise).
+C11-2,checkable,no,yes,no,'Past discussions generally assumed' names no discussion; not identifiable from the text.
+C11-3,type,forecast,established,established,"A report of what a speaker proposed (like C17-3, a report of someone's estimate). Because the final kind is 'established', the speaker's claim is not in the list of forecasts; it is in the full table."
+C11-3,checkable,no,yes,yes,"Changed after the independent review (pass 2, finding 2). The report points to recordings of the presentations, so the talk is an outside source in the same position as the podcast of H01-1. The recording was not checked; the verdict records this."
+C11-4,checkable,no,yes,no,First-hand record of its own workshop; not counted as the check of its own statement.
+C13-1,checkable,no,yes,no,Private conversations of the authors; no published source.
+C17-2,checkable,no,yes,no,The page names no survey or source for what 'researchers tend to believe'.
+C22-3,type,argument,open,open,It stands in a list of questions the dialogue left unanswered and ends with 'What other important arguments are there here?'.
+C25-3,type,established,argument,argument,The first half is a fact with a linked source; 'partially due to a lack of funding and effort' is the author's explanation. Both coders marked the factual part checkable.
+H01-1,type,established,argument,argument,Koene's sentence is itself an argument; the text reports it.
+H01-1,checkable,yes,no,yes,"Kept checkable for the part 'Koene said this in the cited podcast', as for C04-3: the text points to an external recording. The verdict records that the audio was not checked."

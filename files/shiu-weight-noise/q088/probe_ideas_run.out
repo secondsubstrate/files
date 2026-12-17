@@ -1,0 +1,34 @@
+types 106, positives 14
+Q-083 fixed model: AP 0.722 AUROC 0.849
+Q-083 fixed P2: AP 0.423 AUROC 0.694
+Q-083 fixed O_frac_5: AP 0.273 AUROC 0.778
+Q-083 fixed O_gauss_5: AP 0.334 AUROC 0.820
+Q-083 fixed S_frac_5: AP 0.549 AUROC 0.760
+Q-080 reference run (spikes): AP 0.728 AUROC 0.851
+A1: AP 0.690 AUROC 0.804
+A2: AP 0.706 AUROC 0.849
+A3: AP 0.718 AUROC 0.813
+A4: AP 0.587 AUROC 0.752
+A5: AP 0.640 AUROC 0.811
+A6: AP 0.719 AUROC 0.848
+A7: AP 0.586 AUROC 0.793
+A8: AP 0.665 AUROC 0.773
+B1: AP 0.717 AUROC 0.847
+B2: AP 0.728 AUROC 0.852
+B3: AP 0.736 AUROC 0.849
+C1: AP 0.728 AUROC 0.849
+C2: AP 0.728 AUROC 0.851
+C3: AP 0.737 AUROC 0.850
+F1: AP 0.737 AUROC 0.853
+F2: AP 0.689 AUROC 0.836
+F3: AP 0.582 AUROC 0.760
+F4: AP 0.650 AUROC 0.797
+H1: AP 0.645 AUROC 0.763
+H2: AP 0.664 AUROC 0.836
+H3: AP 0.612 AUROC 0.793
+H4: AP 0.752 AUROC 0.852
+arm A (8 draws): AUROC below O_frac_5 2, below O_gauss_5 6, below S_frac_5 1; AP below S_frac_5 0
+arm B (3 draws): AUROC below O_frac_5 0, below O_gauss_5 0, below S_frac_5 0; AP below S_frac_5 0
+arm C (3 draws): AUROC below O_frac_5 0, below O_gauss_5 0, below S_frac_5 0; AP below S_frac_5 0
+arm F (4 draws): AUROC below O_frac_5 1, below O_gauss_5 2, below S_frac_5 1; AP below S_frac_5 0
+arm H (4 draws): AUROC below O_frac_5 1, below O_gauss_5 2, below S_frac_5 0; AP below S_frac_5 0

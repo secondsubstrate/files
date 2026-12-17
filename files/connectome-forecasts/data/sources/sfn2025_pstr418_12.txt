@@ -1,0 +1,46 @@
+URL: https://www.sfn.org/-/media/SfN/Documents/NEW-SfN/Meetings/Neuroscience-2025/Abstracts-and-Sessions/Abstract-PDFs/SFN25_Abstracts-PDF-Posters_WED_AM_Final.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout, blank lines removed; poster PSTR418.12, found by our search of the volume, Q-064)
+---
+Poster
+PSTR418: Connectomics II
+Location: SDCC Halls B-H
+Time: Wednesday, November 19, 2025, 8:00 AM - 12:00 PM
+Program #/Poster #: PSTR418.12/UU14
+Topic: J.03. Anatomical Methods
+Support:               NIH Grant U19NS104653
+                       NIH Grant 1R01NS124017
+                       NSF Grant IIS-1912293
+                       NSF Grant GRFP DGE1745303
+                       Simons Foundation Grant SCGB 542943SPI
+                       Howard Hughes Medical Institute
+                       Janelia Research Campus Graduate Research Fellowship
+Title: Structure and function of an entire vertebrate brain
+Authors: *A. B. CHEN1, M. PETKOVA1, M. JANUSZEWSKI3, J.-M. LUECKMANN5, A.
+DEV6, G. IHRKE7, J. W. LICHTMAN1, V. JAIN4, F. ENGERT2;
+2
+  MCB, 1Harvard Univ., Cambridge, MA; 3Google Res., Pfaffikon SZ, Switzerland; 4Google
+Res., Mountain View, CA; 5Res. Ctr. Caesar, An Associate of the Max-Pl, Bonn, Germany;
+6
+  Project Tech. Resources, 7HHMI Janelia Res. Campus, Ashburn, VA
+Abstract: A fundamental idea in systems neuroscience is that the functional response properties
+of neurons depend in large part on their synaptic connections, but testing these hypotheses has
+been challenging. Ideally, one would want a dataset consisting of both synaptic resolution
+connectivity, acquired with volumetric electron microscopy, for a circuit, as well as the activity,
+acquired using functional calcium or voltage imaging, of all its constituent neurons. For much of
+the history of neuroscience, such an experiment was technically infeasible, and it remains so in
+mammals, for which the largest scale functional connectomics efforts in the cerebral cortex span
+less than 0.5% of the brain's total volume. Here, we bridge neuronal activity and connectivity in
+an entire larval zebrafish brain. We leveraged the small size and optical accessibility of the larval
+zebrafish by first performing whole-brain calcium imaging to record the functional responses of
+a majority of the larval zebrafish brain's roughly 100,000 neurons during a variety of visually
+driven behaviors including motor learning, flash-induced startle, optomotor response, and
+futility-induced passivity. The animal was then fixed, stained, sectioned, and imaged via
+scanning electron microscopy to obtain a synaptic-resolution anatomical volume. Machine
+learning-based automatic segmentation methods were applied to generate a preliminary
+segmentation. Finally, the functional imaging dataset was registered to the electron microscopy
+volume to combine functional and anatomical information for each neuron. We present
+preliminary findings based on manual reconstruction of circuits of interest illustrating the utility
+of this dataset for generating hypotheses and testing existing circuit models generated from
+functional imaging alone.
+Disclosures: A.B. Chen: None. M. Petkova: None. M. Januszewski: None. J. Lueckmann:
+None. A. Dev: None. G. Ihrke: None. J.W. Lichtman: None. V. Jain: None. F. Engert: None.

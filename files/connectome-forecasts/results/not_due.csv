@@ -1,0 +1,7 @@
+id,author,made,deadline,deadline_strict,target,verdict,already_met_on,cost_text
+SEUNG12,Sebastian Seung,2012-02,2100-12-31,,human_brain connectome,not yet due,,
+NGAI21,"John Ngai (director, NIH BRAIN Initiative)",2021-03-22,2041-03-22,2031-03-22,mouse_brain connectome,not yet due,,
+WT23m,Wellcome Trust report,2023-06-21,2038-06-21,2033-06-21,mouse_brain connectome,not yet due,,"$7.5-21.7 billion 'using current state-of-the-art technologies', of which $7-21 billion is proofreading (same report)"
+WT23d,Wellcome Trust report,2023-06-21,2033-06-21,,mouse_brain connectome,not yet due,,
+GOOG23,"Google Research (Connectomics team), with Harvard and others, under NIH BRAIN CONNECTS",2023-09-26,2028-09-08,,mouse_hippocampus_2pct connectome,not yet due,,$33 million for the project
+E11_24,Andrew Payne (E11 Bio),2024-12-03,2029-12-03,,mouse_brain connectome,not yet due,,'a 100-fold reduction in the cost of a mouse connectome in five years' (same post)

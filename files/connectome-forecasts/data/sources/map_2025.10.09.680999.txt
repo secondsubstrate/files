@@ -1,0 +1,12 @@
+URL: https://doi.org/10.1101/2025.10.09.680999
+Retrieved: 2026-12-07 (api.biorxiv.org/details/biorxiv/10.1101/2025.10.09.680999)
+---
+Sexual dimorphism in the complete connectome of the Drosophila male central nervous system
+Versions posted: 2025-10-09, 2025-10-30
+Published as: 10.1016/j.cell.2026.08.015
+
+Sex differences in behaviour exist across all animals, typically under strong genetic regulation. In Drosophila, fruitless/doublesex transcription factors can identify dimorphic neurons but their organisation into functional circuits remains unclear.
+
+We present the connectome of the entire Drosophila male central nervous system. This contains 166,691 neurons spanning the brain and nerve cord, fully proofread and annotated including fruitless/doublesex expression and 11,691 types. We provide the first comprehensive comparison between male and female brain connectomes to synaptic resolution, finding 7,205 isomorphic, 114 dimorphic, 262 male-specific and 69 female-specific types.
+
+This resource enables analysis of full sensory-to-motor circuits underlying complex behaviours and the impact of dimorphic elements. Sex-specific/dimorphic neurons are concentrated in higher brain centres while the sensory and motor periphery are largely isomorphic. Within higher centres, male-specific connections are organised into hotspots defined by male-specific neurons or arbours. Numerous circuit switches reroute sensory information to form antagonistic circuits controlling opposing behaviours.

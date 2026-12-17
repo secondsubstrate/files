@@ -1,0 +1,22 @@
+id,reading,deadline,verdict,met_by,met_on,delay_years
+DENK12,loose,2022-02-22,not reached,,,
+BRAIN14,loose,2020-09-30,late,ZF22,2022-10-24,2.06
+BRAIN14,permissive,2020-09-30,late,FFW_ABS,2026-07-09,5.77
+BRAIN14,no_abstracts,2020-09-30,late,FFW,2026-09-03,5.92
+MIC17,loose,2021-01-31,late,MICRONS,2021-07-29,0.49
+MIC17,permissive,2021-01-31,not reached,,,
+RUBIN17,strict,2022-11-03,late,FLYWIRE,2023-06-27,0.65
+RUBIN17,permissive,2022-11-03,on time,FAFB_AUTO,2019-12-13,-2.89
+RUBIN17,abstract_alt,2022-11-03,late,FLYWIRE_ABS,2022-11-13,0.03
+HHMI20a,strict,2022-12-31,late,MALECNS,2025-10-05,2.76
+HHMI20a,loose,2022-12-31,late,FLYWIRE+MANC_ABS,2023-06-27,0.49
+HHMI20a,permissive,2022-12-31,late,MALECNS,2025-10-05,2.76
+HHMI20b,no_abstracts,2020-12-31,late,MCNS_IMG2,2024-04-18,3.30
+WT23,permissive,2024-06-21,on time,FLYWIRE+MANC (earlier),2023-06-27,-0.99
+JAN23a,permissive,2023-12-31,on time,FLYWIRE,2023-06-27,-0.51
+JAN23b,loose,2023-12-31,on time,FLYWIRE,2023-06-27,-0.51
+JAN23b,permissive,2023-12-31,on time,OL_ABS,2023-11-12,-0.13
+JAN23b,no_abstracts,2023-12-31,late,OL_ARCH,2024-04-10,0.28
+ECK23,permissive,2024-05-10,already existed,,,
+ECK23,abstract_alt,2024-05-10,already existed,,,
+WT23b,permissive,2023-12-31,on time,FLYWIRE,2023-06-27,-0.51

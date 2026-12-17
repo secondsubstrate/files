@@ -1,0 +1,8 @@
+URL: https://gwern.net/doc/ai/2008-sandberg-wholebrainemulationroadmap.pdf
+Retrieved: 2026-12-07 (downloaded with curl; text by pdftotext -layout; mirror of Sandberg and Bostrom, Whole Brain Emulation: A Roadmap, FHI Technical Report 2008-3 (fhi.ox.ac.uk no longer resolves))
+---
+and neuron connectivity: see Table 2) we appear to have already achieved the resolution
+requirements and the remaining problem is in data/tissue management and scaling up
+methods to handle large brains. Using KESM or ATLUM it should be possible in the very
+near future to construct a detailed connectome of the brain, in particular the exact
+interconnections of cortical minicolumns.

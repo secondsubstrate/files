@@ -1,0 +1,6 @@
+URL: https://alleninstitute.org/news/iarpa-awards-18-7-million-contract-to-allen-institute-for-brain-science-as-part-of-project-with-baylor-college-of-medicine-and-princeton-university-to-reconstruct-neuronal-connections/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc)
+---
+March 10, 2016
+[...]
+The end goal of the project is to create a reconstruction of a cubic millimeter of brain tissue, the size of a grain of sand, yet containing the largest section of brain ever to be studied in this way to date.

@@ -1,0 +1,20 @@
+Q-080: sigma = 0.7132 (arms A, B); fly sigma 1.1231 (arm F), 0.8921 (arm H); draws: A1 A2 A3 A4 A5 A6 A7 A8 B1 B2 B3 C1 C2 C3 F1 F2 F3 F4 H1 H2 H3 H4
+reference (Q-032 run), rule 'at least 2 MN9 spikes in 30 trials': 11 predicted, 101 of 106 correct; constant 'no': 92
+arm A (8 draws): flips median 3.5 (min 1, max 10); lost median 1, gained median 2; correct median 97.5 (min 91, max 100)
+arm B (3 draws): flips median 1 (min 0, max 1); lost median 0, gained median 1; correct median 100 (min 100, max 101)
+arm C (3 draws): flips median 0 (min 0, max 2); lost median 0, gained median 0; correct median 101 (min 99, max 101)
+arm F (4 draws): flips median 6 (min 0, max 7); lost median 1, gained median 5; correct median 95 (min 94, max 101)
+arm H (4 draws): flips median 6 (min 2, max 10); lost median 0.5, gained median 5.5; correct median 95 (min 93, max 99)
+description, arm A: rank correlation with the reference median 0.824 (0.680-0.923); reference-positive types x draws with the rate off by more than twofold: 49 of 88, of them at zero: 8
+description, arm B: rank correlation with the reference median 0.933 (0.933-0.962); reference-positive types x draws with the rate off by more than twofold: 2 of 33, of them at zero: 0
+description, arm C: rank correlation with the reference median 0.925 (0.892-0.965); reference-positive types x draws with the rate off by more than twofold: 0 of 33, of them at zero: 0
+description, arm F: rank correlation with the reference median 0.750 (0.709-0.960); reference-positive types x draws with the rate off by more than twofold: 27 of 44, of them at zero: 3
+description, arm H: rank correlation with the reference median 0.767 (0.658-0.890); reference-positive types x draws with the rate off by more than twofold: 26 of 44, of them at zero: 4
+types flipped in at least one A draw: 18; Ryan f_noise > 0: 8; both: 7 (FMIn, fudog, mist, peacock, peahen, puddle, vice)
+stable flips (>= 75% of A draws, no C draw): none
+Arm A: weight noise of this size changes about 3.5 of the 106 predictions; a rerun with new random input changes at most 2. It falls to the constant answer in 1 of the 8 draws.
+Arm B: weight noise of this size changes no more predictions than a rerun with new random input does (median 1 flips; a rerun: at most 2). The model stays ahead of the constant answer in every draw.
+Arm F: weight noise of this size changes about 6 of the 106 predictions; a rerun with new random input changes at most 2. The model stays ahead of the constant answer in every draw.
+Arm H: weight noise of this size changes about 6 of the 106 predictions; a rerun with new random input changes at most 2. The model stays ahead of the constant answer in every draw.
+secondary rule 'at least 1 spikes': arm A flips median 4.5 (2-9), correct median 97.5; arm B flips median 2 (1-2), correct median 98; arm C flips median 2 (1-3), correct median 99; arm F flips median 7 (1-9), correct median 94; arm H flips median 7 (3-9), correct median 94
+secondary rule 'at least 60 spikes': arm A flips median 3 (0-7), correct median 98; arm B flips median 0 (0-0), correct median 100; arm C flips median 0 (0-0), correct median 100; arm F flips median 4 (1-7), correct median 97.5; arm H flips median 5.5 (1-9), correct median 96.5

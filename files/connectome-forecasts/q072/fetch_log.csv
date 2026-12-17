@@ -1,0 +1,15 @@
+id,url,date,method,http,words
+zenodo_10892015,https://zenodo.org/api/records/10892015,2026-12-08,curl (Zenodo API),200,213
+zenodo_10891951,https://zenodo.org/api/records/10891951,2026-12-08,curl (Zenodo API),200,193
+zenodo_versions,https://zenodo.org/api/records?q=conceptrecid:10891950&all_versions=true&sort=version&size=25,2026-12-08,curl (Zenodo API; summary of the five versions),200,60
+archive_listing_v0.9.1,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (zip central directory; 0.9 MB of 3.4 GB read)",,9332
+page_5-HTPMPV01_L,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (one zip member; text extracted)",,2258
+page_LoVP49_R,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (one zip member; text extracted)",,2258
+page_vCal3_R,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (one zip member; text extracted)",,1698
+page_index,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (one zip member; text extracted)",,68
+page_webpages_glossary,https://zenodo.org/api/records/10892015/files/reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip/content,2026-12-08,"HTTP range requests, status 206 (one zip member; text extracted)",,627
+biorxiv_589741_details,https://api.biorxiv.org/details/biorxiv/10.1101/2024.04.16.589741,2026-12-08,curl (bioRxiv API),200,789
+visor2019,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8291554,2026-12-08,curl (PMC full-text XML; text extracted),200,5978
+visor2019_publisher,https://doi.org/10.1093/nsr/nwz053,2026-12-08,failed: the publisher's page answers 403 with a browser check; the PMC copy was used,403,0
+collins2025,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11955263,2026-12-08,curl (PMC full-text XML; text extracted),200,6385
+synaptome_atlas,https://synaptome.genes2cognition.org/,2026-12-08,curl (text extracted),200,700

@@ -1,0 +1,9 @@
+counting,on time,late,not reached,already existed
+main,5,5,2,0
+grace_1y,7,3,2,0
+strict,5,5,2,0
+loose,5,6,1,0
+permissive,5,4,2,1
+no_abstracts,4,6,2,0
+abstract_alt,4,5,2,1
+alt_deadline,5,5,2,0

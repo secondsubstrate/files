@@ -1,0 +1,54 @@
+{
+ "n": 60,
+ "source_check": {
+  "agree": 50,
+  "raw_agreement": 0.833,
+  "cohen_kappa": 0.7,
+  "coder_a": {
+   "differs": 3,
+   "supported": 43,
+   "uncheckable": 8,
+   "unsourced": 6
+  },
+  "coder_b": {
+   "differs": 12,
+   "supported": 34,
+   "uncheckable": 8,
+   "unsourced": 6
+  }
+ },
+ "outdated": {
+  "agree": 51,
+  "raw_agreement": 0.85,
+  "cohen_kappa": 0.7,
+  "coder_a": {
+   "na": 42,
+   "no": 15,
+   "yes": 3
+  },
+  "coder_b": {
+   "na": 35,
+   "no": 21,
+   "yes": 4
+  }
+ },
+ "final_code": {
+  "agree": 49,
+  "raw_agreement": 0.817,
+  "cohen_kappa": 0.707,
+  "coder_a": {
+   "differs": 3,
+   "outdated": 3,
+   "supported": 40,
+   "uncheckable": 8,
+   "unsourced": 6
+  },
+  "coder_b": {
+   "differs": 12,
+   "outdated": 4,
+   "supported": 30,
+   "uncheckable": 8,
+   "unsourced": 6
+  }
+ }
+}

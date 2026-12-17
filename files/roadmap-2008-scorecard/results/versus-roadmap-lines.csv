@@ -1,0 +1,13 @@
+observed,observed_MFLOPS_per_dollar,vs_table9_super_column,vs_appendix_formula,vs_appendix_formula_calendar_origin,observed_FLOPs,vs_no500_formula
+"Roadrunner (2008-06), FP64 HPL per 2008 dollar",10.3,0.01,1,0.752,,
+"Roadrunner (enhanced) (2008-11), FP64 HPL per 2008 dollar",11.1,0.00831,0.831,0.625,,
+"Summit (2019-06), FP64 HPL per 2008 dollar",867,0.000899,0.0899,0.0676,,
+"Frontier (2022-06), FP64 HPL per 2008 dollar",2.18e+03,0.00035,0.035,0.0263,,
+"El Capitan (2024-11), FP64 HPL per 2008 dollar",3.45e+03,0.000123,0.0123,0.00924,,
+"El Capitan (re-measured) (2026-11), FP64 HPL per 2008 dollar",3.58e+03,3.68e-05,0.00368,0.00276,,
+"TOP500 No. 500 (2008-06), HPL FLOP/s",,,,,9e+12,1
+"TOP500 No. 500 (2013-06), HPL FLOP/s",,,,,9.66e+13,0.569
+"TOP500 No. 500 (2019-06), HPL FLOP/s",,,,,1.02e+15,0.177
+"TOP500 No. 500 (2022-06), HPL FLOP/s",,,,,1.65e+15,0.0492
+"TOP500 No. 500 (2024-11), HPL FLOP/s",,,,,2.31e+15,0.0167
+"TOP500 No. 500 (2026-11), HPL FLOP/s",,,,,2.87e+15,0.00639

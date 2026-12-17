@@ -1,0 +1,3 @@
+object_id,page,line,code,reason
+O59,site/content/articles/fly-connectome-simulations-census-2026.md,53,none,"'about 55 GPU-hours' is our own rerun of a fly-model evolution (Q-076 line), matched by the pattern 'GPU-hours'; not the machine cost of tracing a mouse brain."
+O59,site/public/files/connectome-forecasts/data/maps.csv,7,none,"A quoted methods sentence ('segmented ... with the flood-filling network algorithm') from a mapping paper; names the method, gives no compute cost."

@@ -1,0 +1,6 @@
+# Notices for the values in this folder
+
+- `baselines.csv`, `baseline_check.csv`, `baseline_summary.json`: computed by us from the ZAPBench trace matrix and stimulus-evoked response (Lueckmann et al., ICLR 2025; data by HHMI Janelia, Harvard and Google Research, https://zapbench-release.storage.googleapis.com/volumes/README.html, licensed CC BY 4.0). The column `mae_authors` of `baseline_check.csv` is copied from the authors' result dataframe.
+- `benchmark_models.csv` and the model columns of `main_table.csv`, `by_condition.csv` and `conventions.csv`: seed averages and aggregates computed by us from the authors' result dataframe `gs://zapbench-release/dataframes/20250131/combined.json` (same source and licence). The trace matrix and the dataframe themselves are not redistributed here; `fetch_data.py` downloads them.
+- `zapbench_splits.py` (one folder up) is copied from https://github.com/google-research/zapbench (Apache License 2.0); the licence header is kept in the file, and the full text of the licence is in `LICENSE-APACHE-2.0.txt` (one folder up).
+- `census.csv`: short quotations from the works listed, each with its place in the source, for the purpose of checking what the works report.

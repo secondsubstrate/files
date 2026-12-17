@@ -1,0 +1,12 @@
+URL: https://doi.org/10.5281/zenodo.10892015
+Retrieved: 2026-12-08 (zenodo.org/api/records/10892015; the archive's file list and five of its pages read by HTTP range requests, without downloading the 3.4 GB file)
+---
+Zenodo record 10892015, "Cell Type Explorer", version v0.9.1. Creator: Frank Loesche (Janelia). publication_date: 2024-03-28. access_right: open. embargo_date: 2024-04-10. License: cc-by-4.0. One file: reiserlab/male-drosophila-visual-system-connectome-v0.9.1.zip, 3,412,959,772 bytes. The record was last modified on 2024-04-10 at 00:02 UTC. The first version of the same archive (record 10891951, v0.9, same publication date) is restricted and lists no files. Later versions: v1.0-rc.4 (2024-09-03), v1.0-rc.5 (2024-12-20), v1.0 (2025-03-12).
+
+The zip holds 3,101 entries, all dated 2024-03-28: 1,546 HTML files, 773 of them at the top level, of which 770 are pages of cell types (677 named *_R.html, 93 *_L.html; 727 distinct type names), with images and scripts.
+
+From the page index.html: "Optic Lobe Connectome - Cell Type Explorer Search by cell type: e.g. Tm2, LPT7, Dm9 View list of all available cell types here"
+
+From the page LoVP49_R.html: "LoVP49 (R) , n=1 cell(s) Main group: Visual Projection Neurons ; Neurotransmitter consensus prediction: ACh Mean synapse counts per layer" [...] "Optic Lobe Connectivity Inputs instance NT total connections connections /#LoVP49 (R) % % cumu. 0 Li21 (R) ACh 913 913.0 23.1% 23.1% 1 Y3 (R) ACh 542 542.0 13.7% 36.8%"
+
+From the page webpages_glossary.html: "Inputs All pre-synaptic connecting cell types within the optic lobe upstream from the titular cell type."

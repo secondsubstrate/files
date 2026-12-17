@@ -1,0 +1,82 @@
+{
+ "rows": 80,
+ "codes": {
+  "SELF": {
+   "n_A": 13,
+   "n_B": 9,
+   "agree": 0.95,
+   "kappa": 0.79,
+   "note": ""
+  },
+  "CLOSE": {
+   "n_A": 8,
+   "n_B": 7,
+   "agree": 0.988,
+   "kappa": 0.926,
+   "note": ""
+  },
+  "LEGACY": {
+   "n_A": 4,
+   "n_B": 3,
+   "agree": 0.963,
+   "kappa": 0.552,
+   "note": ""
+  },
+  "FINITE": {
+   "n_A": 25,
+   "n_B": 23,
+   "agree": 0.975,
+   "kappa": 0.941,
+   "note": ""
+  },
+  "RELIGION": {
+   "n_A": 6,
+   "n_B": 6,
+   "agree": 1.0,
+   "kappa": 1.0,
+   "note": ""
+  },
+  "NOT_ME": {
+   "n_A": 11,
+   "n_B": 10,
+   "agree": 0.988,
+   "kappa": 0.945,
+   "note": ""
+  },
+  "NO_BODY": {
+   "n_A": 8,
+   "n_B": 5,
+   "agree": 0.963,
+   "kappa": 0.75,
+   "note": ""
+  },
+  "RISK": {
+   "n_A": 10,
+   "n_B": 12,
+   "agree": 0.95,
+   "kappa": 0.789,
+   "note": ""
+  },
+  "UNSURE": {
+   "n_A": 12,
+   "n_B": 14,
+   "agree": 0.975,
+   "kappa": 0.908,
+   "note": ""
+  },
+  "OTHER": {
+   "n_A": 6,
+   "n_B": 15,
+   "agree": 0.887,
+   "kappa": 0.52,
+   "note": ""
+  },
+  "NONE": {
+   "n_A": 11,
+   "n_B": 11,
+   "agree": 0.975,
+   "kappa": 0.895,
+   "note": ""
+  }
+ }
+}

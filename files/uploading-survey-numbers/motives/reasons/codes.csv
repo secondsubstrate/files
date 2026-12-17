@@ -1,0 +1,81 @@
+row,group,final,coder_a,coder_b,note_a,note_b
+1,No,FINITE,FINITE,FINITE,,
+2,No,FINITE;NOT_ME,FINITE;NOT_ME,FINITE;NOT_ME,identity more than the mind read as NOT_ME,
+3,No,NONE,NONE,NONE,refers to an earlier answer not on the sheet,Referenced answer unavailable.
+4,No,LEGACY,LEGACY,LEGACY,no use for others of own mind; supports uploading exceptional people,Potential contribution concerns other people's minds.
+5,Yes,SELF;RELIGION,SELF;RELIGION,RELIGION,fear of own death; reason framed by lack of religious belief,Fear of death does not establish a desire for continuation.
+6,Yes,OTHER,OTHER,OTHER,,
+7,Yes,NONE,NONE,NONE,refers to an earlier answer; bare reaction,Meaning unclear without prior context.
+8,No,FINITE,FINITE,FINITE,,Alternative reminders do not establish a desire to be remembered.
+9,Not sure,NOT_ME;UNSURE,NOT_ME;UNSURE,NOT_ME;UNSURE,questions about a disembodied existence not coded NO_BODY (rule 4: doubt not dislike),Physical differences are questioned without explicit aversion.
+10,Not sure,UNSURE,UNSURE,UNSURE,,
+11,No,FINITE,FINITE,FINITE,,
+12,Yes,OTHER,NOT_ME,OTHER,upload would not change own death,Inevitability alone does not establish a preference for mortality.
+13,No,OTHER,OTHER,OTHER,thinks it cannot be achieved,
+14,No,RISK,RISK,RISK,,
+15,Not sure,UNSURE,LEGACY;UNSURE,UNSURE,,Intended beneficiaries are unspecified.
+16,Not sure,RISK,RISK,RISK,privacy,
+17,Not sure,FINITE;UNSURE,FINITE;UNSURE,FINITE;UNSURE,,
+18,No,FINITE,FINITE,FINITE,,
+19,Yes,SELF;CLOSE,SELF;CLOSE,SELF;CLOSE,,
+20,No,CLOSE;FINITE;NOT_ME;RISK,CLOSE;FINITE;NOT_ME,CLOSE;FINITE;NOT_ME;RISK,fear of death mentioned but outweighed; SELF not given (rule 4),Fear of death does not establish a desire for continuation.
+21,No,FINITE;NO_BODY,FINITE;NO_BODY,FINITE;NO_BODY,,
+22,Yes,NOT_ME;OTHER,SELF;NOT_ME,NOT_ME;OTHER,,Desired benefits concern a potentially distinct person.
+23,No,FINITE;RELIGION,FINITE;RELIGION,FINITE;RELIGION,,Unknown consequences do not establish indecision.
+24,Not sure,NO_BODY;UNSURE,NO_BODY;UNSURE,NO_BODY;UNSURE,,
+25,Yes,SELF;CLOSE,SELF;CLOSE,SELF;CLOSE,general growth of knowledge not coded LEGACY (rule 4),Personal learning does not establish contribution to others.
+26,No,OTHER,NONE,OTHER,,
+27,No,NONE,NONE,NONE,,Meaning unclear.
+28,Not sure,NONE,NONE,NONE,,Bare reaction without an identifiable reason.
+29,No,NONE,NONE,NONE,bare reaction,
+30,Not sure,RISK;UNSURE,RISK;UNSURE,RISK;UNSURE,,
+31,No,RELIGION,RELIGION,RELIGION,hope for an afterlife,Rejection of artificial continuation does not establish rejection of all continuation.
+32,No,FINITE;NO_BODY;RISK,FINITE;NO_BODY;RISK,FINITE;NO_BODY;RISK,,
+33,Not sure,UNSURE,UNSURE,UNSURE,unspecified relationship; rule 3,Relationship to the other person is unspecified.
+34,Yes,NONE,NONE,NONE,,
+35,No,FINITE;RISK,FINITE;RISK,FINITE;RISK,,
+36,Yes,SELF;CLOSE,SELF;CLOSE,SELF;CLOSE,,
+37,No,FINITE,FINITE,FINITE,,
+38,Yes,OTHER,OTHER,OTHER,nothing to lose if dying; not an explicit wish to live on,
+39,Yes,SELF,SELF,SELF,,
+40,No,FINITE,FINITE,FINITE,,
+41,Not sure,NONE,NONE,NONE,,
+42,No,RISK,RISK,RISK,loss of control,
+43,Yes,SELF,SELF,NONE,,Whether immortality is desired is unspecified.
+44,No,CLOSE;FINITE;NOT_ME,CLOSE;FINITE;NOT_ME,FINITE;NOT_ME;RISK,those left behind read as close people,Grieving people are mentioned without an explicit close relationship.
+45,Not sure,CLOSE;LEGACY;FINITE;RELIGION,CLOSE;LEGACY;FINITE;RELIGION,CLOSE;LEGACY;FINITE;RELIGION,,
+46,Not sure,CLOSE;NOT_ME;UNSURE,CLOSE;NOT_ME;UNSURE,CLOSE;NOT_ME;UNSURE,,
+47,No,FINITE,FINITE,FINITE,,
+48,No,FINITE;NO_BODY,FINITE;NO_BODY,FINITE;NO_BODY,,
+49,No,RISK,RISK,RISK,,
+50,No,FINITE,FINITE,FINITE,rule 2,
+51,No,NO_BODY,NO_BODY,NO_BODY,,
+52,Yes,SELF,SELF,SELF,,
+53,No,NONE,NONE,NONE,restatement,Restates the choice without explaining it.
+54,Yes,SELF,SELF,SELF,,
+55,Yes,OTHER,SELF,OTHER,curiosity,Interest in the process does not establish a desire for continued life.
+56,No,OTHER,NO_BODY,OTHER,,Literal wording rejects embodiment. Possible wording error cannot be resolved.
+57,Yes,SELF,SELF,SELF,,
+58,No,LEGACY;FINITE,LEGACY;FINITE,FINITE,,No desire to contribute is expressed.
+59,Not sure,UNSURE,UNSURE,UNSURE,,
+60,Not sure,RISK;UNSURE,RISK;UNSURE,RISK;UNSURE,,
+61,Yes,NONE,NONE,NONE,,Referenced answer unavailable.
+62,No,FINITE,FINITE,FINITE,,
+63,Not sure,NOT_ME;NO_BODY;UNSURE,NOT_ME;NO_BODY,NOT_ME;RISK;UNSURE,,
+64,Yes,CLOSE,CLOSE,CLOSE,,
+65,Not sure,SELF;NOT_ME;UNSURE,SELF;NOT_ME;UNSURE,SELF;NOT_ME;UNSURE,,
+66,No,NOT_ME,NOT_ME,NOT_ME,,
+67,Yes,FINITE,FINITE,FINITE,,
+68,No,OTHER,OTHER,OTHER,no benefit to self,
+69,Yes,RELIGION;OTHER,RELIGION;OTHER,RELIGION;OTHER,nothing to lose (as row 38),No explicit desire for personal continuation.
+70,No,FINITE;NOT_ME;NO_BODY,FINITE;NOT_ME;NO_BODY,FINITE;NOT_ME;UNSURE,,Disembodied existence is questioned without explicit aversion.
+71,Not sure,UNSURE,UNSURE,UNSURE,,
+72,No,NONE,NONE,NONE,,
+73,No,RELIGION,RELIGION,RELIGION,,
+74,Yes,SELF,SELF,SELF;OTHER,,Uncertainty about death alone does not establish a spiritual belief.
+75,No,OTHER,FINITE,OTHER,,Finality is asserted without an explicit preference or spiritual explanation.
+76,No,OTHER,FINITE,OTHER,,Anticipated fatigue does not explicitly reject longer life.
+77,Yes,OTHER,OTHER,OTHER,as row 38,Potential gain is unspecified.
+78,No,FINITE;OTHER,FINITE,FINITE;OTHER,,Existing mental health difficulties are mentioned without specifying future harm.
+79,Yes,OTHER,RISK,LEGACY,unclear text; data collection by others,Information sharing is described without an explicit identity objection.
+80,No,RISK,RISK,RISK,privacy,Privacy concern is clear but overall indecision is unspecified.

@@ -1,0 +1,11 @@
+Step 5 feasibility timing, 2026-12-07 (Apple M1 Max, 10 cores, macOS; Open MPI via Homebrew; Python 3.12, numpy 2.5.5)
+Authors' code at bba4330, run as their README says: mpiexec -n 10 python -m mpi4py main.py <params>, BLAS threads = 1.
+Params: exp_test.yml with num_data_sets 80 (80 training animals; 10 listed + 20 held out by the code = 30 held out),
+dynamics_input_lags 45 and shape 'synaptic' (as stored in the published connectome model), 200 EM steps in the published model.
+Data: OSF qxhjd 2025_creamer_lds.zip (SHA-256 7a80fd4c241ba0023dfba17960dbe8d8411dfc6379d0b3cbac227b343e688f7d),
+converted to the code's preprocessed format with the commented-out block of create_data_set.py
+(start_index 120, photobleach correction, filter_size 2); the released create_data_set.py does not produce that format.
+Result: EM step 1 of 2 took 213.8 s -> 200 steps = about 11.9 hours per fit, projected from one step; no full fit was timed (the protocol's limit is 12 hours).
+Not run: the planned real-connectome refit plus 3-5 distance-preserving shuffles = 4-6 fits = about 48-71 hours of all 10 cores (projected).
+Deferred to a separate task by the coordinator's decision of 2026-12-07 because of the total compute, not because one fit exceeded 12 hours.
+Correction (16 December 2026): section 4 of PROTOCOL.md fixes seeds 1-5, so the planned step was one real-connectome refit plus 5 distance-preserving shuffles = 6 fits = about 71 hours of all 10 cores (projected). "3-5" and "4-6 fits = about 48-71 hours" above were wrong. This correction reran nothing.

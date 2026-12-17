@@ -1,0 +1,57 @@
+{
+ "n_blind": 87,
+ "type": {
+  "same": 79,
+  "of": 87,
+  "agreement": 0.908,
+  "kappa": 0.851
+ },
+ "checkable": {
+  "same": 76,
+  "of": 87,
+  "agreement": 0.874,
+  "kappa": 0.715
+ },
+ "n_added_by_second_coder": 16,
+ "final": {
+  "premises": 103,
+  "works": 20,
+  "type": {
+   "forecast": 11,
+   "argument": 57,
+   "established": 31,
+   "open": 4
+  },
+  "side": {
+   "risk": 40,
+   "moot": 18,
+   "safety": 45
+  },
+  "checkable": 29,
+  "verdicts": {
+   "confirmed_in_part": 9,
+   "confirmed": 16,
+   "no_source": 4
+  },
+  "with_source_verdict": 25,
+  "checkable_by_type": {
+   "argument": 6,
+   "established": 23
+  },
+  "verdicts_by_side": {
+   "risk": {
+    "confirmed_in_part": 3,
+    "confirmed": 5,
+    "no_source": 4
+   },
+   "safety": {
+    "confirmed_in_part": 2,
+    "confirmed": 7
+   },
+   "moot": {
+    "confirmed_in_part": 4,
+    "confirmed": 4
+   }
+  }
+ }
+}

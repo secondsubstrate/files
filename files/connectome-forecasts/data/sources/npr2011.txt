@@ -1,0 +1,6 @@
+URL: https://www.npr.org/transcripts/142024614
+Retrieved: 2026-12-07 (read through the Keenable fetcher (the site refuses direct download); passage as returned)
+---
+Peering Into The Brain, But At What? (Talk of the Nation: Science Friday, 4 November 2011; Ira Flatow with Jeff Lichtman)
+
+LICHTMAN: I'll just give you an example that when we started about five years ago, we were obtaining information at about 1 million pixels of brain image per second, which sounds like a lot, but that's actually quite slow. To do a cubic millimeter of imaging at that rate takes about 140 years, and to do let's say a rodent brain would take about 7,000 years at that rate. And over the past five years, we've sped up about 100-fold, and we think in the next two years we'll be at about a billion pixels per second. And then doing a mouse brain within a year might even be contemplatable. To do a human brain, however, is still an extraordinary challenge because humans have much bigger brains than mice. But the techniques would be the same.

@@ -1,0 +1,12 @@
+id,url,date,method,http,words
+mousedtb_pdf,https://openreview.net/pdf?id=uajSG0jubM,2026-12-08,"failed: curl, with and without a browser user agent: 403, page 'Verifying your browser'",403,0
+mousedtb_pdf_file,https://openreview.net/pdf/8dd8e15d9d367470bcd443d35cd3a4aeae7adb94.pdf,2026-12-08,failed: curl: 403 (browser check),403,0
+mousedtb_forum,https://openreview.net/forum?id=uajSG0jubM,2026-12-08,failed: curl returns only the page 'Verifying your browser',200,0
+mousedtb_api,https://api2.openreview.net/notes?id=uajSG0jubM,2026-12-08,failed: curl: 403 ChallengeRequiredError (same on api.openreview.net),403,0
+mousedtb_keenable_live,https://openreview.net/pdf?id=uajSG0jubM,2026-12-08,failed: Keenable live fetch: target_blocked,,0
+mousedtb_keenable_index,https://openreview.net/pdf?id=uajSG0jubM,2026-12-08,failed: Keenable indexed copy: content_not_extracted; its search shows one snippet of the PDF and no text,,0
+mousedtb_abstract,https://datasets-server.huggingface.co/search?dataset=paperscope/AIConf&config=default&split=train&query=MouseDTB&offset=0&length=5,2026-12-08,curl (Hugging Face datasets-server; abstract and record fields only),200,281
+mousedtb_manuscript,https://openreview.net/pdf?id=uajSG0jubM,2026-12-08,"read, not kept: downloaded by one of the founders in an ordinary browser (file 25506_MouseDTB_A_Mouse_Digital.pdf, 26 pages); text by pdftotext -layout; neither the PDF nor the text is in the repository, their SHA-256 are in held_outside_repo.csv; our own requests to the host were refused again the same day (api2: 403)",200,15131
+mousedtb_wayback,https://archive.org/wayback/available?url=openreview.net/forum?id=uajSG0jubM,2026-12-08,failed: the Internet Archive lists no saved copy of the forum page; its index of captures answered 429,200,0
+mousedtb_openreview_record,https://datasets-server.huggingface.co/search?dataset=insomnia7/iclr2026_stats&config=default&split=train&query=MouseDTB&length=3,2026-12-08,"curl (Hugging Face datasets-server; a third party's table of ICLR 2026 submissions and public reviews, dated 2025-11-14; record fields and review dates only)",200,190
+mousedtb_profile_listing,https://openreview.net/profile?id=~Xiangyang_Xue1,2026-12-08,"Keenable, indexed copy acquired 2026-05-19 (the live page is refused); the manuscript's entry only",200,66

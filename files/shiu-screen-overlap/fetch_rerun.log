@@ -1,0 +1,21 @@
+rows 55595125 row groups 556
+row groups with screened or MN9 presynapses: 276
+row groups with MN9 inputs (cached from a previous scan): 252
+rows read 24/390 groups
+rows read 48/390 groups
+rows read 72/390 groups
+rows read 96/390 groups
+rows read 120/390 groups
+rows read 144/390 groups
+rows read 168/390 groups
+rows read 192/390 groups
+rows read 216/390 groups
+rows read 240/390 groups
+rows read 264/390 groups
+rows read 288/390 groups
+rows read 312/390 groups
+rows read 336/390 groups
+rows read 360/390 groups
+rows read 384/390 groups
+rows read 390/390 groups
+kept 423247 rows; sha256 1fa429c4c4229d0fa3aa2d1983ff42c1ca5f2857c156eeb2c4b6a0489703e9b4

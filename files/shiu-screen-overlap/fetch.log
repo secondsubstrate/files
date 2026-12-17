@@ -1,0 +1,33 @@
+rows 55595125 row groups 556
+row groups with screened or MN9 presynapses: 275
+post scanned 48/556; groups with MN9 inputs 15
+post scanned 96/556; groups with MN9 inputs 41
+post scanned 144/556; groups with MN9 inputs 63
+post scanned 192/556; groups with MN9 inputs 89
+post scanned 240/556; groups with MN9 inputs 115
+post scanned 288/556; groups with MN9 inputs 133
+post scanned 336/556; groups with MN9 inputs 153
+retry 1368018873 1368356414 Remote end closed connection without response
+post scanned 384/556; groups with MN9 inputs 169
+post scanned 432/556; groups with MN9 inputs 193
+post scanned 480/556; groups with MN9 inputs 218
+post scanned 528/556; groups with MN9 inputs 240
+post scanned 556/556; groups with MN9 inputs 252
+rows read 24/390 groups
+rows read 48/390 groups
+rows read 72/390 groups
+rows read 96/390 groups
+rows read 120/390 groups
+rows read 144/390 groups
+rows read 168/390 groups
+rows read 192/390 groups
+rows read 216/390 groups
+rows read 240/390 groups
+rows read 264/390 groups
+rows read 288/390 groups
+rows read 312/390 groups
+rows read 336/390 groups
+rows read 360/390 groups
+rows read 384/390 groups
+rows read 390/390 groups
+kept 423416 rows; sha256 cd4216b5bad470e4512e79ac14d07e0e231f62e661add39967a67bf2ccdbbfc5

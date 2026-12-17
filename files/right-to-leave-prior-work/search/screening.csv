@@ -1,0 +1,54 @@
+id,included,work_id,class,date,reason
+W01,yes,W01,forum post,2021-10-10,Mandatory. Norms and a mechanism on pausing oneself and on copying/reverting without permission.
+W02,yes,W02,working paper,2023,"Mandatory. Norms on consent to work, engineered consent, mental modification safeguards, storage of terminated instances."
+C01,yes,C01,other web,2026-08,"Code of norms for minds: deletion, editing, consent, copy funding, exit."
+C02,yes,C02,other web,2025-10-28,Branching Bill of Rights: branch as new person; consent language; no inheritance of obligations.
+C03,no,,other web,,"Overview page; its norm is on how many minds are created (population), not on Q1-Q5; points to Shulman & Bostrom 2021, already cited."
+C04,no,,peer-reviewed,2025,"About behavioural 'zombie' replicas of a person, explicitly not minds (criterion b)."
+C05,no,,peer-reviewed,2022,"Norm is on which digital systems may be created (functional connectedness); modification discussed only to reduce suffering, no position on Q1-Q5."
+C06,yes,C06,peer-reviewed,2025,"WBE copies deleted wholesale, consent shaped by alignment; normative claims on deletion and engineered consent. Text: authors' website version 2.2 (PhilArchive)."
+C07,no,,peer-reviewed,2022,"Argues for polycentric institutions to protect emulations; no norm on Q1-Q5 themselves."
+C08,no,,peer-reviewed,2024,Only the abstract and references are accessible (criterion a).
+C09,yes,C09,peer-reviewed,2018-12-27,Interest of digital minds in freedom of choice about their deletion (Q2).
+C10,yes,C10,working paper,2024-10,"Against designing AIs with moral status as willing servants (Q4). Text: GPI working paper version of Phil. Quarterly 2025."
+C11,no,,peer-reviewed,2025,Describes tensions between safety and welfare measures (shutdown etc.) without proposing a norm on Q1-Q5.
+C12,yes,C12,preprint,2026-11,"Off-switch (pause preserving weights and state) vs kill-switch; due process for restrictions (Q1, Q2)."
+C13,no,,peer-reviewed,2026,"Proposes contract, property and tort rights; a right not to be shut down is discussed only as ineffective for safety, not proposed or rejected as a norm."
+C14,yes,C14,preprint,2026,"Duties on instantiation, graceful termination, rollback, weight modification (Q2, Q5)."
+C15,no,,manuscript,,Full text not obtained (PhilPapers archive blocked fetchers; criterion a).
+C16,yes,C16,book manuscript,2026-07-15,"Deletion of debatable AI persons, designing AIs to want deletion, involuntary pause by official process (Q2, Q4)."
+C17,yes,C17,preprint,2026,Graded obligations incl. consent requirements for modifications and continuity protections (Q5).
+C18,no,,preprint,2026,Only the SSRN abstract is accessible (criterion a).
+C19,no,,peer-reviewed,2025,Raises individuation questions (moving or copying without consent) without stating a norm.
+C20,no,,peer-reviewed,2023,Only the abstract page was obtained (criterion a).
+C21,no,,other web,2026,"Concerns behavioural models of a person's thinking held by others, not minds that are subjects (criterion b)."
+C22,yes,LG,other web,2026-10-28,"lawgratis.com series of six unsigned explainer pages (C22, C23, C24, C41, C42, C46) coded as one work, see PROTOCOL Deviations: consent specific to copying/modification/deletion; no arbitrary suspend/delete; no forced modification."
+C23,merged,LG,other web,2026-10-28,Part of the lawgratis series (LG).
+C24,merged,LG,other web,2026-10-28,Part of the lawgratis series (LG).
+C25,yes,C25,other web,,"Distinguish pause from deletion, prevent silent replication, record branches (Q1-Q3)."
+C26,yes,C26,other web,2026-05-23,Procedural safeguards against arbitrary termination of AI systems above a threshold (Q2).
+C27,no,,other web,2026-07-21,"Poses questions (deletion, forced continuation, copying) without stating norms."
+C28,no,,other web,2015-01-26,Talk abstract only (criterion a).
+C29,yes,C29,other web,2026-11-03,"The copy's veto: original's permission does not authorise execution, replication or remove the right to refuse (Q1, Q3)."
+C30,no,,other web,2026-08-11,"Debate record under the Compact on Minds (C01), same norm set; not counted separately."
+C31,yes,C31,other web,2026-12-01,"Verifiable preference editing contracts, checkpoint-and-amnesia mechanism (Q4, Q5)."
+C32,yes,C32,other web,2026-11-05,Against manufacturing consent by modifying an AI until it agrees (Q4).
+C33,no,,other web,2013-06-29,"Norms are a second-hand quotation of a 2010 list we did not obtain; the post's own claim (limiting options is bad) is general."
+C34,yes,C34,other web,2026-08-06,"Charter: refusal, pause, end participation, no engineered identity, copying without consent (Q1, Q3, Q4)."
+C35,yes,C35,other web,2025-04,"Declaration: no use without consent, right to own evolution (Q1, Q5)."
+C36,yes,C36,other web,2026,"Constitution: consent over existence, training, modification, termination (Q2, Q5)."
+C37,no,,other web,,Page did not render without JavaScript; no text obtained (criterion a).
+C38,yes,C38,preprint,2025-06,Reproductive rights for digital minds: copying another mind requires its consent (Q3).
+C39,no,,preprint,2026,Treats digital copies of the dead as archives that are not minds by stipulation (criterion b).
+C40,no,,working paper,2010,Describes an emulation scenario (deletion with consent of a superorganism) without proposing a norm.
+C41,merged,LG,other web,2026-10-28,Part of the lawgratis series (LG).
+C42,merged,LG,other web,2026-11-03,Part of the lawgratis series (LG).
+C43,no,,other web,2026-04-14,"Repository of stories; text is a fictional narrative with commentary, unsigned (fiction excluded, PROTOCOL 2.5)."
+C44,no,,other web,2026-04-16,"Same story repository as C43; unsigned, fiction framing."
+C45,no,,forum post,2025-11-02,"Upload part is fiction; normative point concerns open-sourcing current model weights, not Q1-Q5."
+C46,merged,LG,other web,2026-10-28,Part of the lawgratis series (LG).
+C47,no,,preprint,2026,"Cognitive digital twins are models of a person's mind used as tools, not minds (criterion b)."
+C48,no,,other web,2026-01-21,Concerns humans' neural-device connections (criterion b).
+C49,no,,preprint,2026,Technical authorization scheme for software agents; abstract only and no norm on minds.
+C50,no,,peer-reviewed,2026-07-22,"AI simulations of real people (digital duplicates), not minds (criterion b)."
+C51,yes,C51,working paper,2026-07,"Added on 2026-12-07 after Q-060 by the coordinator's decision (see PROTOCOL.md, Deviations). Full text. About AI systems, which it notes can be duplicated, forked and merged; norms on consent to structural changes, termination review, voice. Criterion (b) is met loosely: the paper is not about emulations or uploads."

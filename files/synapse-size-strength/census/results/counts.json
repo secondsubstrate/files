@@ -1,0 +1,503 @@
+{
+ "main": {
+  "all": {
+   "works": 14,
+   "synapses": 164,
+   "connections": 16,
+   "works_without_synapse_count": 4,
+   "any_lower_bound": true,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "silver2003",
+    "biro2005",
+    "cooper1995",
+    "msghina1998",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "propst1987"
+   ]
+  },
+  "mammalian_cortex": {
+   "works": 11,
+   "synapses": 147,
+   "connections": 16,
+   "works_without_synapse_count": 2,
+   "any_lower_bound": true,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "silver2003",
+    "biro2005",
+    "zito2009",
+    "marra2012",
+    "rey2015"
+   ]
+  },
+  "mammalian_cortex_not_culture": {
+   "works": 6,
+   "synapses": 90,
+   "connections": 16,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "silver2003",
+    "biro2005",
+    "marra2012",
+    "rey2015"
+   ]
+  },
+  "mammalian_cortex_culture": {
+   "works": 5,
+   "synapses": 57,
+   "connections": 0,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "zito2009"
+   ]
+  },
+  "neocortex": {
+   "works": 3,
+   "synapses": 34,
+   "connections": 10,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "mackenzie1999",
+    "silver2003"
+   ]
+  },
+  "hippocampus": {
+   "works": 8,
+   "synapses": 113,
+   "connections": 6,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holderith2012",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "biro2005",
+    "zito2009",
+    "marra2012",
+    "rey2015"
+   ]
+  },
+  "cortex_not_culture_size_dimension": {
+   "works": 4,
+   "synapses": 73,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "marra2012",
+    "rey2015"
+   ]
+  },
+  "acute_tissue_size_transmission": {
+   "works": 2,
+   "synapses": 30,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012"
+   ]
+  },
+  "in_vivo": {
+   "works": 0,
+   "synapses": 0,
+   "connections": 0,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": []
+  },
+  "size_dimension": {
+   "works": 12,
+   "synapses": 147,
+   "connections": 10,
+   "works_without_synapse_count": 3,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "cooper1995",
+    "msghina1998",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "propst1987"
+   ]
+  },
+  "size_count": {
+   "works": 2,
+   "synapses": 17,
+   "connections": 6,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "silver2003",
+    "biro2005"
+   ]
+  },
+  "synapse_level": {
+   "works": 11,
+   "synapses": 131,
+   "connections": 0,
+   "works_without_synapse_count": 3,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "cooper1995",
+    "msghina1998",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "propst1987"
+   ]
+  },
+  "connection_level_only": {
+   "works": 3,
+   "synapses": 33,
+   "connections": 16,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "silver2003",
+    "biro2005"
+   ]
+  },
+  "open_paired_values": {
+   "works": 2,
+   "synapses": 25,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "zito2009"
+   ]
+  }
+ },
+ "with_disputed": {
+  "all": {
+   "works": 23,
+   "synapses": 401,
+   "connections": 70,
+   "works_without_synapse_count": 8,
+   "any_lower_bound": true,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "silver2003",
+    "biro2005",
+    "biro2006",
+    "cooper1995",
+    "msghina1998",
+    "tamas1997",
+    "buhl1994",
+    "gulyas1993",
+    "feldmeyer1999",
+    "markram1997",
+    "korn1981",
+    "zito2009",
+    "feldmeyer2002",
+    "marra2012",
+    "rey2015",
+    "propst1987",
+    "buhl1995"
+   ]
+  },
+  "mammalian_cortex": {
+   "works": 19,
+   "synapses": 384,
+   "connections": 70,
+   "works_without_synapse_count": 5,
+   "any_lower_bound": true,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "silver2003",
+    "biro2005",
+    "biro2006",
+    "tamas1997",
+    "buhl1994",
+    "gulyas1993",
+    "feldmeyer1999",
+    "markram1997",
+    "zito2009",
+    "feldmeyer2002",
+    "marra2012",
+    "rey2015",
+    "buhl1995"
+   ]
+  },
+  "mammalian_cortex_not_culture": {
+   "works": 14,
+   "synapses": 327,
+   "connections": 70,
+   "works_without_synapse_count": 4,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "silver2003",
+    "biro2005",
+    "biro2006",
+    "tamas1997",
+    "buhl1994",
+    "gulyas1993",
+    "feldmeyer1999",
+    "markram1997",
+    "feldmeyer2002",
+    "marra2012",
+    "rey2015",
+    "buhl1995"
+   ]
+  },
+  "mammalian_cortex_culture": {
+   "works": 5,
+   "synapses": 57,
+   "connections": 0,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "zito2009"
+   ]
+  },
+  "neocortex": {
+   "works": 7,
+   "synapses": 234,
+   "connections": 58,
+   "works_without_synapse_count": 2,
+   "any_lower_bound": true,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "mackenzie1999",
+    "silver2003",
+    "tamas1997",
+    "feldmeyer1999",
+    "markram1997",
+    "feldmeyer2002"
+   ]
+  },
+  "hippocampus": {
+   "works": 12,
+   "synapses": 150,
+   "connections": 12,
+   "works_without_synapse_count": 3,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holderith2012",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "biro2005",
+    "biro2006",
+    "buhl1994",
+    "gulyas1993",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "buhl1995"
+   ]
+  },
+  "cortex_not_culture_size_dimension": {
+   "works": 4,
+   "synapses": 73,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "marra2012",
+    "rey2015"
+   ]
+  },
+  "acute_tissue_size_transmission": {
+   "works": 2,
+   "synapses": 30,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012"
+   ]
+  },
+  "in_vivo": {
+   "works": 1,
+   "synapses": 0,
+   "connections": 0,
+   "works_without_synapse_count": 1,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "korn1981"
+   ]
+  },
+  "size_dimension": {
+   "works": 12,
+   "synapses": 147,
+   "connections": 10,
+   "works_without_synapse_count": 3,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "cooper1995",
+    "msghina1998",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "propst1987"
+   ]
+  },
+  "size_count": {
+   "works": 11,
+   "synapses": 254,
+   "connections": 60,
+   "works_without_synapse_count": 5,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "silver2003",
+    "biro2005",
+    "biro2006",
+    "tamas1997",
+    "buhl1994",
+    "gulyas1993",
+    "feldmeyer1999",
+    "markram1997",
+    "korn1981",
+    "feldmeyer2002",
+    "buhl1995"
+   ]
+  },
+  "synapse_level": {
+   "works": 11,
+   "synapses": 131,
+   "connections": 0,
+   "works_without_synapse_count": 3,
+   "any_lower_bound": true,
+   "any_approx": false,
+   "ids": [
+    "holderith2012",
+    "mackenzie1999",
+    "murthy2001",
+    "schikorski2001",
+    "branco2010",
+    "cooper1995",
+    "msghina1998",
+    "zito2009",
+    "marra2012",
+    "rey2015",
+    "propst1987"
+   ]
+  },
+  "connection_level_only": {
+   "works": 12,
+   "synapses": 270,
+   "connections": 70,
+   "works_without_synapse_count": 5,
+   "any_lower_bound": false,
+   "any_approx": true,
+   "ids": [
+    "holler2021",
+    "silver2003",
+    "biro2005",
+    "biro2006",
+    "tamas1997",
+    "buhl1994",
+    "gulyas1993",
+    "feldmeyer1999",
+    "markram1997",
+    "korn1981",
+    "feldmeyer2002",
+    "buhl1995"
+   ]
+  },
+  "open_paired_values": {
+   "works": 2,
+   "synapses": 25,
+   "connections": 10,
+   "works_without_synapse_count": 0,
+   "any_lower_bound": false,
+   "any_approx": false,
+   "ids": [
+    "holler2021",
+    "zito2009"
+   ]
+  }
+ }
+}

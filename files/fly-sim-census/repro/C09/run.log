@@ -1,0 +1,192 @@
+Sun Dec  6 22:05:30 +03 2026
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.288, 'kc_gain': 89.42, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0203, 'silent_groups': 48, 'group_act_sd': 0.1632, 'kc_mean': 0.05, 'kc_active': 0.0812} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N1: {'g': 1.768, 'kc_gain': 179.28, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0001, 'silent_groups': 14, 'group_act_sd': 0.0803, 'kc_mean': 0.05, 'kc_active': 0.0662} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N2: {'g': 1.843, 'kc_gain': 110.71, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0008, 'silent_groups': 16, 'group_act_sd': 0.0814, 'kc_mean': 0.05, 'kc_active': 0.0718} | W nnz 14989 Wpk nnz 10267  (13s)
+homeostasis N3: {'g': 2.076, 'kc_gain': 352.65, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0046, 'silent_groups': 22, 'group_act_sd': 0.0896, 'kc_mean': 0.05, 'kc_active': 0.0674} | W nnz 14989 Wpk nnz 10267  (16s)
+  innate eat reflex: odor-only logit -1.76  sugar logit +1.76  worst-case separation +3.50
+  innate eat reflex: odor-only logit -1.83  sugar logit +1.83  worst-case separation +0.96
+  innate eat reflex: odor-only logit -1.90  sugar logit +1.90  worst-case separation +2.64
+  innate eat reflex: odor-only logit -0.43  sugar logit +0.43  worst-case separation -0.38
+sparse PN->KC max degree 19
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 2.98e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 31, "sec": 31.14, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.8915482759475708, "fit_max": 4.341184616088867, "surv": 0.40625, "good": 16.115234375, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": 8.05997988
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.271, 'kc_gain': 85.64, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0202, 'silent_groups': 47, 'group_act_sd': 0.164, 'kc_mean': 0.05, 'kc_active': 0.0798} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.89, 'kc_gain': 132.14, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0004, 'silent_groups': 3, 'group_act_sd': 0.0743, 'kc_mean': 0.05, 'kc_active': 0.0684} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.832, 'kc_gain': 108.04, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0004, 'silent_groups': 10, 'group_act_sd': 0.0781, 'kc_mean': 0.05, 'kc_active': 0.071} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 2.008, 'kc_gain': 189.31, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0025, 'silent_groups': 19, 'group_act_sd': 0.0867, 'kc_mean': 0.05, 'kc_active': 0.069} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.49
+  innate eat reflex: odor-only logit -1.11  sugar logit +1.11  worst-case separation +1.27
+  innate eat reflex: odor-only logit -0.86  sugar logit +0.86  worst-case separation -0.35
+  innate eat reflex: odor-only logit -0.32  sugar logit +0.32  worst-case separation -3.19
+sparse PN->KC max degree 21
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 2.98e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 4, "sec": 4.37, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9200676679611206, "fit_max": 3.86118483543396, "surv": 0.416015625, "good": 16.705078125, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": 0.0002399
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.269, 'kc_gain': 96.14, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0209, 'silent_groups': 46, 'group_act_sd': 0.1643, 'kc_mean': 0.05, 'kc_active': 0.0782} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 2.289, 'kc_gain': 127.46, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0024, 'silent_groups': 8, 'group_act_sd': 0.0831, 'kc_mean': 0.05, 'kc_active': 0.0672} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.875, 'kc_gain': 103.33, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0003, 'silent_groups': 21, 'group_act_sd': 0.0942, 'kc_mean': 0.05, 'kc_active': 0.071} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 2.011, 'kc_gain': 196.92, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0028, 'silent_groups': 16, 'group_act_sd': 0.0849, 'kc_mean': 0.05, 'kc_active': 0.0689} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.49
+  innate eat reflex: odor-only logit -2.96  sugar logit +2.96  worst-case separation +2.13
+  innate eat reflex: odor-only logit -2.20  sugar logit +2.20  worst-case separation +2.38
+  innate eat reflex: odor-only logit -0.06  sugar logit +0.06  worst-case separation -0.65
+sparse PN->KC max degree 22
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 2.98e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 4, "sec": 4.41, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9518264532089233, "fit_max": 3.5011849403381348, "surv": 0.462890625, "good": 17.109375, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": -0.0002909
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.266, 'kc_gain': 95.01, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0196, 'silent_groups': 46, 'group_act_sd': 0.1632, 'kc_mean': 0.05, 'kc_active': 0.0783} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.941, 'kc_gain': 82.41, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0005, 'silent_groups': 6, 'group_act_sd': 0.0739, 'kc_mean': 0.05, 'kc_active': 0.0717} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.904, 'kc_gain': 98.83, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0008, 'silent_groups': 18, 'group_act_sd': 0.0808, 'kc_mean': 0.05, 'kc_active': 0.0762} | W nnz 14989 Wpk nnz 10267  (13s)
+homeostasis N3: {'g': 2.045, 'kc_gain': 217.52, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.004, 'silent_groups': 15, 'group_act_sd': 0.078, 'kc_mean': 0.05, 'kc_active': 0.0694} | W nnz 14989 Wpk nnz 10267  (18s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.48
+  innate eat reflex: odor-only logit -1.78  sugar logit +1.78  worst-case separation +1.65
+  innate eat reflex: odor-only logit -1.85  sugar logit +1.85  worst-case separation +1.80
+  innate eat reflex: odor-only logit -0.38  sugar logit +0.38  worst-case separation +0.52
+sparse PN->KC max degree 22
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 2.98e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 5, "sec": 4.61, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9515093564987183, "fit_max": 4.4211907386779785, "surv": 0.4453125, "good": 17.2421875, "bad": 0.0, "neff": 13718.0, "nedge": 13873.0, "eta": 0.000169394
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.271, 'kc_gain': 95.17, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0206, 'silent_groups': 46, 'group_act_sd': 0.1626, 'kc_mean': 0.05, 'kc_active': 0.0795} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.918, 'kc_gain': 93.81, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0003, 'silent_groups': 16, 'group_act_sd': 0.0905, 'kc_mean': 0.05, 'kc_active': 0.0717} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.986, 'kc_gain': 83.96, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0003, 'silent_groups': 15, 'group_act_sd': 0.0816, 'kc_mean': 0.05, 'kc_active': 0.0717} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 1.864, 'kc_gain': 265.46, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0007, 'silent_groups': 17, 'group_act_sd': 0.088, 'kc_mean': 0.05, 'kc_active': 0.0695} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.48
+  innate eat reflex: odor-only logit -1.96  sugar logit +1.96  worst-case separation +2.77
+  innate eat reflex: odor-only logit -3.88  sugar logit +3.88  worst-case separation +5.98
+  innate eat reflex: odor-only logit -0.07  sugar logit +0.07  worst-case separation -1.00
+sparse PN->KC max degree 21
+sparse==dense check A: max abs diff 5.96e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 5.96e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 4, "sec": 4.34, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.938525915145874, "fit_max": 4.541184902191162, "surv": 0.439453125, "good": 16.970703125, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": 0.0001205
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.268, 'kc_gain': 92.49, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0204, 'silent_groups': 47, 'group_act_sd': 0.1634, 'kc_mean': 0.05, 'kc_active': 0.0792} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.811, 'kc_gain': 108.29, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0001, 'silent_groups': 10, 'group_act_sd': 0.0821, 'kc_mean': 0.05, 'kc_active': 0.0692} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.775, 'kc_gain': 120.75, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0, 'silent_groups': 13, 'group_act_sd': 0.0781, 'kc_mean': 0.05, 'kc_active': 0.0743} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 2.102, 'kc_gain': 192.36, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.004, 'silent_groups': 31, 'group_act_sd': 0.0853, 'kc_mean': 0.05, 'kc_active': 0.069} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.49
+  innate eat reflex: odor-only logit -2.26  sugar logit +2.26  worst-case separation +2.58
+  innate eat reflex: odor-only logit -1.79  sugar logit +1.79  worst-case separation +1.29
+  innate eat reflex: odor-only logit -0.33  sugar logit +0.33  worst-case separation +0.44
+sparse PN->KC max degree 23
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 5.96e-08
+sparse==dense check N3: max abs diff 3.35e-08
+{"gen": 0, "t": 5, "sec": 4.56, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9663770198822021, "fit_max": 4.541184902191162, "surv": 0.4609375, "good": 17.48046875, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": -5.24638744
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.261, 'kc_gain': 107.06, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0195, 'silent_groups': 45, 'group_act_sd': 0.1636, 'kc_mean': 0.05, 'kc_active': 0.0766} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.764, 'kc_gain': 130.31, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0, 'silent_groups': 6, 'group_act_sd': 0.0794, 'kc_mean': 0.05, 'kc_active': 0.069} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.876, 'kc_gain': 115.22, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0003, 'silent_groups': 11, 'group_act_sd': 0.0806, 'kc_mean': 0.05, 'kc_active': 0.075} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 2.066, 'kc_gain': 758.49, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0031, 'silent_groups': 26, 'group_act_sd': 0.0866, 'kc_mean': 0.05, 'kc_active': 0.0644} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.75  sugar logit +1.75  worst-case separation +3.48
+  innate eat reflex: odor-only logit -2.53  sugar logit +2.53  worst-case separation +2.74
+  innate eat reflex: odor-only logit -1.53  sugar logit +1.53  worst-case separation +1.90
+  innate eat reflex: odor-only logit -0.02  sugar logit +0.02  worst-case separation -0.12
+sparse PN->KC max degree 22
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 2.98e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 6, "sec": 5.62, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9577356576919556, "fit_max": 5.341192245483398, "surv": 0.458984375, "good": 17.291015625, "bad": 0.0, "neff": 13718.0, "nedge": 13872.0, "eta": 7.749279
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.28, 'kc_gain': 94.09, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.02, 'silent_groups': 46, 'group_act_sd': 0.1625, 'kc_mean': 0.05, 'kc_active': 0.0791} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N1: {'g': 1.843, 'kc_gain': 117.03, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0001, 'silent_groups': 6, 'group_act_sd': 0.0755, 'kc_mean': 0.05, 'kc_active': 0.07} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N2: {'g': 2.031, 'kc_gain': 178.36, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0009, 'silent_groups': 11, 'group_act_sd': 0.079, 'kc_mean': 0.05, 'kc_active': 0.0671} | W nnz 14989 Wpk nnz 10267  (13s)
+homeostasis N3: {'g': 2.129, 'kc_gain': 112.98, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0058, 'silent_groups': 13, 'group_act_sd': 0.0801, 'kc_mean': 0.05, 'kc_active': 0.0718} | W nnz 14989 Wpk nnz 10267  (16s)
+  innate eat reflex: odor-only logit -1.76  sugar logit +1.76  worst-case separation +3.49
+  innate eat reflex: odor-only logit -1.27  sugar logit +1.27  worst-case separation +1.48
+  innate eat reflex: odor-only logit -2.73  sugar logit +2.73  worst-case separation +1.61
+  innate eat reflex: odor-only logit -0.15  sugar logit +0.15  worst-case separation -1.05
+sparse PN->KC max degree 23
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 5.96e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 4, "sec": 4.43, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9330587387084961, "fit_max": 3.8211848735809326, "surv": 0.443359375, "good": 16.8046875, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": -2.510653
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.251, 'kc_gain': 97.71, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.02, 'silent_groups': 45, 'group_act_sd': 0.1631, 'kc_mean': 0.05, 'kc_active': 0.0771} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 2.036, 'kc_gain': 102.58, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0004, 'silent_groups': 13, 'group_act_sd': 0.0852, 'kc_mean': 0.05, 'kc_active': 0.0701} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.834, 'kc_gain': 104.85, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0003, 'silent_groups': 11, 'group_act_sd': 0.0772, 'kc_mean': 0.05, 'kc_active': 0.0696} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 1.906, 'kc_gain': 318.74, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0004, 'silent_groups': 25, 'group_act_sd': 0.0981, 'kc_mean': 0.05, 'kc_active': 0.0644} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.74  sugar logit +1.74  worst-case separation +3.47
+  innate eat reflex: odor-only logit -3.07  sugar logit +3.07  worst-case separation +4.58
+  innate eat reflex: odor-only logit -3.00  sugar logit +3.00  worst-case separation +4.01
+  innate eat reflex: odor-only logit -0.35  sugar logit +0.35  worst-case separation +0.29
+sparse PN->KC max degree 21
+sparse==dense check A: max abs diff 2.98e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 4.47e-08
+sparse==dense check N3: max abs diff 4.47e-08
+{"gen": 0, "t": 5, "sec": 5.16, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.9759320020675659, "fit_max": 3.9412074089050293, "surv": 0.451171875, "good": 17.806640625, "bad": 0.0, "neff": 13718.0, "nedge": 13858.0, "eta": 5.26627
+done
+DN bilateral pairs: 24
+energy loophole check: E0 - c_base*T = -0.30 (OK: must eat to survive)
+K=512 NKC=1000 nMB=35 nDN=53 NS=40 F=24 roles=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+null blocks: 11 group blocks
+homeostasis A: {'g': 2.286, 'kc_gain': 90.0, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0202, 'silent_groups': 46, 'group_act_sd': 0.1633, 'kc_mean': 0.05, 'kc_active': 0.0798} | W nnz 14989 Wpk nnz 10267  (3s)
+homeostasis N1: {'g': 1.84, 'kc_gain': 187.35, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0001, 'silent_groups': 8, 'group_act_sd': 0.0766, 'kc_mean': 0.05, 'kc_active': 0.0697} | W nnz 14989 Wpk nnz 10267  (6s)
+homeostasis N2: {'g': 1.929, 'kc_gain': 117.45, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0008, 'silent_groups': 10, 'group_act_sd': 0.0846, 'kc_mean': 0.05, 'kc_active': 0.073} | W nnz 14989 Wpk nnz 10267  (9s)
+homeostasis N3: {'g': 2.003, 'kc_gain': 120.12, 'mean': 0.15, 'rel_err': 0.0, 'sat_frac': 0.0038, 'silent_groups': 7, 'group_act_sd': 0.0836, 'kc_mean': 0.05, 'kc_active': 0.0716} | W nnz 14989 Wpk nnz 10267  (12s)
+  innate eat reflex: odor-only logit -1.76  sugar logit +1.76  worst-case separation +3.50
+  innate eat reflex: odor-only logit -2.04  sugar logit +2.04  worst-case separation +0.91
+  innate eat reflex: odor-only logit -2.25  sugar logit +2.25  worst-case separation +2.80
+  innate eat reflex: odor-only logit -0.28  sugar logit +0.28  worst-case separation +0.02
+sparse PN->KC max degree 21
+sparse==dense check A: max abs diff 3.73e-08
+sparse==dense check N1: max abs diff 2.98e-08
+sparse==dense check N2: max abs diff 3.03e-08
+sparse==dense check N3: max abs diff 5.96e-08
+{"gen": 0, "t": 4, "sec": 4.25, "pred_v": 0.0, "ptox": [0.0, 0.0, 0.0, 0.0], "caught": 0.0, "A": {"fit": 0.904718279838562, "fit_max": 4.421184539794922, "surv": 0.423828125, "good": 16.287109375, "bad": 0.0, "neff": 13718.0, "nedge": 13879.0, "eta": 0.0001028
+done
+Sun Dec  6 22:09:20 +03 2026

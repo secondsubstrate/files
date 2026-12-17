@@ -1,0 +1,5 @@
+survey,question,published_number,n,common_measure,value,value_alt
+PNAS 2026 (Navarro-Peña et al.),Q16 mental uploading will be achieved (human),21.85% agree (3-4 on 0-4 scale),2617,share answering 3 or 4,21.86,
+PLOS ONE 2025 (Zeleznikow-Johnston et al.),Q14 decode some long-term memories from a preserved brain (in theory),median 41%,226,share giving probability >= 50% (alt: > 50%),49.12,45.13
+PLOS ONE 2025 (Zeleznikow-Johnston et al.),"Q18 emulation of an animal's memory behaviour, with recordings from that animal (in theory)",median 62%,223,share giving probability >= 50% (alt: > 50%),69.96,61.88
+PLOS ONE 2025 (Zeleznikow-Johnston et al.),"Q19 emulation of an animal's memory behaviour, recordings from other members of the species (in theory)",median 40%,223,share giving probability >= 50% (alt: > 50%),42.6,34.53

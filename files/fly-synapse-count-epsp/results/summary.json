@@ -1,0 +1,193 @@
+{
+  "flywire": {
+    "c_ci": {
+      "hi": 0.0367494352223897,
+      "lo": 0.02305115017220877,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "c_mV_per_synapse_all_rows": 0.02932030730160594,
+    "detect_threshold_mV": 0.37863795,
+    "exploratory_share_off_twofold_constant_at_median": 0.6,
+    "loo": {
+      "count_x_c": {
+        "loo_r2": 0.6397642025405222,
+        "rmse_mV": 0.5781101548351156
+      },
+      "mean_only": {
+        "loo_r2": -0.018264462809917337,
+        "rmse_mV": 0.9719579088159349
+      }
+    },
+    "mean_e_loo": 1.1533575227091166,
+    "n_off_more_than_twofold": 16,
+    "positive_rows": 25,
+    "psp_per_synapse_median_ci": {
+      "hi": 0.1548567828573103,
+      "lo": 0.039467467474048445,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "psp_per_synapse_median_mV": 0.07460074971428571,
+    "psp_per_synapse_range_mV": [
+      0.020186657074340527,
+      1.23439736
+    ],
+    "psp_vs_model": {
+      "model_peak_inside_ci": true,
+      "ratio_median_to_model_peak": 1.7224917610774326,
+      "ratio_median_to_w_syn": 0.27127545350649346,
+      "side": "inside"
+    },
+    "r2_count_ci": {
+      "hi": 0.8428446952048396,
+      "lo": 0.3011344993853587,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "r2_count_in_sample": 0.6600805063992714,
+    "ratio_flywire_to_hemibrain_total": 2.0165488039878934,
+    "response_without_synapse": [
+      "DL5/L1"
+    ],
+    "retained_rows": 111,
+    "rows": 111,
+    "share_off_more_than_twofold": 0.64,
+    "sigma_ci": {
+      "hi": 1.360707490033868,
+      "lo": 0.8140463460131777,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "sigma_in_sample": 1.1202730964366217,
+    "sigma_loo": 1.1231389555073723,
+    "silent_rows_predicted_above_threshold": 8,
+    "silent_rows_with_synapses": 46,
+    "twofold_vs_q080": {
+      "band": [
+        0.355,
+        1.42
+      ],
+      "point_estimate": "inside",
+      "q080_line_due": false,
+      "whole_ci_outside_band": false
+    },
+    "usable_for_headline": true
+  },
+  "hemibrain": {
+    "c_ci": {
+      "hi": 0.10225790739907376,
+      "lo": 0.0374474160457255,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "c_mV_per_synapse_all_rows": 0.058061205725720676,
+    "detect_threshold_mV": 0.37863795,
+    "exploratory_share_off_twofold_constant_at_median": 0.32,
+    "loo": {
+      "count_x_c": {
+        "loo_r2": 0.5056278208283989,
+        "rmse_mV": 0.7095306944005249
+      },
+      "density_x_c": {
+        "loo_r2": 0.7094156524224753,
+        "rmse_mV": 0.5439766836385117
+      },
+      "mean_only": {
+        "loo_r2": -0.014981064825128287,
+        "rmse_mV": 1.0166539364497587
+      }
+    },
+    "mean_e_loo": 0.8871098255711791,
+    "n_off_more_than_twofold": 15,
+    "positive_rows": 25,
+    "psp_per_synapse_median_ci": {
+      "hi": 0.1795750811111111,
+      "lo": 0.07628413424657533,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "psp_per_synapse_median_mV": 0.1366122688235294,
+    "psp_per_synapse_range_mV": [
+      0.022152199999999997,
+      0.8598292999999999
+    ],
+    "psp_vs_model": {
+      "model_peak_inside_ci": false,
+      "ratio_median_to_model_peak": 3.154304861705208,
+      "ratio_median_to_w_syn": 0.49677188663101596,
+      "side": "data above model"
+    },
+    "r2_count_ci": {
+      "hi": 0.8456836583097379,
+      "lo": 0.37747640354240164,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "r2_count_in_sample": 0.6206663013835148,
+    "r2_density_ci": {
+      "hi": 0.9131322838951927,
+      "lo": 0.5401313626804171,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "r2_density_in_sample": 0.765102204026467,
+    "response_without_synapse": [
+      "DL5/L1",
+      "VA2/L15",
+      "VL2p/local5",
+      "DL5/L13"
+    ],
+    "rows": 135,
+    "share_off_more_than_twofold": 0.6,
+    "share_off_more_than_twofold_density": 0.36,
+    "sigma_ci": {
+      "hi": 1.0754797827959102,
+      "lo": 0.5966788388291886,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "skipped": 0
+    },
+    "sigma_in_sample": 0.8714593829207204,
+    "sigma_loo": 0.892141415064111,
+    "sigma_loo_density": 0.7824723218377274,
+    "silent_rows_predicted_above_threshold": 3,
+    "silent_rows_with_synapses": 33,
+    "twofold_vs_q080": {
+      "band": [
+        0.355,
+        1.42
+      ],
+      "point_estimate": "inside",
+      "q080_line_due": false,
+      "whole_ci_outside_band": false
+    }
+  },
+  "model": {
+    "peak_over_w_syn": 0.15749013123685912,
+    "peak_time_ms": 9.241962407465937,
+    "psp_peak_euler_mV": 0.04330998622567908,
+    "psp_peak_per_synapse_mV": 0.04330978609013626,
+    "t_mbr_ms": 20.0,
+    "tau_ms": 5.0,
+    "w_syn_mV": 0.275
+  },
+  "question2_headline_counts": "flywire",
+  "reproduction": {
+    "paper": 0.77,
+    "passed": true,
+    "r2_density_recomputed": 0.7655415724453848,
+    "r2_density_table": 0.765102204026467,
+    "tolerance": 0.03,
+    "zero_zero_rows": 73
+  },
+  "task": "Q-082"
+}

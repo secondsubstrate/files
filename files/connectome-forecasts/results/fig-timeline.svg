@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 466" width="100%" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">
+<title id="t">Forecasts of connectome mapping whose deadline has passed: made, due, met</title>
+<desc id="d">One row per forecast. A grey bar runs from the day the forecast was made to its deadline; a coloured mark shows when the target was first publicly reported (green on time, amber late), which can be later than when the work was done; a red cross at the status date means not reached.</desc>
+<style>.gr{stroke:#1f2937;stroke-opacity:.12}.ax{stroke:#1f2937;stroke-opacity:.45}text{fill:#1f2937}</style>
+<rect width="760" height="466" fill="#ffffff"/>
+<text x="92" y="20" font-size="13" font-weight="600">Forecasts whose deadline has passed: made, due, met</text>
+<line class="gr" x1="92.0" x2="92.0" y1="38" y2="404"/>
+<text x="92.0" y="420" text-anchor="middle">2012</text>
+<line class="gr" x1="175.6" x2="175.6" y1="38" y2="404"/>
+<text x="175.6" y="420" text-anchor="middle">2014</text>
+<line class="gr" x1="259.2" x2="259.2" y1="38" y2="404"/>
+<text x="259.2" y="420" text-anchor="middle">2016</text>
+<line class="gr" x1="342.8" x2="342.8" y1="38" y2="404"/>
+<text x="342.8" y="420" text-anchor="middle">2018</text>
+<line class="gr" x1="426.5" x2="426.5" y1="38" y2="404"/>
+<text x="426.5" y="420" text-anchor="middle">2020</text>
+<line class="gr" x1="510.1" x2="510.1" y1="38" y2="404"/>
+<text x="510.1" y="420" text-anchor="middle">2022</text>
+<line class="gr" x1="593.7" x2="593.7" y1="38" y2="404"/>
+<text x="593.7" y="420" text-anchor="middle">2024</text>
+<line class="gr" x1="677.3" x2="677.3" y1="38" y2="404"/>
+<text x="677.3" y="420" text-anchor="middle">2026</text>
+<line class="ax" x1="716.2" x2="716.2" y1="38" y2="404" stroke-dasharray="2 3"/>
+<text x="84" y="63.0" text-anchor="end">DENK12</text>
+<rect x="98.0" y="54.0" width="418.1" height="10" fill="#1f2937" fill-opacity=".28"><title>DENK12: made 2012-02-22, due 2022-02-22</title></rect>
+<line x1="516.1" x2="516.1" y1="50.0" y2="68.0" stroke="#1f2937" stroke-width="2"/>
+<path d="M711.2 54.0 L721.2 64.0 M711.2 64.0 L721.2 54.0" stroke="#dc2626" stroke-width="2.5"><title>DENK12: not reached by 2026-12-07</title></path>
+<text x="84" y="93.0" text-anchor="end">BRAIN14</text>
+<rect x="193.4" y="84.0" width="264.3" height="10" fill="#1f2937" fill-opacity=".28"><title>BRAIN14: made 2014-06-05, due 2020-09-30</title></rect>
+<line x1="457.7" x2="457.7" y1="80.0" y2="98.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="698.9" cy="89.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>BRAIN14: late, first public report 2026-07-09 (FFW_ABS)</title></circle>
+<text x="84" y="123.0" text-anchor="end">MIC17</text>
+<rect x="330.0" y="114.0" width="141.8" height="10" fill="#1f2937" fill-opacity=".28"><title>MIC17: made 2017-09-11, due 2021-01-31</title></rect>
+<line x1="471.7" x2="471.7" y1="110.0" y2="128.0" stroke="#1f2937" stroke-width="2"/>
+<path d="M711.2 114.0 L721.2 124.0 M711.2 124.0 L721.2 114.0" stroke="#dc2626" stroke-width="2.5"><title>MIC17: not reached by 2026-12-07</title></path>
+<text x="84" y="153.0" text-anchor="end">SEUNG20</text>
+<rect x="452.9" y="144.0" width="15.3" height="10" fill="#1f2937" fill-opacity=".28"><title>SEUNG20: made 2020-08-19, due 2020-12-31</title></rect>
+<line x1="468.2" x2="468.2" y1="140.0" y2="158.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="492.2" cy="149.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>SEUNG20: late, first public report 2021-07-29 (MICRONS)</title></circle>
+<text x="84" y="183.0" text-anchor="end">RUBIN17</text>
+<rect x="336.0" y="174.0" width="209.0" height="10" fill="#1f2937" fill-opacity=".28"><title>RUBIN17: made 2017-11-03, due 2022-11-03</title></rect>
+<line x1="545.1" x2="545.1" y1="170.0" y2="188.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="572.1" cy="179.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>RUBIN17: late, first public report 2023-06-27 (FLYWIRE)</title></circle>
+<text x="84" y="213.0" text-anchor="end">HHMI20a</text>
+<rect x="428.9" y="204.0" width="122.8" height="10" fill="#1f2937" fill-opacity=".28"><title>HHMI20a: made 2020-01-22, due 2022-12-31</title></rect>
+<line x1="551.7" x2="551.7" y1="200.0" y2="218.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="667.2" cy="209.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>HHMI20a: late, first public report 2025-10-05 (MALECNS)</title></circle>
+<text x="84" y="243.0" text-anchor="end">HHMI20b</text>
+<rect x="428.9" y="234.0" width="39.3" height="10" fill="#1f2937" fill-opacity=".28"><title>HHMI20b: made 2020-01-22, due 2020-12-31</title></rect>
+<line x1="468.2" x2="468.2" y1="230.0" y2="248.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="587.9" cy="239.0" r="6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>HHMI20b: late, first public report 2023-11-12 (MCNS_IMG)</title></circle>
+<text x="84" y="273.0" text-anchor="end">WT23</text>
+<rect x="571.5" y="264.0" width="41.9" height="10" fill="#1f2937" fill-opacity=".28"><title>WT23: made 2023-06-21, due 2024-06-21</title></rect>
+<line x1="613.4" x2="613.4" y1="260.0" y2="278.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="572.1" cy="269.0" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"><title>WT23: on time, first public report 2023-06-27 (FLYWIRE+MANC (earlier))</title></circle>
+<text x="84" y="303.0" text-anchor="end">JAN23a</text>
+<rect x="569.7" y="294.0" width="23.8" height="10" fill="#1f2937" fill-opacity=".28"><title>JAN23a: made 2023-06-06, due 2023-12-31</title></rect>
+<line x1="593.5" x2="593.5" y1="290.0" y2="308.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="572.1" cy="299.0" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"><title>JAN23a: on time, first public report 2023-06-27 (FLYWIRE)</title></circle>
+<text x="84" y="333.0" text-anchor="end">JAN23b</text>
+<rect x="569.7" y="324.0" width="23.8" height="10" fill="#1f2937" fill-opacity=".28"><title>JAN23b: made 2023-06-06, due 2023-12-31</title></rect>
+<line x1="593.5" x2="593.5" y1="320.0" y2="338.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="587.9" cy="329.0" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"><title>JAN23b: on time, first public report 2023-11-12 (OL_ABS)</title></circle>
+<text x="84" y="363.0" text-anchor="end">ECK23</text>
+<rect x="566.7" y="354.0" width="41.9" height="10" fill="#1f2937" fill-opacity=".28"><title>ECK23: made 2023-05-10, due 2024-05-10</title></rect>
+<line x1="608.6" x2="608.6" y1="350.0" y2="368.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="572.1" cy="359.0" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"><title>ECK23: on time, first public report 2023-06-27 (FLYWIRE)</title></circle>
+<text x="84" y="393.0" text-anchor="end">WT23b</text>
+<rect x="571.5" y="384.0" width="22.0" height="10" fill="#1f2937" fill-opacity=".28"><title>WT23b: made 2023-06-21, due 2023-12-31</title></rect>
+<line x1="593.5" x2="593.5" y1="380.0" y2="398.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="572.1" cy="389.0" r="6" fill="#059669" stroke="#ffffff" stroke-width="2"><title>WT23b: on time, first public report 2023-06-27 (FLYWIRE)</title></circle>
+<rect x="92" y="441" width="26" height="10" fill="#1f2937" fill-opacity=".28"/><line x1="118" x2="118" y1="437" y2="455" stroke="#1f2937" stroke-width="2"/><text x="126" y="450">made, to deadline</text>
+<circle cx="262" cy="446" r="6" fill="#059669"/><text x="274" y="450">reported on time</text>
+<circle cx="397" cy="446" r="6" fill="#d97706"/><text x="409" y="450">reported late</text>
+<path d="M527 441 L537 451 M527 451 L537 441" stroke="#dc2626" stroke-width="2.5"/><text x="544" y="450">not reached by 7 Dec 2026</text>
+</svg>

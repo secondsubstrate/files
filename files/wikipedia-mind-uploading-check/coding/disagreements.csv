@@ -1,0 +1,17 @@
+id,coder_a_source_check,coder_b_source_check,coder_a_outdated,coder_b_outdated,coder_a_final,coder_b_final
+W03,supported,differs,na,no,supported,differs
+W06,supported,supported,na,no,supported,supported
+W09,supported,differs,na,no,supported,differs
+W10,unsourced,differs,no,no,unsourced,differs
+W12,supported,unsourced,na,na,supported,unsourced
+W14,supported,differs,na,na,supported,differs
+W15,unsourced,unsourced,no,na,unsourced,unsourced
+W16,supported,supported,na,no,supported,supported
+W24,supported,differs,na,no,supported,differs
+W30,supported,supported,na,no,supported,supported
+W31,supported,differs,no,no,supported,differs
+W35,supported,differs,na,na,supported,differs
+W39,supported,supported,na,yes,supported,outdated
+W45,uncheckable,uncheckable,na,no,uncheckable,uncheckable
+W48,supported,differs,na,na,supported,differs
+W55,supported,differs,na,na,supported,differs

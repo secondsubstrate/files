@@ -1,0 +1,4 @@
+quantity,paper,ours,tolerance,reproduced
+"Pearson r2, synapse density vs uEPSP amplitude, 135 pairs (Fig. 3A)",0.77,0.7651,0.03,True
+pairs with an amplitude (Table S3 rows not NaN),135,135,0,True
+pairs with 0 synapses and 0 mV (73/135 in STAR Methods),73,73,0,True

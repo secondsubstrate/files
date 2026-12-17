@@ -1,0 +1,14 @@
+Source: Regulation (EU) 2016/679 (GDPR), OJ L 119, 4.5.2016, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+Retrieved 2026-12-07 through Keenable fetch_page_content (EUR-Lex returns empty responses to direct requests from this machine). Excerpt, verbatim.
+
+(26) The principles of data protection should apply to any information concerning an identified or identifiable natural person.
+
+(27) This Regulation does not apply to the personal data of deceased persons. Member States may provide for rules regarding the processing of personal data of deceased persons.
+
+(35) Personal data concerning health should include all data pertaining to the health status of a data subject which reveal information relating to the past, current or future physical or mental health status of the data subject. This includes [...] information derived from the testing or examination of a body part or bodily substance, including from genetic data and biological samples; [...]
+
+Article 4(1) ‘personal data’ means any information relating to an identified or identifiable natural person (‘data subject’); an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person;
+
+Article 4(15) ‘data concerning health’ means personal data related to the physical or mental health of a natural person, including the provision of health care services, which reveal information about his or her health status;
+
+Article 9(1) Processing of personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited.

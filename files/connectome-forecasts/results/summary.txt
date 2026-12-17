@@ -1,0 +1,59 @@
+Q-058 connectome-mapping forecasts, status 2026-12-07
+
+DENK12   due 2022-02-22: not reached
+BRAIN14  due 2020-09-30: late (met by FFW_ABS on 2026-07-09, +5.77 y)
+MIC17    due 2021-01-31: not reached
+SEUNG20  due 2020-12-31: late (met by MICRONS on 2021-07-29, +0.57 y)
+RUBIN17  due 2022-11-03: late (met by FLYWIRE on 2023-06-27, +0.65 y)
+HHMI20a  due 2022-12-31: late (met by MALECNS on 2025-10-05, +2.76 y)
+HHMI20b  due 2020-12-31: late (met by MCNS_IMG on 2023-11-12, +2.86 y)
+WT23     due 2024-06-21: on time (met by FLYWIRE+MANC (earlier) on 2023-06-27, -0.99 y)
+JAN23a   due 2023-12-31: on time (met by FLYWIRE on 2023-06-27, -0.51 y)
+JAN23b   due 2023-12-31: on time (met by OL_ABS on 2023-11-12, -0.13 y)
+ECK23    due 2024-05-10: on time (met by FLYWIRE on 2023-06-27, -0.87 y)
+WT23b    due 2023-12-31: on time (met by FLYWIRE on 2023-06-27, -0.51 y)
+
+other readings:
+DENK12   loose       : not reached
+BRAIN14  loose       : late (met by ZF22 on 2022-10-24, +2.06 y)
+BRAIN14  permissive  : late (met by FFW_ABS on 2026-07-09, +5.77 y)
+BRAIN14  no_abstracts: late (met by FFW on 2026-09-03, +5.92 y)
+MIC17    loose       : late (met by MICRONS on 2021-07-29, +0.49 y)
+MIC17    permissive  : not reached
+RUBIN17  strict      : late (met by FLYWIRE on 2023-06-27, +0.65 y)
+RUBIN17  permissive  : on time (met by FAFB_AUTO on 2019-12-13, -2.89 y)
+RUBIN17  abstract_alt: late (met by FLYWIRE_ABS on 2022-11-13, +0.03 y)
+HHMI20a  strict      : late (met by MALECNS on 2025-10-05, +2.76 y)
+HHMI20a  loose       : late (met by FLYWIRE+MANC_ABS on 2023-06-27, +0.49 y)
+HHMI20a  permissive  : late (met by MALECNS on 2025-10-05, +2.76 y)
+HHMI20b  no_abstracts: late (met by MCNS_IMG2 on 2024-04-18, +3.30 y)
+WT23     permissive  : on time (met by FLYWIRE+MANC (earlier) on 2023-06-27, -0.99 y)
+JAN23a   permissive  : on time (met by FLYWIRE on 2023-06-27, -0.51 y)
+JAN23b   loose       : on time (met by FLYWIRE on 2023-06-27, -0.51 y)
+JAN23b   permissive  : on time (met by OL_ABS on 2023-11-12, -0.13 y)
+JAN23b   no_abstracts: late (met by OL_ARCH on 2024-04-10, +0.28 y)
+ECK23    permissive  : already existed
+ECK23    abstract_alt: already existed
+WT23b    permissive  : on time (met by FLYWIRE on 2023-06-27, -0.51 y)
+BRAIN14  alternative deadline 2019-06-05: late
+
+tally (main, 12 forecasts): on time 5, late 5, not reached 2
+tally (with one year of grace): on time 7, late 3, not reached 2
+tally (strict reading where defined): on time 5, late 5, not reached 2
+tally (loose reading where defined): on time 5, late 6, not reached 1
+tally (rule 3 as first written: automated segmentations count, nothing else relaxed): on time 5, late 4, not reached 2, already existed 1
+tally (conference abstracts not counted): on time 4, late 6, not reached 2
+tally (the 2022 fly-brain abstract read as a whole-brain connectome, completion not stated for the optic lobes): on time 4, late 5, not reached 2, already existed 1
+tally (alternative deadline where defined): on time 5, late 5, not reached 2
+
+not yet due (no verdict):
+SEUNG12  due 2100-12-31: human_brain connectome
+NGAI21   due 2041-03-22: mouse_brain connectome
+WT23m    due 2038-06-21: mouse_brain connectome
+WT23d    due 2033-06-21: mouse_brain connectome
+GOOG23   due 2028-09-08: mouse_hippocampus_2pct connectome
+E11_24   due 2029-12-03: mouse_brain connectome
+
+second model: same verdict on 12 of 14 rows
+  BRAIN14  ours late / second not reached
+  JAN23b   ours on time / second late

@@ -1,0 +1,20 @@
+Q-089 summary. Runs done: 31 of 31 (R0, C1, C2, C3, A1, A2, A3, A4, A5, A6, A7, A8, B1, B2, B3, F1, H1, F2, H2, F3, H3, F4, H4, A9, A10, A11, A12, A13, A14, A15, A16).
+Gate (R0 sugar within 53.6-80.4 Hz, both ratios <= 0.5): passed; R0 sugar 67.13 Hz, bitter/sugar 0.065 (bootstrap 0.049-0.080), Ir94e/sugar 0.223 (bootstrap 0.199-0.249).
+No-noise runs (R0, C1-C3): R0 sugar 67.1 Hz, P2 0.065 kept, P3 0.223 kept; C1 sugar 67.4 Hz, P2 0.069 kept, P3 0.214 kept; C2 sugar 69.1 Hz, P2 0.077 kept, P3 0.222 kept; C3 sugar 67.4 Hz, P2 0.070 kept, P3 0.237 kept.
+Arm A (one factor per connection, sigma 0.7132 (Holler et al. 2021, Q-078)), 16 runs: sugar kept in 14 (sugar / R0 0.05-1.56).
+  P2 (bitter suppression): kept in 8 of 16; ratio 0.058-0.756 (median 0.408). Rule 4: Not distinguishable with this number of runs (kept in 8 of 16 runs of arm A).
+  P3 (Ir94e suppression): kept in 6 of 16; ratio 0.042-0.875 (median 0.390). Rule 2: The suppression does not survive weight noise of this size (lost in 10 of 16 runs of arm A).
+  Halves (description only): A1-A8: sugar kept in 6, P2 kept in 4, P3 kept in 2 of 8; A9-A16: sugar kept in 8, P2 kept in 4, P3 kept in 4 of 8.
+  Secondary readout (mean of both MN9 neurons, same rule, counts only): sugar kept in 14, P2 kept in 8, P3 kept in 6 of 16.
+Arm B (one factor per synapse, sigma 0.7132), 3 runs: sugar kept in 3 (sugar / R0 0.95-1.13).
+  P2 (bitter suppression): kept in 3 of 3; ratio 0.032-0.165 (median 0.046). Rule 3: The suppression survives in all 3 runs of arm B.
+  P3 (Ir94e suppression): kept in 3 of 3; ratio 0.087-0.492 (median 0.225). Rule 3: The suppression survives in all 3 runs of arm B.
+  Secondary readout (mean of both MN9 neurons, same rule, counts only): sugar kept in 3, P2 kept in 3, P3 kept in 3 of 3.
+Arm F (one factor per connection, sigma 1.1231 (fly, FlyWire counts, Q-082)), 4 runs: sugar kept in 2 (sugar / R0 0.04-1.47).
+  P2 (bitter suppression): kept in 1 of 4; ratio 0.008-0.828 (median 0.471). Rule 2: The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm F).
+  P3 (Ir94e suppression): kept in 2 of 4; ratio 0.079-1.306 (median 0.444). Rule 4: Not distinguishable with this number of runs (kept in 2 of 4 runs of arm F).
+  Secondary readout (mean of both MN9 neurons, same rule, counts only): sugar kept in 4, P2 kept in 2, P3 kept in 2 of 4.
+Arm H (one factor per connection, sigma 0.8921 (fly, hemibrain counts, Q-082)), 4 runs: sugar kept in 2 (sugar / R0 0.03-1.25).
+  P2 (bitter suppression): kept in 1 of 4; ratio 0.036-0.796 (median 0.519). Rule 2: The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H).
+  P3 (Ir94e suppression): kept in 1 of 4; ratio 0.461-1.149 (median 0.872). Rule 2: The suppression does not survive weight noise of this size (lost in 3 of 4 runs of arm H).
+  Secondary readout (mean of both MN9 neurons, same rule, counts only): sugar kept in 2, P2 kept in 1, P3 kept in 0 of 4.

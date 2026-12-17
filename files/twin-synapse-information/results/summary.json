@@ -1,0 +1,370 @@
+{
+ "seed": 20261209,
+ "nboot": 10000,
+ "nperm_gauss": 2000,
+ "nperm_ksg": 500,
+ "ksg_k": 3,
+ "ksg_orientations": 200,
+ "gate_G1_bartol": {
+  "median_CV": 0.08293837746735223,
+  "pass": true
+ },
+ "rows": {
+  "R1": {
+   "n_pairs": 10,
+   "n_clusters": 10,
+   "r": 0.8059840257836264,
+   "I_G": 0.7564837609707579,
+   "I_history_model": 1.1828763269746432,
+   "r_ci": [
+    0.35363641462613865,
+    0.9881434929693983
+   ],
+   "I_G_ci": [
+    0.09637094545515813,
+    2.7033776270897496
+   ],
+   "I_G_null_mean": 0.0882681488328542,
+   "I_G_corrected": 0.6682156121379037,
+   "p_perm": 0.0029985007496251873,
+   "null_r_95": 0.5471672385452109,
+   "distinguishable_from_zero": true,
+   "r_meas_corrected": 0.8066476036536581,
+   "I_G_meas_corrected": 0.7586901609301666,
+   "pairs": [
+    [
+     "a007",
+     "d008p_sy067",
+     "d008p_sy242"
+    ],
+    [
+     "a024",
+     "d020p_sy089",
+     "d020p_sy098"
+    ],
+    [
+     "a073",
+     "d008p_sy136P",
+     "d008p_sy311P"
+    ],
+    [
+     "a085",
+     "d009p_sy086",
+     "d009p_sy094"
+    ],
+    [
+     "a110",
+     "d000p_sy004",
+     "d000p_sy033"
+    ],
+    [
+     "a111",
+     "d000p_sy048PM",
+     "d000p_sy131P"
+    ],
+    [
+     "a133",
+     "d000p_sy118",
+     "d000p_sy133"
+    ],
+    [
+     "a183",
+     "d000p_sy209PM",
+     "d000p_sy352"
+    ],
+    [
+     "a260",
+     "d000p_sy396",
+     "d000p_sy397"
+    ],
+    [
+     "a310",
+     "d000p_sy372",
+     "d000p_sy422"
+    ]
+   ],
+   "row": "R1",
+   "dataset": "Bartol 2015, rat CA1",
+   "measure": "spine head volume, ten pairs a-j",
+   "gate_passed": true
+  },
+  "R1b": {
+   "n_pairs": 9,
+   "n_clusters": 9,
+   "r": 0.9658476497951296,
+   "I_G": 1.948359904493035,
+   "I_history_model": 2.435935664161959,
+   "r_ci": [
+    0.7533109284771632,
+    0.9916727802210387
+   ],
+   "I_G_ci": [
+    0.6045762134075472,
+    2.9569843712838977
+   ],
+   "I_G_null_mean": 0.12130515558144062,
+   "I_G_corrected": 1.8270547489115945,
+   "p_perm": 0.0004997501249375312,
+   "null_r_95": 0.6140962465081731,
+   "distinguishable_from_zero": true,
+   "row": "R1b",
+   "dataset": "Bartol 2015, rat CA1",
+   "measure": "spine head volume, nine pairs (a-j without sy048PM/sy131P) [A1, post hoc]",
+   "gate_passed": true
+  },
+  "R1a": {
+   "n_pairs": 13,
+   "n_clusters": 11,
+   "r": 0.4286769354501458,
+   "I_G": 0.14647080135993698,
+   "I_history_model": 0.4038106607953526,
+   "r_ci": [
+    -0.17411835452440946,
+    0.9793332668839234
+   ],
+   "I_G_ci": [
+    0.0,
+    2.3057656751795896
+   ],
+   "I_G_null_mean": 0.06561534341039324,
+   "I_G_corrected": 0.08085545794954374,
+   "p_perm": 0.07096451774112944,
+   "null_r_95": 0.4848386144266121,
+   "distinguishable_from_zero": false,
+   "row": "R1a",
+   "dataset": "Bartol 2015, rat CA1",
+   "measure": "spine head volume, 13 pairs (a-j + triplet k-m)",
+   "gate_passed": true
+  },
+  "R2": {
+   "n_pairs": 128,
+   "n_clusters": 75,
+   "r": -0.05935553391634536,
+   "I_G": 0.002545851851245539,
+   "I_history_model": null,
+   "r_ci": [
+    -0.22784438085526237,
+    0.07826683994135905
+   ],
+   "I_G_ci": [
+    0.0,
+    0.004432346753628614
+   ],
+   "I_G_null_mean": 0.005714122012458404,
+   "I_G_corrected": -0.0031682701612128655,
+   "p_perm": 0.7411294352823589,
+   "null_r_95": 0.13873612268180152,
+   "distinguishable_from_zero": false,
+   "row": "R2",
+   "dataset": "Bartol 2015, rat CA1",
+   "measure": "control: same axon, different dendrite",
+   "gate_passed": true
+  },
+  "R3": {
+   "n_pairs": 160,
+   "n_clusters": 160,
+   "r": 0.4175977323674185,
+   "I_G": 0.1382319604280048,
+   "I_history_model": 0.38995606104221125,
+   "r_ci": [
+    0.2809401671362702,
+    0.5368334709495168
+   ],
+   "I_G_ci": [
+    0.05930659212557576,
+    0.2452181266577377
+   ],
+   "I_G_null_mean": 0.004545721495100207,
+   "I_G_corrected": 0.1336862389329046,
+   "p_perm": 0.0004997501249375312,
+   "null_r_95": 0.11324556076261899,
+   "distinguishable_from_zero": true,
+   "KSG": 0.13584029290213293,
+   "KSG_orientation_sd": 0.04836946524101333,
+   "KSG_null_mean": 0.004983122228722191,
+   "KSG_corrected": 0.13085717067341074,
+   "KSG_p_perm": 0.06187624750499002,
+   "KSG_null_95": 0.1405793201490197,
+   "row": "R3",
+   "dataset": "Dorkenwald 2022, mouse V1 L2/3",
+   "measure": "spine head volume, 160 dual connections",
+   "gate_passed": true
+  },
+  "R3a": {
+   "n_pairs": 160,
+   "n_clusters": 160,
+   "r": 0.35303263477372093,
+   "I_G": 0.09601925855571211,
+   "I_history_model": 0.31411757712587146,
+   "r_ci": [
+    0.20314571929691158,
+    0.49347995025456376
+   ],
+   "I_G_ci": [
+    0.03040039400042738,
+    0.20131542414698456
+   ],
+   "I_G_null_mean": 0.004566215302893692,
+   "I_G_corrected": 0.09145304325281842,
+   "p_perm": 0.0004997501249375312,
+   "null_r_95": 0.12252910213965805,
+   "distinguishable_from_zero": true,
+   "row": "R3a",
+   "dataset": "Dorkenwald 2022, mouse V1 L2/3",
+   "measure": "cleft size, 160 dual connections",
+   "gate_passed": true
+  },
+  "R3b": {
+   "n_pairs": 270,
+   "n_clusters": 189,
+   "r": 0.35570008769428174,
+   "I_G": 0.09757882016291108,
+   "I_history_model": 0.3170978482450692,
+   "r_ci": [
+    0.22455276176334052,
+    0.48297302977052037
+   ],
+   "I_G_ci": [
+    0.03732226846887012,
+    0.19159809817489903
+   ],
+   "I_G_null_mean": 0.0026834162895666624,
+   "I_G_corrected": 0.09489540387334443,
+   "p_perm": 0.0004997501249375312,
+   "null_r_95": 0.08933603430453362,
+   "distinguishable_from_zero": true,
+   "row": "R3b",
+   "dataset": "Dorkenwald 2022, mouse V1 L2/3",
+   "measure": "spine head volume, all 189 connections with >=2 synapses",
+   "gate_passed": true
+  },
+  "R4": {
+   "n_pairs": 124,
+   "n_clusters": 85,
+   "r": 0.2640214584188154,
+   "I_G": 0.05212171814832815,
+   "I_history_model": 0.22113219582815924,
+   "r_ci": [
+    0.0515896704456285,
+    0.4162733547583439
+   ],
+   "I_G_ci": [
+    0.0019224218793354323,
+    0.13726771244628022
+   ],
+   "I_G_null_mean": 0.00599634108063857,
+   "I_G_corrected": 0.046125377067689585,
+   "p_perm": 0.0014992503748125937,
+   "null_r_95": 0.1191639531555002,
+   "distinguishable_from_zero": true,
+   "KSG": 0.06070662410950836,
+   "KSG_orientation_sd": 0.06211972343513113,
+   "KSG_null_mean": -0.002278027483739418,
+   "KSG_corrected": 0.06298465159324777,
+   "KSG_p_perm": 0.2055888223552894,
+   "KSG_null_95": 0.13732925359440826,
+   "row": "R4",
+   "dataset": "Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)",
+   "measure": "PSD size, 124 pairs in 85 groups",
+   "gate_passed": true
+  },
+  "R4a": {
+   "n_pairs": 124,
+   "n_clusters": 85,
+   "r": 0.4076707204043791,
+   "I_G": 0.13110939585175307,
+   "I_history_model": 0.37776434636324785,
+   "r_ci": [
+    0.24390801686460356,
+    0.5429013799912851
+   ],
+   "I_G_ci": [
+    0.04424326532378829,
+    0.2518883922375786
+   ],
+   "I_G_null_mean": 0.005500261564462425,
+   "I_G_corrected": 0.12560913428729065,
+   "p_perm": 0.0004997501249375312,
+   "null_r_95": 0.1372928620758961,
+   "distinguishable_from_zero": true,
+   "row": "R4a",
+   "dataset": "Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)",
+   "measure": "spine volume, 124 pairs in 85 groups",
+   "gate_passed": true
+  },
+  "R4b": {
+   "n_pairs": 72,
+   "n_clusters": 72,
+   "r": 0.21092992883840042,
+   "I_G": 0.032829644698362685,
+   "I_history_model": 0.1708873372301126,
+   "r_ci": [
+    -0.03609270304635504,
+    0.450205002113171
+   ],
+   "I_G_ci": [
+    0.0,
+    0.16338873702561846
+   ],
+   "I_G_null_mean": 0.009383327624538229,
+   "I_G_corrected": 0.023446317073824455,
+   "p_perm": 0.01999000499750125,
+   "null_r_95": 0.16347560396625577,
+   "distinguishable_from_zero": false,
+   "row": "R4b",
+   "dataset": "Kasthuri 2015, mouse S1 (pairs of Dvorkin and Ziv 2016)",
+   "measure": "PSD size, 72 groups that are exact pairs",
+   "gate_passed": true
+  }
+ },
+ "R2_control_counts": {
+  "pairs": 128,
+  "axons": 75
+ },
+ "gate_G2_dorkenwald": {
+  "dual_connections": 160,
+  "r_vol_mirrored": 0.2887307893212538,
+  "r_vol_id_order": 0.2928843094991246,
+  "r_logvol_mirrored": 0.4175977323674185,
+  "r_logvol_id_order": 0.43289566372989285,
+  "readings_within_tolerance": [
+   "r_logvol_mirrored"
+  ],
+  "pass": true
+ },
+ "gate_G3_kasthuri": {
+  "pairs": 124,
+  "groups": 85,
+  "composition": {
+   "2": 72,
+   "3": 10,
+   "4": 2,
+   "5": 1
+  },
+  "r_psd_sheet_order": 0.22953942809273034,
+  "r_psd_mirrored": 0.21739834927570495,
+  "r_logpsd_sheet_order": 0.2946132425325486,
+  "r_logpsd_mirrored": 0.2640214584188154,
+  "pass": true
+ },
+ "R5_capacity_bits": 4.72,
+ "inputs": {
+  "bartol_tarball_sha256": "86bc9cb10233e1709a9d6cdf6e66b96cb81907c35dc2f83986807302fa455477",
+  "blend_trial1_sha256": "bd042a5847646155bbc3583bbfa11d6923beb1ddff350419ae8c639de20f72fb",
+  "dorkenwald_sha256": "ac22845bf2078fad27f895b0d4ab1f8b1bf980a2f00056be3f1eec6183770ae4",
+  "dvorkin_ziv_s1_data_sha256": "24dae1e8c001efe47ba9a88510cfce6da387b0c15cafd2a80c4257e792692929"
+ },
+ "words": {
+  "W1_R1": "distinguishable from zero",
+  "W1_R3": "distinguishable from zero",
+  "W1_R4": "distinguishable from zero",
+  "W2_R3": "agrees",
+  "W2_R4": "agrees",
+  "W3": "below the capacity count",
+  "W4": {
+   "R1_vs_R3": "intervals overlap",
+   "R1_vs_R4": "intervals overlap",
+   "R3_vs_R4": "intervals overlap"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+id,place,quote,saved_copy
+P01,scorecard paragraph; SS-0073 claim and sources,proven at RCT level by EPINOV,texts/ONS_VBT.txt
+P02,scorecard paragraph; SS-0073 claim,preliminary clinical results,texts/EBRAINS_2025.txt
+P03,SS-0073 sources,Preliminary clinical results show how neurotechnology is beginning to transform epilepsy care. The evaluation phase of the EPINOV trials is expected to conclude by late2026.,texts/EBRAINS_2025.txt
+P04,SS-0073 sources,"Where EPINOV was a closed, ANR-funded randomised trial (2018–2023) that validated the Virtual Epileptic Patient (VEP) methodology in 356 epilepsy patients",texts/ONS_VBT.txt
+P05,SS-0073 sources; scorecard paragraph (enrolment by June 2023),"By June 2023, 356 SEEG patients were enrolled, randomized into two study groups.",texts/EEC2024_BOOK.txt
+P06,SS-0073 sources,"In the VEP group, personalised VEP results guide MDEM decisions, while in control group, VEP results are withheld.",texts/EEC2024_BOOK.txt
+P07,SS-0073 sources,"Clinical success, defined as seizure free patient without disabling side effect (clinical judgment) at 12-month follow-up",registry/history_v4.txt
+P08,SS-0073 sources,2023-06-12 [Actual],registry/history_v4.txt
+P09,SS-0073 sources,356 [Actual],registry/history_v4.txt
+P10,SS-0073 sources,2024-12-23 [Estimated],registry/history_v2.txt
+P11,SS-0073 notes,clinically validated,texts/VBTECH_SCIENCE.txt
+P12,SS-0073 notes,now in the data analysis stage,texts/VBTECH_SCIENCE.txt
+P13,scorecard paragraph (The Virtual Brain as the trial's simulator),TVB serves as the simulation engine in the world’s first clinical trial on predictive brain modeling in epilepsy surgery,texts/TVB_HOME.txt
+P14,SS-0073 sources,No Results Posted,registry/history_v4.txt
+P15,"scorecard paragraph (a network of neural mass models, one per brain region)",region-specific neural mass models are placed on this connectome,texts/PADOVA.txt

@@ -1,0 +1,15 @@
+set,predictor,AP,AUROC,precision_top11
+106 types (primary),model,0.7215,0.8494,0.9091
+106 types (primary),P2,0.4231,0.6941,0.4545
+106 types (primary),D_min,0.1321,0.4961,0.0000
+106 types (primary),D_mean,0.1297,0.4915,0.0000
+106 types (primary),A_min,0.1566,0.5730,0.0000
+106 types (primary),A_mean,0.1319,0.4868,0.0000
+106 types (primary),n_neurons,0.1359,0.4410,0.0909
+105 types with soma coordinates,model,0.7045,0.8386,0.8182
+105 types with soma coordinates,P2,0.4294,0.6898,0.4545
+105 types with soma coordinates,D_min,0.1321,0.5343,0.0000
+105 types with soma coordinates,D_mean,0.1295,0.5293,0.0000
+105 types with soma coordinates,A_min,0.1585,0.6171,0.0000
+105 types with soma coordinates,A_mean,0.1318,0.5234,0.0000
+105 types with soma coordinates,n_neurons,0.1293,0.4469,0.0909

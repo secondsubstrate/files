@@ -1,0 +1,122 @@
+{
+ "time_utc": "2026-12-10T07:53:31+00:00",
+ "commit": "e4f1ae39cd0f77c346d6ff1c9c3bd7393250371a",
+ "n_types": 106,
+ "n_pos": 14,
+ "n_types_q083b": 106,
+ "draws": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7",
+  "A8",
+  "B1",
+  "B2",
+  "B3",
+  "C1",
+  "C2",
+  "C3",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "H1",
+  "H2",
+  "H3",
+  "H4"
+ ],
+ "gate": {
+  "reference_run": {
+   "AP": 0.7215201203408752,
+   "AUROC": 0.8509316770186336
+  },
+  "q083_model": {
+   "AP": 0.7215,
+   "AUROC": 0.8494
+  },
+  "tolerance": 0.01,
+  "pass": true
+ },
+ "baseline_minus_chance": {
+  "O_frac_5": {
+   "dAP": 0.14080155752548687,
+   "dAP_ci": [
+    0.07282720534776235,
+    0.3272947164564147
+   ],
+   "dAUROC": 0.2779503105590062,
+   "dAUROC_ci": [
+    0.172360248447205,
+    0.3687888198757764
+   ]
+  },
+  "O_gauss_5": {
+   "dAP": 0.20138080879902617,
+   "dAP_ci": [
+    0.10861393673746327,
+    0.43735136039836187
+   ],
+   "dAUROC": 0.3198757763975155,
+   "dAUROC_ci": [
+    0.22360248447204967,
+    0.4006211180124224
+   ]
+  },
+  "P2": {
+   "dAP": 0.2909747603393542,
+   "dAP_ci": [
+    0.10137238563835241,
+    0.5503906762617407
+   ],
+   "dAUROC": 0.19409937888198758,
+   "dAUROC_ci": [
+    -0.003881987577639745,
+    0.37189440993788825
+   ]
+  },
+  "S_frac_5": {
+   "dAP": 0.4167314058212578,
+   "dAP_ci": [
+    0.1992696938437678,
+    0.6762844380855835
+   ],
+   "dAUROC": 0.2600931677018633,
+   "dAUROC_ci": [
+    0.06987577639751552,
+    0.4246894409937888
+   ]
+  }
+ },
+ "bootstrap": {
+  "n": 10000,
+  "seed": 20261211,
+  "delta": 0.1
+ },
+ "sha256": {
+  "analysis.py": "97fc245b03f5874f6e451756b363de7c9e6b31441d71b5bb9db654c44e173e20",
+  "q032_metrics.py": "cef5cc03be35c05395d16006eca763a4f98a41e48f34f8421536adf165825aec",
+  "q080_by_type.csv": "2f1d3bf92ce4ae49a47c62b316dec61ed6e813c5a972235b51ed74756d14866b",
+  "q083b_overlap_by_type.csv": "304954dedb1cbcc95379fb07acaf828780af8211902c159f17209905876d4c8a",
+  "q083c_signed_by_type.csv": "826a7fcb59ac4adbfb701657898bdd0439d9ad1e941507af9be3d1615d1ab276"
+ },
+ "wording": [
+  "O_frac_5, arm A: the model's advantage over overlap by AP survives noise of this size; by AUROC the model and overlap are not distinguishable.",
+  "O_frac_5, arm B [draws, numbers only]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "O_frac_5, arm C [reruns without weight noise, control]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "O_frac_5, arm F: the model's advantage over overlap by AP holds in 3 of 4 draws; by AUROC the model and overlap are not distinguishable.",
+  "O_frac_5, arm H: the model's advantage over overlap by AP survives noise of this size; by AUROC the model and overlap are not distinguishable.",
+  "O_gauss_5, arm A: the model's advantage over Gaussian overlap (O_gauss_5) by AP holds in 4 of 8 draws; by AUROC the model and Gaussian overlap (O_gauss_5) are not distinguishable.",
+  "O_gauss_5, arm B [draws, numbers only]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "O_gauss_5, arm C [reruns without weight noise, control]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "O_gauss_5, arm F: the model's advantage over Gaussian overlap (O_gauss_5) by AP holds in 2 of 4 draws; by AUROC the model and Gaussian overlap (O_gauss_5) are not distinguishable.",
+  "O_gauss_5, arm H: the model's advantage over Gaussian overlap (O_gauss_5) by AP holds in 2 of 4 draws; by AUROC the model and Gaussian overlap (O_gauss_5) are not distinguishable.",
+  "P2, arm A: the model's advantage over P2 by AP holds in 2 of 8 draws; by AUROC the model and P2 are not distinguishable.",
+  "P2, arm B [draws, numbers only]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "P2, arm C [reruns without weight noise, control]: \u0394AP interval above 0 in 3 of 3; \u0394AUROC interval below 0 in 0 of 3, above 0 in 0 of 3.",
+  "P2, arm F: the model's advantage over P2 by AP holds in 1 of 4 draws; by AUROC the model and P2 are not distinguishable.",
+  "P2, arm H: the model's advantage over P2 by AP holds in 1 of 4 draws; by AUROC the model and P2 are not distinguishable."
+ ]
+}

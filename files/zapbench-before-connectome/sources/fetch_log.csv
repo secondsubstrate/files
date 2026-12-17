@@ -1,0 +1,42 @@
+id,url,date,method,http,words
+S01,https://arxiv.org/pdf/2503.02618,2026-12-08,curl+pdftotext -layout,200,14438
+S02,https://arxiv.org/pdf/2503.00073,2026-12-08,curl+pdftotext -layout,200,8833
+S03,https://arxiv.org/pdf/2506.14957,2026-12-08,curl+pdftotext -layout,200,16006
+S04,https://arxiv.org/pdf/2509.06503,2026-12-08,curl+pdftotext -layout,200,36678
+S05,https://arxiv.org/pdf/2511.06309,2026-12-08,curl+pdftotext -layout,200,23122
+S06,https://arxiv.org/pdf/2602.07040,2026-12-08,curl+pdftotext -layout,200,6805
+S07,https://arxiv.org/pdf/2602.04492,2026-12-08,curl+pdftotext -layout,200,13764
+S08,https://raw.githubusercontent.com/wq-will/SimpleTES/main/datasets/zapbench/README.md,2026-12-08,curl,200,103
+S09,https://raw.githubusercontent.com/wq-will/SimpleTES/main/best_results/README.md,2026-12-08,curl,200,508
+S10,https://raw.githubusercontent.com/wq-will/SimpleTES/main/README.md,2026-12-08,curl,200,1273
+S11,https://arxiv.org/pdf/2611.40960,2026-12-08,curl+pdftotext -layout,200,9014
+S12,https://arxiv.org/pdf/2612.10921,2026-12-08,curl+pdftotext -layout,200,13485
+S13,https://arxiv.org/pdf/2510.27366,2026-12-08,curl+pdftotext -layout,200,3431
+S14,https://arxiv.org/pdf/2610.35817,2026-12-08,curl+pdftotext -layout,200,12499
+S15,https://arxiv.org/pdf/2612.07814,2026-12-08,curl+pdftotext -layout,200,9779
+S16,https://arxiv.org/pdf/2510.18037,2026-12-08,curl+pdftotext -layout,200,9830
+S17,https://openreview.net/pdf?id=ZEVeiVFbnm,2026-12-08,curl,error,0
+S17,https://openreview.net/pdf?id=ZEVeiVFbnm,2026-12-08,curl,error,0
+S18,https://arxiv.org/pdf/2604.19341,2026-12-08,curl+pdftotext -layout,200,46729
+S19,https://arxiv.org/pdf/2610.08927,2026-12-08,curl+pdftotext -layout,200,17017
+S20,https://arxiv.org/pdf/2601.16175,2026-12-08,curl+pdftotext -layout,200,45305
+S21,https://raw.githubusercontent.com/google-research/era/main/era_applications/README.md,2026-12-08,curl,200,886
+S22,https://raw.githubusercontent.com/google-research/era/main/README.md,2026-12-08,curl,200,540
+S17,https://openreview.net/pdf?id=ZEVeiVFbnm,2026-12-08,curl,error,0
+S23,https://arxiv.org/pdf/2507.02264,2026-12-08,curl+pdftotext -layout,200,9168
+S24,https://arxiv.org/pdf/2509.21671,2026-12-08,curl+pdftotext -layout,200,16000
+S25,https://arxiv.org/pdf/2602.13325,2026-12-08,curl+pdftotext -layout,200,5756
+S26,https://arxiv.org/pdf/2603.25713,2026-12-08,curl+pdftotext -layout,200,6559
+S27,https://arxiv.org/pdf/2604.11178,2026-12-08,curl+pdftotext -layout,200,9089
+S28,https://arxiv.org/pdf/2604.23903,2026-12-08,curl+pdftotext -layout,200,11965
+S29,https://arxiv.org/pdf/2611.10617,2026-12-08,curl+pdftotext -layout,200,12347
+S30,https://arxiv.org/pdf/2611.12184,2026-12-08,curl+pdftotext -layout,200,16885
+S31,https://www.biorxiv.org/content/10.64898/2026.10.07.757249v1.full.pdf,2026-12-08,curl,error,0
+S32,https://www.biorxiv.org/content/10.64898/2026.10.11.758231v1.full.pdf,2026-12-08,curl,error,0
+S33,https://www.biorxiv.org/content/10.64898/2026.10.14.759119v1.full.pdf,2026-12-08,curl,error,0
+S34,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full.pdf,2026-12-08,curl,error,0
+S17,https://openreview.net/pdf?id=ZEVeiVFbnm,2026-12-08,curl,error,0
+S31,https://www.biorxiv.org/content/10.64898/2026.10.07.757249v1.full.pdf,2026-12-08,curl,error,0
+S32,https://www.biorxiv.org/content/10.64898/2026.10.11.758231v1.full.pdf,2026-12-08,curl,error,0
+S33,https://www.biorxiv.org/content/10.64898/2026.10.14.759119v1.full.pdf,2026-12-08,curl,error,0
+S34,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full.pdf,2026-12-08,curl,error,0

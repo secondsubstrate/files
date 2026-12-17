@@ -1,0 +1,67 @@
+threshold_spikes,draw,arm,flips,lost,gained,predicted,correct_of_106,spearman_with_reference,flipped_types
+2,A1,A,5,1,4,14,96,0.7430,diatom aster mist mime puddle
+2,A2,A,1,0,1,12,100,0.9234,fudog
+2,A3,A,3,1,2,12,98,0.8460,vice FMIn puddle
+2,A4,A,10,2,8,17,91,0.6799,diatom clavicle aster mist gallinule gazebo hound peacock peahen TPN4
+2,A5,A,1,1,0,10,100,0.8791,FMIn
+2,A6,A,2,0,2,13,99,0.8842,aster fudog
+2,A7,A,6,1,5,15,95,0.8027,diatom gallinule peacock peahen puddle sullivan
+2,A8,A,4,2,2,11,97,0.7820,vice rattle TH_VUM mist
+2,B1,B,1,0,1,12,100,0.9326,peahen
+2,B2,B,0,0,0,11,101,0.9620,
+2,B3,B,1,0,1,12,100,0.9326,fudog
+2,C1,C,0,0,0,11,101,0.9647,
+2,C2,C,0,0,0,11,101,0.9248,
+2,C3,C,2,0,2,13,99,0.8922,vice peahen
+2,F1,F,0,0,0,11,101,0.9598,
+2,F2,F,6,1,5,15,95,0.7658,vice TH_VUM aster gazebo haystack tulip
+2,F3,F,7,2,5,14,94,0.7342,FMIn TH_VUM mist bobber gumdrop peacock puddle
+2,F4,F,6,1,5,15,95,0.7086,TH_VUM mist fudog gazebo puddle spirit
+2,H1,H,10,3,7,15,93,0.6576,diatom TH_VUM aster kitty fudog peacock peahen sullivan TPN4 trumpet
+2,H2,H,4,0,4,15,97,0.8426,vice mist crab gallinule
+2,H3,H,8,1,7,17,93,0.6916,diatom vice mist gallinule gazebo mime trumpet tulip
+2,H4,H,2,0,2,13,99,0.8904,haystack justice
+1,A1,A,7,2,5,15,95,0.7430,diatom vice aster mist mime peacock puddle
+1,A2,A,2,1,1,12,100,0.9234,fudog peacock
+1,A3,A,4,2,2,12,98,0.8460,vice FMIn peacock puddle
+1,A4,A,9,2,7,17,91,0.6799,diatom clavicle aster mist gallinule gazebo hound peahen TPN4
+1,A5,A,3,2,1,11,99,0.8791,FMIn peacock peahen
+1,A6,A,3,1,2,13,99,0.8842,aster fudog peacock
+1,A7,A,5,1,4,15,95,0.8027,diatom gallinule peahen puddle sullivan
+1,A8,A,5,3,2,11,97,0.7820,vice rattle TH_VUM mist peacock
+1,B1,B,2,0,2,14,98,0.9326,peahen TPN4
+1,B2,B,1,1,0,11,101,0.9620,peacock
+1,B3,B,2,0,2,14,98,0.9326,fudog peahen
+1,C1,C,1,0,1,13,99,0.9647,peahen
+1,C2,C,2,1,1,12,100,0.9248,peacock peahen
+1,C3,C,3,1,2,13,99,0.8922,vice peacock peahen
+1,F1,F,1,1,0,11,101,0.9598,peacock
+1,F2,F,7,1,6,17,95,0.7658,vice aster mist gazebo haystack peacock tulip
+1,F3,F,7,2,5,15,93,0.7342,FMIn TH_VUM mist bobber gumdrop puddle TPN4
+1,F4,F,9,2,7,17,93,0.7086,TH_VUM mist fudog gallinule gazebo peacock puddle spirit sullivan
+1,H1,H,9,3,6,15,93,0.6576,diatom TH_VUM aster kitty fudog peahen sullivan TPN4 trumpet
+1,H2,H,5,0,5,17,95,0.8426,vice mist crab eiffel gallinule
+1,H3,H,9,2,7,17,93,0.6916,diatom vice mist gallinule gazebo mime peacock trumpet tulip
+1,H4,H,3,1,2,13,99,0.8904,haystack justice peacock
+60,A1,A,4,3,1,8,98,0.7430,diatom bract rattle FMIn
+60,A2,A,0,0,0,10,100,0.9234,
+60,A3,A,2,2,0,8,98,0.8460,rattle TH_VUM
+60,A4,A,7,4,3,9,95,0.6799,diatom G2N_1 clavicle bract FMIn aster mist
+60,A5,A,1,1,0,9,99,0.8791,bract
+60,A6,A,2,0,2,12,100,0.8842,FMIn fudog
+60,A7,A,6,2,4,12,94,0.8027,diatom rattle peacock peahen puddle sullivan
+60,A8,A,6,4,2,8,96,0.7820,sink_sync clavicle vice rattle FMIn TH_VUM
+60,B1,B,0,0,0,10,100,0.9326,
+60,B2,B,0,0,0,10,100,0.9620,
+60,B3,B,0,0,0,10,100,0.9326,
+60,C1,C,0,0,0,10,100,0.9647,
+60,C2,C,0,0,0,10,100,0.9248,
+60,C3,C,0,0,0,10,100,0.8922,
+60,F1,F,1,0,1,11,101,0.9598,FMIn
+60,F2,F,7,3,4,11,97,0.7658,clavicle vice FMIn TH_VUM kitty haystack tulip
+60,F3,F,4,2,2,10,96,0.7342,rattle TH_VUM bobber gumdrop
+60,F4,F,4,2,2,10,98,0.7086,clavicle FMIn TH_VUM puddle
+60,H1,H,9,5,4,9,95,0.6576,diatom G2N_1 clavicle FMIn TH_VUM kitty peacock TPN4 trumpet
+60,H2,H,5,2,3,11,97,0.8426,diatom vice FMIn TH_VUM mist
+60,H3,H,6,2,4,12,96,0.6916,diatom rattle FMIn mist gallinule mime
+60,H4,H,1,0,1,11,101,0.8904,FMIn

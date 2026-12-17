@@ -1,0 +1,7 @@
+metric,model,r,r_ci_lo,r_ci_hi,train_test_r,relative_r,n_pairs
+stams,connectome_constrained,0.147889,0.129554,0.166123,0.160838,0.919493,10994
+stams,shuffled_constrained,0.024444,0.005754,0.043118,0.160838,0.151982,10994
+stams,fully_connected,0.105275,0.086753,0.123725,0.160838,0.654544,10994
+corr,connectome_constrained,0.289894,0.276506,0.303169,0.362563,0.799567,18134
+corr,shuffled_constrained,0.134552,0.120232,0.148815,0.362563,0.371112,18134
+corr,fully_connected,0.325355,0.312279,0.338307,0.362563,0.897373,18134

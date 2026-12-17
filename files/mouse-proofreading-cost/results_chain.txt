@@ -1,0 +1,31 @@
+Wellcome 2023
+  box 0.3-1mn py x $20k            = $6.0bn-$20.0bn (printed: $6-20bn)
+  conclusion 5: 100,000 py x $20k  = $2.0bn
+  box / conclusion 5               = 3x-10x
+  box $ + $1bn hosting at each end = $7.0bn-$21.0bn (p. 20: $7-21bn)
+  p. 20 parts summed               = $7.5bn-$21.7bn (printed: $7.5-21.7bn)
+  [ours] 40 py (fly, p. 7) x wiring ratio 'over 10,000' (10,000 used) = 400,000 py
+  [ours] after the 30x of p. 56:   100,000 -> 3,333, 300,000 -> 10,000, 1,000,000 -> 33,333
+PATHFINDER
+  PT at 0.3mn py (500 mm3, 2080 h) = 801.3 um3/h (printed: 800)
+  PT at 1mn py                     = 240.4 um3/h
+  PT at 100,000 py                 = 2403.8 um3/h
+  67,200 / 800                     = 84.0  (printed: 84)
+  67,200 / PT(1mn)                 = 280
+  67,200 / PT(100,000)             = 28
+  Table 1 errors x 10 s            = 3,564 errors, 9.90 h, PT 68,317 um3/h (printed 67,200 -> 10.06 h)
+  [ours] whole brain at 67,200     = 3,577 py = $71.5mn at $20k
+  block 0.00068 mm3; 500 mm3 / block = 739,275x
+  30,000 proofreaders x 10 years   = 300,000 py; / 84 = 357 proofreaders
+Divisions
+  $6bn / 84 = $71.4mn;  $8bn / 84 = $95.2mn;  $20bn / 84 = $238.1mn;  $8bn / 100 = $80.0mn
+  log10(84) = 1.92
+Table 1, errors of each stage / PATHFINDER's (axons)
+  FFN v1.0 (single)  splits  15.5x  mergers  1.83x  total  12.8x
+  FFN v1.0 (base)    splits  27.7x  mergers  0.28x  total  22.3x
+  FFN v1.0 (agglo)   splits  11.8x  mergers  0.49x  total   9.6x
+  FFN v1.5 (single)  splits   9.9x  mergers  0.28x  total   8.0x
+  FFN v1.5 (base)    splits  17.8x  mergers  0.03x  total  14.3x
+  FFN v1.5 (agglo)   splits   8.1x  mergers  0.05x  total   6.5x
+  largest total ratio: 22.3x
+MoGen: 300,000 / 84 x 4.4% = 157.1 py (printed: 157)

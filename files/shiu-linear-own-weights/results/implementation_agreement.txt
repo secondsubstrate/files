@@ -1,0 +1,20 @@
+PASS  106 types in the same order  
+PASS  label identical  max |diff| = 0
+PASS  model identical  max |diff| = 0
+PASS  A1 identical  max |diff| = 0
+PASS  A2 identical  max |diff| = 0
+PASS  P2 identical  max |diff| = 0
+PASS  L1 within tolerance  max |diff| = 0, tolerance 4.5e-07
+PASS  L2 within tolerance  max |diff| = 0, tolerance 1.62675e-08
+PASS  L2_gain_quarter within tolerance  max |diff| = 0, tolerance 1.49049e-09
+PASS  L2_gain_x4 within tolerance  max |diff| = 0, tolerance 2.61163e-07
+PASS  two_step_only within tolerance  max |diff| = 0, tolerance 0.000169408
+PASS  L3 within tolerance  max |diff| = 0, tolerance 1.09567e-07
+PASS  spectral radius of U within 1e-6 (relative)  relative diff = 0
+PASS  AP, AUROC, precision among top 11 within 1e-6  max |diff| = 1.11022e-16
+PASS  interval bounds of all seven comparisons within 0.01  max |diff| = 3.33067e-16
+PASS  verdict AP identical  model better
+PASS  verdict AUROC identical  not distinguishable on this sample
+PASS  overall verdict identical  ours 'not distinguishable on this sample', theirs 'not distinguishable on this sample'
+
+ALL PREREGISTERED TOLERANCES MET

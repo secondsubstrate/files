@@ -1,0 +1,115 @@
+{
+ "revision": 1389689900,
+ "candidates": 86,
+ "statements": 60,
+ "codes": {
+  "differs": 13,
+  "outdated": 3,
+  "supported": 29,
+  "uncheckable": 8,
+  "unsourced": 7
+ },
+ "differs_plus_outdated": 16,
+ "supported_with_detail_not_in_source": 2,
+ "differs": [
+  "W03",
+  "W09",
+  "W14",
+  "W24",
+  "W31",
+  "W35",
+  "W36",
+  "W39",
+  "W40",
+  "W44",
+  "W48",
+  "W54",
+  "W55"
+ ],
+ "outdated": [
+  "W22",
+  "W25",
+  "W38"
+ ],
+ "unsourced": [
+  "W02",
+  "W04",
+  "W10",
+  "W12",
+  "W13",
+  "W15",
+  "W28"
+ ],
+ "uncheckable": [
+  "W08",
+  "W23",
+  "W27",
+  "W41",
+  "W45",
+  "W46",
+  "W58",
+  "W60"
+ ],
+ "agreement_before_reconciliation": {
+  "source_check": {
+   "agree": 50,
+   "raw_agreement": 0.833,
+   "cohen_kappa": 0.7
+  },
+  "outdated": {
+   "agree": 51,
+   "raw_agreement": 0.85,
+   "cohen_kappa": 0.7
+  },
+  "final_code": {
+   "agree": 49,
+   "raw_agreement": 0.817,
+   "cohen_kappa": 0.707
+  }
+ },
+ "coder2_codes": {
+  "differs": 12,
+  "outdated": 4,
+  "supported": 30,
+  "uncheckable": 8,
+  "unsourced": 6
+ },
+ "coder1_codes": {
+  "differs": 3,
+  "outdated": 3,
+  "supported": 40,
+  "uncheckable": 8,
+  "unsourced": 6
+ },
+ "codes_before_review": {
+  "differs": 3,
+  "outdated": 3,
+  "supported": 39,
+  "uncheckable": 8,
+  "unsourced": 7
+ },
+ "codes_after_review_pass_1": {
+  "differs": 10,
+  "outdated": 3,
+  "supported": 32,
+  "uncheckable": 8,
+  "unsourced": 7
+ },
+ "changed_after_review": {
+  "1": [
+   "W09",
+   "W14",
+   "W24",
+   "W31",
+   "W40",
+   "W44",
+   "W48",
+   "W55"
+  ],
+  "2": [
+   "W03",
+   "W35",
+   "W39"
+  ]
+ }
+}

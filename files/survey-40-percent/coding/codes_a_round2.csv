@@ -1,0 +1,5 @@
+id,exact,share_not_median,human_not_animal,revival_not_emulation,principle_or_conditions_lost,mean_not_median,wrong_question,note
+C38,0,0,0,0,0,1,0,"Near-verbatim Q14 wording that keeps 'a brain' and 'theoretically decode', but the figure is called 'averaging 40%' rather than a median."
+C43,0,0,1,1,1,0,0,"The 40% is presented as the chance that preservation methods will 'eventually' enable 'uploading', in a context about preserving people, so it reads as a practical forecast of human upload rather than an in-principle emulation or decoding estimate."
+C47,0,0,0,1,1,0,1,"The 40% is attached to 'mind reading' and the 62% to 'mental uploading' without its with-recordings condition, with all in-theory and scenario conditions omitted in a one-line mention."
+C44,0,0,0,0,1,0,0,"Correctly a median for the decoding question and 'a brain', but it says the brain 'retains long-term memories' outright, dropping 'in theory', 'at least some' and the future-readout condition."

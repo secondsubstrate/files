@@ -1,0 +1,3 @@
+id,code,final,reason
+C04,share_not_median,0,"After the independent review: Psychology Today reports agreement with Q5, which is a share question, so a share is the right statistic; the error is the number (40 percent against the published 45.6%, 105 of 230 answers), kept under wrong_question."
+C04,exact,0,"Unchanged: the number is wrong."

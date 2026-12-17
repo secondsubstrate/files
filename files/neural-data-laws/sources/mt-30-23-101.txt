@@ -1,0 +1,50 @@
+
+(function(){
+window.gptS=!!window.gptS;try{(function(){(function(){var O=-1,O={oo:++O,IJ:"false"[O],o:++O,oS:"false"[O],Jo:++O,Sso:"[object Object]"[O],I_:(O[O]+"")[O],OS:++O,i_:"true"[O],so:++O,oO:++O,jJ:"[object Object]"[O],J:++O,iO:++O,JZO:++O,jZO:++O};try{O.Ls=(O.Ls=O+"")[O.oO]+(O.lZ=O.Ls[O.o])+(O.iJ=(O.JZ+"")[O.o])+(!O+"")[O.OS]+(O.LZ=O.Ls[O.J])+(O.JZ="true"[O.o])+(O.J_="true"[O.Jo])+O.Ls[O.oO]+O.LZ+O.lZ+O.JZ,O.iJ=O.JZ+"true"[O.OS]+O.LZ+O.J_+O.JZ+O.iJ,O.JZ=O.oo[O.Ls][O.Ls],O.JZ(O.JZ(O.iJ+'"\\'+O.o+O.oO+O.o+O.IJ+"\\"+O.so+O.oo+"("+O.LZ+"\\"+O.o+O.iO+
+O.o+"\\"+O.o+O.J+O.oo+O.i_+O.lZ+O.IJ+"\\"+O.so+O.oo+"\\"+O.o+O.J+O.iO+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+O.I_+O.lZ+"\\"+O.o+O.J+O.iO+"['\\"+O.o+O.J+O.oo+O.oS+"\\"+O.o+O.iO+O.o+"false"[O.Jo]+O.lZ+O.oS+O.I_+"']\\"+O.so+O.oo+"===\\"+O.so+O.oo+"'\\"+O.o+O.J+O.OS+O.LZ+"\\"+O.o+O.J+O.Jo+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+"\\"+O.o+O.so+O.iO+"')\\"+O.so+O.oo+"{\\"+O.o+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.J+O.J+O.oS+"\\"+O.o+O.J+O.Jo+"\\"+O.so+O.oo+O.i_+O.I_+"\\"+O.o+O.J+O.J+O.jJ+"\\"+O.o+O.iO+O.o+O.J_+"\\"+O.o+
+O.oO+O.Jo+"\\"+O.o+O.oO+O.OS+"\\"+O.o+O.J+O.oo+"\\"+O.so+O.oo+"=\\"+O.so+O.oo+"\\"+O.o+O.J+O.iO+"\\"+O.o+O.oO+O.o+"\\"+O.o+O.oO+O.J+O.I_+O.lZ+"\\"+O.o+O.J+O.iO+"['\\"+O.o+O.J+O.oo+O.oS+"\\"+O.o+O.iO+O.o+"false"[O.Jo]+O.lZ+O.oS+O.I_+"'].\\"+O.o+O.J+O.Jo+O.i_+"\\"+O.o+O.J+O.oo+"false"[O.Jo]+O.oS+O.jJ+O.i_+"(/.{"+O.o+","+O.so+"}/\\"+O.o+O.so+O.iO+",\\"+O.so+O.oo+O.IJ+O.J_+"\\"+O.o+O.oO+O.J+O.jJ+O.LZ+"\\"+O.o+O.oO+O.o+O.lZ+"\\"+O.o+O.oO+O.J+"\\"+O.so+O.oo+"(\\"+O.o+O.iO+O.oo+")\\"+O.so+O.oo+"{\\"+O.o+
+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.o+"\\"+O.o+O.o+"\\"+O.o+O.J+O.Jo+O.i_+O.LZ+O.J_+"\\"+O.o+O.J+O.Jo+"\\"+O.o+O.oO+O.J+"\\"+O.so+O.oo+"(\\"+O.o+O.iO+O.oo+"\\"+O.so+O.oo+"+\\"+O.so+O.oo+"\\"+O.o+O.iO+O.oo+").\\"+O.o+O.J+O.OS+O.J_+O.Sso+"\\"+O.o+O.J+O.OS+O.LZ+"\\"+O.o+O.J+O.Jo+"("+O.Jo+",\\"+O.so+O.oo+O.so+")\\"+O.o+O.Jo+"\\"+O.o+O.o+"\\"+O.o+O.o+"});\\"+O.o+O.Jo+"}\\"+O.o+O.Jo+'"')())()}catch(Z){O%=5}})();var zo=78;
+try{var Zo,_o,Io=z(984)?0:1;for(var lo=(z(306),0);lo
+lO&&(z(668)?702498:6E5)>O-oz)return sO(!1);var Z=sO(Oz&&!Zz&&oz+_z
+lO&&(z(63)?369384:6E5)>Z-oz?S=sO(!1):(S=sO(Oz&&!Zz&&oz+_z
+O}(function(O){O||setTimeout(function(){var O=setTimeout(function(){},250);for(var S=0;S
+>b>>0};
+})();
+  30-23-101. Short title -- legislative findings and declaration of purpose, MCA
+Toggle navigation
+MCA Contents
+Search
+Help
+Part Contents
+Next Section 
+MCA Contents
+TITLE 30
+CHAPTER 23
+Part 1
+30-23-101 Short title -- legislative findings and declaration of purpose
+Montana Code Annotated 2025
+      TITLE 30. TRADE AND COMMERCE
+      CHAPTER 23. GENETIC INFORMATION PRIVACY
+      Part 1. Genetic Information Privacy Act
+      Short Title -- Legislative Findings And Declaration Of Purpose
+30-23-101
+. Short title -- legislative findings and declaration of purpose.
+ (1) This part may be cited as the "Genetic Information Privacy Act".
+                (2)	The legislature finds and declares that:
+                (a)	(i) the people of Montana regard their privacy as a fundamental right and an essential element of individual freedom; and
+                (ii)	Article II, section 10, of the Montana constitution protects individuals' privacy, and fundamental privacy rights have long been, and continue to be, integral to protecting Montanans;
+                (b)	ongoing advances in technology have produced exponential growth in the volume and variety of personal data being generated, collected, stored, and analyzed, and these advances present both great promise and potential risks;
+                (c)	technology that collects data about the user's bodily and mental functions is transforming the volume and sensitivity of personal data collected from individuals and stored by companies;
+                (d)	neurotechnologies, including devices capable of recording, interpreting, and altering the response of an individual's central or peripheral nervous system to its internal or external environment, raise particularly pressing privacy concerns given their ability to monitor, decode, and manipulate brain activity;
+                (e)	data concerning the activity of the human brain and wider nervous systems, or "neurotechnology data", is extremely sensitive and can reveal intimate information about individuals, including information about health, mental states, emotions, and cognitive functioning;
+                (f)	each human brain is unique, meaning that neural data is specific to the individual from whom it is collected. Because neurotechnology data contains distinctive information about the structure and functioning of individual brains and nervous systems, it contains sensitive information that may link the data to an identified or identifiable individual.
+                (g)	the collection of neurotechnology data involves the involuntary disclosure of information. Even if individuals consent to the collection and processing of their data for narrow use, they are unlikely to be fully aware of the content or quality of information they are sharing.
+                (h)	neurotechnology users cannot decide what specific neurotechnology information they would like to disclose, and they are unlikely to understand the extent to which their neurotechnology data can be decoded, currently or in the future. Neurotechnologies can collect and process information about an individual that the individual did not even know existed.
+                (i)	neurotechnologies that are deployed in medical settings or otherwise utilize the surgical implantation of invasive devices are typically regulated as medical tools that produce health information. Both invasive and noninvasive wearable neurotechnologies used in medical settings are also regulated by health data privacy laws. However, when noninvasive neurotechnologies are used outside of medical settings, they are generally considered consumer products and operate without regulation or data protection standards.
+History:
+ En. Sec. 1, Ch. 768, L. 2023; amd. Sec. 1, Ch. 345, L. 2025.
+Disclaimer:
+ The Internet version of the
+                    Montana Code Annotated is provided as a research tool to users of the Code. In case of
+                    inconsistencies resulting from omissions or other errors, the printed version will prevail.
+

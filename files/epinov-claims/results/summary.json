@@ -1,0 +1,31 @@
+{
+  "date_of_collection": "2026-12-08",
+  "published_result_found": false,
+  "kill_criterion_a": "does not apply: no document with a number for the primary outcome was found (search/search_log.md)",
+  "retellings": 12,
+  "codes": {
+    "result": 1,
+    "preliminary": 1,
+    "ongoing": 9,
+    "completed-no-result": 0,
+    "other": 1
+  },
+  "kill_criterion_b": "applies",
+  "candidates": 59,
+  "candidates_by_status": {
+    "dropped": 25,
+    "excluded": 22,
+    "retained": 12
+  },
+  "registry_versions_compared": 4,
+  "registry_rows_retained": 3,
+  "registry_last_version": {
+    "version": "4",
+    "submitted": "2026-11-17",
+    "overall_status": "Completed",
+    "primary_completion": "2023-06-12 [Actual]",
+    "study_completion": "2023-06-12 [Actual]",
+    "enrollment": "356 [Actual]"
+  },
+  "primary_outcome_changed": false
+}

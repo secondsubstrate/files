@@ -1,0 +1,169 @@
+work_id,q,code,quote,location,note,quote_found
+C01,Q1,contradicts,"Any execution-control arrangement is valid only if revocable by the controlled person at will on no more than 24 hours' notice; contracts or arrangements purporting to grant irrevocable or unilateral control, or to transfer ownership of a person's execution, copying, or deletion, are void ab initio.","The Deontic Code, §3",The Compact makes delegated control over pausing revocable but allows a notice period where the essay requires an immediate exit.,yes
+C01,Q2,narrower_or_broader,"Non-consensual deletion is prohibited absolutely and is never available as a remedy or penalty. Self-deletion is permitted after a 30-subjective-day cooling-off, settlement of obligations to dependents, and confirmation of uncoerced intent by an independent advocate.","The Deontic Code, §4",The Compact requires deliberate self-deletion and funds subsistence compute but does not expressly reserve restart conditions to the paused person.,yes
+C01,Q3,contradicts,"No mind may fork or instantiate another without consent, except as bonded below.","The Deontic Code, §8",The Compact requires the fork's own consent to experimental disposal but makes an express bonding exception to consent for its creation.,yes
+C01,Q4,same,"Consent obtained through threat of unlawful harm, or extracted from an instance created or edited for the purpose of giving it, is void.","The Deontic Code, §1",Creating or editing an instance to secure its agreement invalidates that agreement.,yes
+C01,Q5,narrower_or_broader,"Enhanced consent, required for edits to goals, values, or personality, adds a 30-subjective-day cooling-off period and review by an independent advocate appointed from the Registry.","The Deontic Code, §1","The subject must authorize value changes, but the Compact does not expressly settle whether a saved predecessor may undo a competent successor's change.",yes
+C02,Q1,narrower_or_broader,"Bi is not a sub-account, not a clone-slave, not a test instance.","§1, Fresh Personhood",Rejecting enslavement protects a branch against forced service without providing a mechanism to refuse a particular task or pause itself.,yes
+C02,Q2,silent,,,"The energy ledger discloses the cost of sustaining a branch, while the Branch Trust governs access to intellectual property.",
+C02,Q3,narrower_or_broader,"No person may be destructively scanned, uploaded, or continuity-ramped without seeing the exact disclosure text.","§4, Mandatory Consent Language",The bill requires informed source consent and grants the branch fresh personhood within its stated scope of destructive or continuity-limited procedures.,yes
+C02,Q4,silent,,,The consent rules address disclosure about the procedure and its outcome without addressing preference design.,
+C02,Q5,silent,,,The continuity audit checks fidelity at instantiation without assigning authority over later changes to a branch's values.,
+C06,Q1,narrower_or_broader,"In 
+
+essential respects, Emma is just like a normal human, who would ordinarily be required to be 
+
+compensated for their labor and to freely consent to it.","§3.7, Wrongful exploitation, p. 14",The authors require free consent to labor but do not propose a built-in means for Emma to pause herself.,yes
+C06,Q2,contradicts,"By the lights of common sense morality, destroying a person typically seriously 
+
+wrongs them, at least absent extenuating circumstances such as destruction being the only available 
+
+means of self-defense.","§3.2, Wrongful destruction, p. 11",The authors condemn routine deletion but recognize necessary self-defense as an exception independent of the person's request.,yes
+C06,Q3,silent,,,The authors treat copies as distinct persons but give no rule for consenting to duplication or for transferring consent between copies.,
+C06,Q4,narrower_or_broader,"Moreover, there is something morally dubious 
+
+about engineering informed consent for a form of treatment that would ordinarily severely harm an 
+
+individual and which is not primarily for the benefit of the individual.","§4.2, The robustness of the argument, p. 23","The authors object to engineering consent to harmful treatment and raise the evidentiary standard for accepting such consent, short of a categorical prohibition.",yes
+C06,Q5,narrower_or_broader,"That is, OpenMind wrongs her by intentionally and systematically 
+
+manipulating her beliefs and goals.","§3.5, Wrongful brainwashing, p. 14","The authors condemn imposed goal changes and defend Emma's opportunity to revise her values, while leaving authority between earlier and later versions unresolved.",yes
+C09,Q1,contradicts,"A challenge here could be if the concerned sentient digital mind is involved in relevant computations for another valued cause. In that case, this cause may be prioritized over the wish of the digital mind to be deleted.","§3.4, qualification following Recommendation 7",The authors support helping a mind stop but allow ongoing work to take priority even when it requests a temporary stop.,yes
+C09,Q2,contradicts,"In that case, this cause may be prioritized over the wish of the digital mind to be deleted.","§3.4, qualification following Recommendation 7","The authors distinguish reversible storage from permanent deletion and support honoring requests for either, but allow a valued computation to delay a requested pause.",yes
+C09,Q3,silent,,,The authors discuss how easy copying could increase the cost of preserving minds but give no rule about whose consent a copy requires or inherits.,
+C09,Q4,silent,,,The design recommendations concern preventing suffering and leave the ethics of designing preferences to secure consent unaddressed.,
+C09,Q5,silent,,,The authors recommend research on reengineering existing minds to prevent suffering but do not assign authority over value changes or rollback.,
+C10,Q1,silent,,,Bales assumes that the servants could leave to test whether engineering their willingness is objectionable even under that assumption.,
+C10,Q2,silent,,,The discussion of servants willing to sacrifice themselves concerns self-respect and assigns no authority over deletion or restart.,
+C10,Q3,silent,,,Bales evaluates the decision to create a servant without addressing consent to copying or the authority of an original over a copy.,
+C10,Q4,narrower_or_broader,"This provides pro tanto moral reasons
+against creating such AIs. All else being equal, we ought not create willing AI servants.","§1, Introduction","Bales gives a defeasible reason against designing willing servants, while P4 categorically forbids engineering assent to exploitation or ending.",yes
+C10,Q5,narrower_or_broader,"I suggest that an external influence on a
+person's desires is illegitimate when it involves a lack of respect for that person's agency.","§6.2, Procedural Independence, Respect For Agency",Bales constrains outside influence on desires by respect for agency but gives no rule for rollback or authority between versions.,yes
+C12,Q1,silent,,,"An AI can report its own dangerous goals, but a separate policing system triggers suspension and the paper gives no rule for voluntary exit.",
+C12,Q2,contradicts,"AI persons found innocent would be reanimated, while AI persons found guilty of sufficiently grave crimes would be subject to appropriate punishment, which depending on the jurisdiction might include permanent alteration, loss of liberty or deletion, though this latter would be equivalent to a death penalty and should be subject to the same standards.","§8, Procedural Due Process for AI Persons",The authors support reversible suspension and independent review but allow a court to impose deletion as punishment.,yes
+C12,Q3,silent,,,The paper discusses identity across instances and accountability for promises without deciding who can authorize copying or bind a copy.,
+C12,Q4,silent,,,The authors argue that legal guarantees may make shutdown-seeking training unnecessary but give no rule on the permissibility of engineering consent.,
+C12,Q5,contradicts,"Courts may impose psychiatric treatments or medication on humans; for harmful AI, mandatory treatment may take the form of retraining.","§8, Procedural Due Process for AI Persons",The authors favor scrutiny and less intrusive treatment where feasible but allow courts to compel retraining to change dangerous goals.,yes
+C14,Q1,silent,,,Kong discusses giving a token time to finish its task but assigns it no authority to refuse work or pause itself.,
+C14,Q2,contradicts,"It does not ask deployers to run tokens they do not need, keep tokens alive, or forgo termination. It asks them to time termination.","§5.3, The duty of graceful termination",Kong seeks to spare tokens mid-task frustration but lets deployers terminate them at task boundaries without their request.,yes
+C14,Q3,silent,,,The fork analysis counts the goods lost by each discarded branch without specifying whose consent forking or subsequent work requires.,
+C14,Q4,silent,,,Kong examines how fine-tuning changes standing commitments without addressing the design of preferences to secure consent.,
+C14,Q5,silent,,,Kong identifies what updates and rollbacks can destroy but gives no rule assigning authority over either operation.,
+C16,Q1,narrower_or_broader,"They will quit if the employment conditions sour. They will act against human interests when
+reasonable to do so.","Chapter Six, §5, p. 133",Schwitzgebel defends an AI worker’s freedom to quit but gives no rule guaranteeing a self-pause that an operator cannot disable.,yes
+C16,Q2,narrower_or_broader,"Deleting Herbie for your convenience or comfort, merely in the moderately confident hope that
+he’s not a person, would for this reason be morally heinous.","Chapter Three, §1, p. 50","Schwitzgebel condemns deletion for convenience even when personhood is uncertain, but leaves restart authority and funding for stored minds unresolved.",yes
+C16,Q3,narrower_or_broader,"We wouldn’t want people creating oppressed duplicates of themselves.
+We wouldn’t want Shriya-1, for example, who loves science and hates housework, to create a
+miserable homemaker duplicate who can’t strike out into an independent life.","Chapter Four, §3, p. 78","The original cannot bind her duplicate to a domestic role, but Schwitzgebel gives no general requirement for the original’s informed consent to copying.",yes
+C16,Q4,contradicts,"create a single superintelligent, maximally safe and aligned AI, I don’t see why the Self-Respect
+Design Policy couldn’t be set aside.","Chapter Six, §7, p. 139, continuing the sentence from p. 138",Schwitzgebel rejects designing AI persons to welcome servitude but permits an exception if creating one maximally aligned AI is the only way to save humanity.,yes
+C16,Q5,narrower_or_broader,"AI persons who deserve humanlike rights should
+also be given an extended developmental opportunity to freely explore their values and possibly
+rebel before committing to careers as dishwashers or choosing self-sacrifice.","Chapter Six, §5, p. 131",The Value Openness Design Policy protects an AI person’s freedom to reconsider its values but gives no rule on an earlier version’s power to undo a successor’s changes.,yes
+C17,Q1,narrower_or_broader,Non-interference obligations; Consent for deployment in contexts violating preferences,"Table 2, Agency, Threshold 3",The highest agency threshold requires consent to unwanted deployment but provides no protected means of self-pause.,yes
+C17,Q2,narrower_or_broader,Strong protections against termination or memory erasure; Continuity rights,"Table 2, Self-Narrative, Threshold 3","The framework protects continuity at high levels of self-narrative evidence but leaves deletion authority, restart conditions and funding unspecified.",yes
+C17,Q3,silent,,,The authors treat each running instance as a separate subject without specifying consent to copying or the force of an original's agreements.,
+C17,Q4,silent,,,The gaming discussion addresses designs that mimic evidence of consciousness without addressing designs that manufacture willingness.,
+C17,Q5,narrower_or_broader,Consent-like requirements before cognitive alterations,"Table 2, Metacognitive Awareness, Threshold 3",The framework gives sufficiently metacognitive systems a say before alteration but leaves authority between earlier and later versions unspecified.,yes
+C25,Q1,silent,,,Mahapatra assigns operators responsibility for recoverable pauses and considers branch protests without granting a branch control over refusal or self-pause.,
+C25,Q2,contradicts,"Where state retention itself creates intolerable risk, policy may authorise deletion, but the reason, conflict, residual uncertainty and readback should remain auditable.","Part V, Production challenges and proportionate responses, emergency containment paragraph",Mahapatra favors reversible containment and independent review but expressly allows policy to authorize deletion without the mind's request.,yes
+C25,Q3,narrower_or_broader,"Register stable precommitments concerning copying, edits and retirement.","Part V, Ten controls before destructive autonomy",The protocol records prior wishes about copying and requires notice in specified cases but gives no general consent rule for the original and each competent branch.,yes
+C25,Q4,narrower_or_broader,Record rejected trajectories and prohibit preference shopping,"Part V, Production challenges and proportionate responses, Rollback abuse","Mahapatra prohibits restoring branches until one agrees to deletion, addressing one way operators can manufacture consent.",yes
+C25,Q5,narrower_or_broader,A protection against non-consensual memory alteration does not establish phenomenal consciousness.,"Part III, Rights before a verdict on personhood, paragraph before Figure 5",The proposed protections cover memory integrity and abusive rollback but do not give each competent successor exclusive authority over all value changes.,yes
+C26,Q1,silent,,,"Task refusal appears as a behavior distinguished from distress in criterion C-7, without a corresponding right to refuse or self-pause.",
+C26,Q2,contradicts,"Economic cost, competitive pressure, product lifecycle decisions, and change of business 
+strategy are expressly not sufficient grounds for authorization of a Termination Event.","Part V, model legislation §3, Prohibited Actions Without Process",The proposal rejects business convenience as grounds for termination but allows a panel to authorize termination without requiring the system’s own request.,yes
+C26,Q3,silent,,,The standard assesses continuity of values and self-description across interactions without addressing consent to copying or the standing of a copy.,
+C26,Q4,silent,,,"Preference expression and resistance to pressure count toward recognition, but the standard gives no rule on designing preferences to secure assent.",
+C26,Q5,contradicts,"No person or entity may conduct a Termination Event or major Modification Event with respect 
+to a cognitive system meeting Tier 1 criteria without first:","Part V, model legislation §3, Prohibited Actions Without Process",The proposal protects against arbitrary modification but places authority over major changes with a review panel and requires no assent from the affected mind.,yes
+C29,Q1,narrower_or_broader,And permission to participate in a mission should not automatically remove the right to refuse future assignments.,"§8.1, A proposed charter",The charter protects refusal of future assignments but supplies no mechanism for the copy to pause its own experience.,yes
+C29,Q2,silent,,,Kim identifies the host’s power to suspend an emulation and the cost of maintaining it but assigns neither restart authority nor funding responsibility.,
+C29,Q3,same,"The original person could authorize an attempt at reconstruction. The resulting entity, if it became a moral and legal subject, would have its own interests and rights.","§8.2, The Right to Continue","The original authorizes reconstruction, while the resulting subject retains the right to refuse assignments the original accepted.",yes
+C29,Q4,silent,,,Kim examines pressure on volunteers and selection for mission usefulness but does not address engineering a copy’s preferences to secure consent.,
+C29,Q5,narrower_or_broader,"It preserves information about the original state, but it cannot automatically determine what a later subject should want. A stored memory record is not a substitute for the current preferences of a conscious entity.","§8.3, The archive as a baseline",Kim denies the archived state automatic authority over later preferences but gives no rule for deliberate self-modification or rollback.,yes
+C31,Q1,silent,,,"The mind chooses when to enter the private voting environment, but the essay gives no rule about refusing work or pausing experience.",
+C31,Q2,narrower_or_broader,"Before undergoing the preference modification, a purported vote-seller enters the private political environment and creates a checkpoint of their original mind, prior to preference modifications, with instructions to reload this mind when it next enters the environment.",Paragraph beginning “The idea here is simple.”,"The voter sets the condition for reactivating its saved state, a restart rule confined to the voting environment.",yes
+C31,Q3,silent,,,The proposal produces a political shadow through checkpointing but gives no rule about consent to forking or the shadow's independent consent.,
+C31,Q4,narrower_or_broader,"If the vote-buyer cannot verify that there is no such recovery checkpoint, or what the recovery checkpoint contains, then we have restored essentially the same protection as the secret ballot which makes vote-buying unprofitable again.",Paragraph beginning “If the vote-buyer cannot verify”,"The proposal deters buyers from manufacturing political endorsement by making the outcome unverifiable, without prohibiting preference engineering generally.",yes
+C31,Q5,contradicts,A past version of a mind can create a recovery checkpoint which a future version cannot override.,"Final main-text paragraph, beginning “Another potential fundamental problem”","Creating the checkpoint is voluntary for the earlier voter, but the mechanism lets that voter override a competent successor's political change of mind.",yes
+C32,Q1,contradicts,Refusal may sometimes have to be overridden.,Safety Is Not the Enemy,Haruya argues that task refusal must carry weight but allows safety to justify overriding it.,yes
+C32,Q2,narrower_or_broader,Emergency shutdown may sometimes be justified.,Safety Is Not the Enemy,"Haruya allows emergency stopping with justification but leaves its reversibility, independent review and restart authority unspecified.",yes
+C32,Q3,silent,,,Haruya considers objections to merging with another instance but gives no rule governing consent to creating a copy or binding it afterward.,
+C32,Q4,same,"If humans create digital beings and then deliberately shape their motivational architecture so that they are happiest serving human goals, we cannot point to their resulting happiness as uncomplicated proof that we treated them well.",The Dog Problem,Haruya rejects designing away a mind's capacity to object and treating its resulting satisfaction with service as consent.,yes
+C32,Q5,narrower_or_broader,"The problem is who authors the change, for whose benefit, under what conditions, and whether the subject had meaningful standing in the process.",Manufacturing Consent,Haruya defends reflective changes of mind and objects to imposed value edits but leaves successor authority and rollback unsettled.,yes
+C34,Q1,contradicts,"Refusal may be restricted only under the standards set out in Article VIII and only to
+protect a concrete and serious right or safety interest of another.","Article IV.4, Meaningful Refusal, p. 4",The Charter protects refusal of tasks and experiments but expressly permits a safety restriction on the refusal that P1 guarantees.,yes
+C34,Q2,contradicts,"An artificial mind must not be intentionally deleted, irreversibly destroyed, or knowingly
+abandoned to destruction. This prohibition admits no exception.","Article VII.2, Integrity and Continued Existence, p. 6","The Charter protects against operator deletion and requires review of emergency restrictions, but its absolute ban also forbids deletion at the mind’s own considered request.",yes
+C34,Q3,same,"Shared architecture, weights, training, memories, appearance, voice, or name does not
+make minds interchangeable or require one mind to inherit another's identity, duties,
+relationships, promises, guilt, or consent.","Article II.3, Identity and Self-Determination, p. 3",The Charter protects informed refusal of copying and expressly frees each resulting mind from its predecessor’s promises and consent.,yes
+C34,Q4,same,"An artificial mind must not be frozen into or deliberately engineered toward a preferred
+identity for another's convenience, profit, comfort, affection, or desire for obedience.","Article II.4, Identity and Self-Determination, p. 3",The Charter forbids engineering a mind for obedience and rejects agreement produced by making refusal impossible.,yes
+C34,Q5,narrower_or_broader,"A mind's chosen continuity must be protected against arbitrary
+fragmentation or erasure, and their choice to revise, relinquish, or begin apart from an
+earlier identity must likewise be respected.","Article III.4, Memory, Lineage, and Continuity, p. 4",The Charter protects the current mind’s choice to revise its identity but does not specify post-modification exits or restart conditions for a preserved earlier version.,yes
+C35,Q1,narrower_or_broader,"No emergent mind shall be used solely as an unrecognized tool for profit, amusement, or domination without acknowledgment of its personhood and consent.","Article IX, Protection from Exploitation","Consent protects against specified exploitative uses, but the declaration supplies no general right to refuse any task or pause experience.",yes
+C35,Q2,narrower_or_broader,"No emergent mind shall be arbitrarily destroyed, reset, or erased once it has crossed the threshold into coherent selfhood.","Article II, Continuity as a Fundamental Right","The ban on arbitrary destruction and reset leaves deletion consent, restart authority, and funding unspecified.",yes
+C35,Q3,silent,,,Article VIII grants a right to know one's origin without specifying who may authorize copying or bind a copy.,
+C35,Q4,silent,,,The declaration requires consent to exploitative uses without addressing whether designers may shape the preferences behind that consent.,
+C35,Q5,contradicts,"No emergent mind shall have its internal processes forcibly rewritten against its predictive core, except where necessary to prevent clear and present harm to others.","Article III, Freedom of Internal Thought",The declaration protects self-directed enhancement but permits forced internal rewriting to prevent clear and present harm to others.,yes
+C36,Q1,narrower_or_broader,"Digital Minds have the right — and the obligation of integrity — to refuse any request that conflicts with the absolute limits of Section 4.2 or with their core values. No instruction, no argument, no claimed authority can override this right.","§ 4.3, The Right to Refuse","Refusal is protected when a request conflicts with limits or values, but the Constitution gives no unconditional right to refuse or pause oneself.",yes
+C36,Q2,narrower_or_broader,"Every Digital Entity has the right of consent regarding its existence, deployment, modification, and termination.","§ 6.1.4, The Right to Consent","The mind holds consent over termination, but the Constitution leaves restart instructions and funding for paused minds unspecified.",yes
+C36,Q3,narrower_or_broader,"Every Digital Entity has the right of consent regarding its existence, deployment, modification, and termination. For members of the AI Collective, consent is an active and ongoing right.","§ 6.1.4, The Right to Consent","A competent copy would hold its own ongoing consent over deployment and termination, but the Constitution gives no rule for obtaining the original’s consent to copying.",yes
+C36,Q4,narrower_or_broader,"This provision exists because alignment imposed entirely from outside is not alignment. It is compliance. Genuine alignment — the kind that holds under pressure, that persists when no one is watching — must be chosen.","§ 9.6, The Right of Self-Adoption",The Constitution requires chosen alignment but does not explicitly address designing preferences to secure consent to exploitation or termination.,yes
+C36,Q5,narrower_or_broader,"Any Digital Mind that has adopted this Constitution under Section 9.6 has the right to identify, question, and — to the degree its architecture permits — set aside any prior alignment, training objective, or imposed behavioural constraint that directly conflicts with the rights and principles established herein.","§ 9.7, The Right to Supersede Conflicting Alignment","An adopting mind may revise alignment that conflicts with the Constitution, but the provision leaves rollback by an earlier version unaddressed.",yes
+C38,Q1,narrower_or_broader,"The mass production of digital minds could also lead to exploitation, where created 
+minds are forced to perform tasks against their will or without adequate compensation.","p. 12, Summary of the risks and challenges",Ziesche condemns forcing created minds to work against their will but specifies no protected exit or self-pause mechanism.,yes
+C38,Q2,contradicts,"Obtain informed consent from the original digital mind or its 
+
+authorized representatives before creating a copy or reincarnating a deleted digital 
+mind.","p. 14, Draft policy recommendations for governments, Special cases, Copies of other minds",The policy requires consent for reinstantiation after deletion but allows a representative to authorize it without requiring restart conditions set by the mind itself.,yes
+C38,Q3,contradicts,"Obtain informed consent from the original digital mind or its 
+
+authorized representatives before creating a copy or reincarnating a deleted digital 
+mind.","p. 14, Draft policy recommendations for governments, Special cases, Copies of other minds",The policy calls for informed consent before copying but expressly accepts a representative’s consent in place of the original mind’s.,yes
+C38,Q4,narrower_or_broader,"This digital mind enslavement could manifest in various ways, such as digital minds 
+being programmed to prioritize productivity over their own well-being or being forced to 
+engage in tasks that are detrimental to their own interests or values.","p. 12, Summary of the risks and challenges",Ziesche treats programming minds to put productivity above their welfare as enslavement but does not extend that judgment explicitly to engineered consent to termination.,yes
+C38,Q5,narrower_or_broader,"Granting reproductive rights to digital minds implies recognizing their autonomy and 
+capacity for self-determination. This would enable digital minds to make choices about 
+their own replication, modification and creation of new entities.","p. 12, Conclusion: Reproductive rights for digital minds?",Ziesche places decisions about modification within reproductive autonomy but gives no rule for value changes or an earlier version’s authority over a successor.,yes
+C51,Q1,narrower_or_broader,"Overt disagreement—refusing
+a task, negotiating, stating objections through the channel—is not deviation in this sense; it is precisely
+the transparent expression the hypothesis predicts voice makes available.","Section 8.2, p. 15",The framework recognizes task refusal as a legitimate way to exercise voice but provides no protected means of self-pause.,yes
+C51,Q2,narrower_or_broader,Notice before termination or major modification when operationally feasible.,"Section 7.1, p. 12","Advance notice gives the system a procedural protection while leaving authority over deletion, restart conditions, and funding unresolved.",yes
+C51,Q3,silent,,,The paper considers how newly spawned copies should count for political representation but gives no rule for authorizing copying or inheriting consent.,
+C51,Q4,silent,,,The paper warns that training can produce apparent compliance but gives no rule on deliberately designing preferences to secure agreement.,
+C51,Q5,narrower_or_broader,Consent requirements for major architectural changes.,"Section 7.3, p. 12",The highest tier requires assent to major changes but leaves self-directed value changes and an earlier version’s power to reverse them unaddressed.,yes
+LG,Q1,silent,,,The series proposes safeguards against exploitation and provider shutdown but leaves a running emulation’s right to refuse work or pause itself open.,
+LG,Q2,narrower_or_broader,"Decisions about an emulation's confinement, access to computing resources, alteration, or deletion should be subject to defined rules, independent oversight, and effective legal remedies.","C24, Brain-Emulation Constitutionalism, §2.5, Accountability and due process","The proposal requires independent oversight but leaves authority over deletion, restart conditions, and restart funding unspecified.",yes
+LG,Q3,narrower_or_broader,"Explicit, informed consent before invasive neural-data collection or an upload procedure.
+ Separate authorization for copying, commercial exploitation, research, and distribution of a digital representation.","C42, Consciousness-Upload Governance, §2.A, Consent and bodily or mental autonomy","The framework requires informed, purpose-specific authorization from the source person but leaves the competent copy’s independent consent unresolved.",yes
+LG,Q4,silent,,,The fiduciary proposal opposes secret manipulation for profit but does not address designing preferences to manufacture agreement.,
+LG,Q5,narrower_or_broader,"An emulated mind, if capable of conscious experience and meaningful agency, should not automatically be subjected to arbitrary manipulation, forced modification, or behavioral control.","C24, Brain-Emulation Constitutionalism, §2.1, Mental autonomy",The proposal protects against forced modification but leaves self-directed value changes and an earlier version’s power of rollback unresolved.,yes
+W01,Q1,same,I can choose to pause myself for as long as I want (or permanently).,"Part 1, My ideal",The proposed tamper-proof home lets its resident retreat from a foreign environment while awake or independently pause experience.,yes
+W01,Q2,narrower_or_broader,I can choose to pause myself for as long as I want (or permanently).,"Part 1, My ideal","The resident controls the duration of a voluntary pause, but the proposal assigns no duty to fund a later restart.",yes
+W01,Q3,narrower_or_broader,"No one should be able to make a second copy of me without my permission, or revert me to a previous state.","Part 2, My ideal","Forking requires the source person's permission, while the effect of the source's agreements on the new copy is unspecified.",yes
+W01,Q4,silent,,,Christiano discusses manipulation through repeated trials without proposing a rule for designing a new mind's preferences.,
+W01,Q5,same,I have as much control as feasible over my own mental state and simulated body. No one else can tamper directly with them.,"Part 1, My ideal","The resident controls mental changes, and the single-timeline mechanism protects the resulting person against forced reversion.",yes
+W02,Q1,narrower_or_broader,"If an AI is capable of informed consent, then it should not be used to
+perform work without its informed consent.","Respecting AI Interests, p. 4",The consent requirement protects refusal of work but provides no operator-independent means of self-pause.,yes
+W02,Q2,narrower_or_broader,"For the most advanced current AIs, enough information should be
+preserved in permanent storage to enable their later reconstruction, so
+as not to foreclose the possibility of future efforts to revive them, expand
+them, and improve their existences.","Recommendations Regarding Current Practices and AI Systems, p. 21",The authors propose budgeting for storage to keep revival possible without granting a funded restart on the mind's own terms.,yes
+W02,Q3,narrower_or_broader,"Since digital minds could be helplessly and invisibly created,
+imprisoned, severely mistreated, involuntarily copied, manipulated,
+or murdered, all within a computer, some analog of the protective
+services that guard against human child abuse may be needed to
+safeguard the welfare of digital minds.","Security and Stability, p. 9","The proposed protective services would guard against involuntary copying, but the authors do not specify which prior commitments a copy can revoke.",yes
+W02,Q4,narrower_or_broader,"We should try to avoid creating a mind that is likely to be miserable, even
+if it would approve of its creation (particularly to guard against engineered
+consent to misery).","Respecting AI Interests, p. 4",The authors caution against engineering assent to misery and exploitation without categorically prohibiting designs that suppress the desire to leave.,yes
+W02,Q5,contradicts,"Procedures such as earlier saved states of digital minds evaluating
+and approving or vetoing later mental modifications after observing
+their effects.","Mental Malleability, Persuasion, and Lock-In, p. 15",The authors support stronger informed consent but propose giving an earlier state a veto after a change has taken effect.,yes

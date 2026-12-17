@@ -1,0 +1,19 @@
+URL: https://male-cns.janelia.org/release/
+Retrieved: 2026-12-07 (downloaded with curl; text by pandoc; found by the second model)
+---
+[] Release notes
+
+v1.0 (June 8, 2026)
+
+- Minor proofreading changes
+- Refinement of neuron annotations
+
+v0.9 (October 5, 2025)
+
+- Initial release of male CNS connectome
+
+------------------------------------------------------------------------
+
+This project is a collaboration between FlyEM (HHMI Janelia), the University of Cambridge (Dept. of Zoology), the MRC Laboratory of Molecular Biology, and Google Research.
+
+[FlyEM Logo] [FlyEM Logo] [Cambridge Logo] [Cambridge Logo] [MRC LMB Logo] [Google Research Logo]

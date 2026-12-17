@@ -1,0 +1,6 @@
+URL: https://www.janelia.org/project-team/flyem/manc-connectome
+Retrieved: 2026-12-07 (passage as shown in the Keenable search index of this page)
+---
+MANC (Janelia FlyEM project page)
+
+The MANC is a milestone in connectomics. It captures more synaptic connectivity than any other public connectome at the time of its release in June 2023. It is the first complete nerve cord connectome and the first connectome of a bilaterally complete region of the central nervous system of an adult animal.

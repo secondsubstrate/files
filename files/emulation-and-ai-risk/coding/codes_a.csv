@@ -1,0 +1,88 @@
+premise_id,type,checkable,checkable_part
+C01-1,forecast,no,
+C01-2,argument,no,
+C01-3,forecast,no,
+C01-4,established,yes,that safety research which engaged publicly with AGI precursors accelerated AI capabilities (the linked source)
+C01-5,established,yes,"what the two papers trained their model parameters on, and that SOBE cites them"
+C01-6,established,yes,that SOBE 2025 says this
+C01-7,established,yes,Flourish funding and the quoted aim; Astera Neuro plan and funding
+C01-8,open,no,
+C02-1,established,yes,what the cited expert estimate says about dates and scope
+C02-2,established,yes,the mouse-brain imaging figure and instrument costs in SOBE 2025
+C02-3,established,yes,proofreading time in the H01 dataset
+C02-4,established,yes,funding figure and headcount in SOBE 2025
+C02-5,forecast,no,
+C02-6,established,yes,what Gershman 2024 argues
+C02-7,argument,no,
+C02-8,established,yes,"the 2024 simulation: neurons, GPUs, speed"
+C03-1,argument,no,
+C03-2,established,yes,what Bostrom 2014 argues
+C03-3,argument,no,
+C03-4,forecast,no,
+C03-5,argument,no,
+C04-1,forecast,no,
+C04-2,argument,no,
+C04-3,established,yes,what Yudkowsky argued
+C04-4,established,yes,what Bostrom argues
+C05-1,open,no,
+C05-2,argument,no,
+C06-1,argument,no,
+C06-2,argument,no,
+C06-3,established,yes,what the cited workshop identified
+C08-1,argument,no,
+C08-2,argument,no,
+C08-3,argument,no,
+C08-4,established,yes,the mouse and human cubic-millimetre datasets
+C08-5,forecast,no,
+C08-6,established,yes,how the 2011 report treated emulation before AGI
+C08-7,established,no,
+C09-1,established,yes,what Bostrom argued
+C09-2,argument,no,
+C09-3,argument,no,
+C09-4,argument,no,
+C09-5,argument,no,
+C09-6,argument,no,
+C09-7,established,yes,what Sandberg and Bostrom argued about nanotechnology
+C10-1,established,yes,what Shulman and Salamon argued
+C10-2,argument,no,
+C10-3,established,no,
+C10-4,established,no,
+C10-5,argument,no,
+C10-6,argument,no,
+C11-1,argument,no,
+C11-2,established,no,
+C11-3,forecast,no,
+C11-4,established,no,
+C13-1,established,no,
+C13-2,argument,no,
+C13-3,forecast,no,
+C13-4,established,yes,"the workshop, its place and its sponsors"
+C14-1,argument,no,
+C14-2,forecast,no,
+C14-3,argument,no,
+C14-4,argument,no,
+C17-1,argument,no,
+C17-2,established,no,
+C17-3,established,yes,Sandberg's median year
+C17-4,established,yes,Hanson's stated view in 2024
+C19-1,argument,no,
+C19-2,argument,no,
+C19-3,argument,no,
+C20-1,argument,no,
+C20-2,forecast,no,
+C22-1,argument,no,
+C22-2,argument,no,
+C22-3,argument,no,
+C23-1,argument,no,
+C23-2,argument,no,
+C23-3,argument,no,
+C25-1,argument,no,
+C25-2,argument,no,
+C25-3,established,yes,the state of worm emulation efforts
+C25-4,argument,yes,that some AI research is informed by biology (the linked paper)
+C32-1,argument,no,
+C32-2,forecast,no,
+C32-3,argument,no,
+H01-1,established,yes,that Koene said this in the cited podcast
+H01-2,argument,no,
+H01-3,argument,no,
