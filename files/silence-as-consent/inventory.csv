@@ -1,0 +1,10 @@
+id,study,doi,location,change_among_answers,nonreturn_among_retained,blank_screen_among_retained,reason_or_scope
+A1,Auriemma et al.,10.1001/jamainternmed.2014.1183,Findings and Tables 1-2,unavailable,unknown,unknown,Review mixes stable people and preferences. Study thresholds give no paired counts for this question.
+A2,Murali et al.,10.1001/jamanetworkopen.2025.41264,Abstract and Number of Assessments,unavailable,unknown,unknown,Review counts studies meeting a threshold. No corresponding exact person counts for a matched request and response.
+A3,van Wijmen et al.,10.1371/journal.pone.0209315,Methods and Table 2,classified,unknown,unknown,Self-reported change following a life event. Direction unspecified. Exclude amendments.
+A4,van Wijmen et al.,10.1016/j.pec.2020.05.031,Thesis chapter 7 Tables 3-4 and PMID 32532634,unavailable,unknown,unknown,Rounded percentages for treatment preferences cannot recover exact transitions. Cohort overlaps A3.
+B1,Pacyna et al.,10.1038/s41431-020-0625-9,Sample and Survey and Data collection plus Results and Tables 2-3,classified,unknown,unknown,Hypothetical choice. Cannot certify an explicit mark for each permission or continued status.
+B2,Johnsson et al.,10.1136/bmj.a345,Withdrawal of consent row and Fig. 1 note,unavailable,unknown,unknown,Referral counts can include repeat referrals. No person-level repeat request base.
+B3,Olson et al.,10.1136/bmjopen-2019-032707,Enrolment and Results,unavailable,unknown,unknown,Withdrawals from participation. No matched repeat question. Different event from B1.
+C1,Sehgal et al.,10.1016/j.transproceed.2016.04.008,Methods and Table 2 and Discussion,unavailable,unknown,unknown,Two identity documents do not establish two questions or answers.
+C2,Kessler and Roth,10.1257/pol.20220760,Section I.A and Fig. 1 notes plus p. 68 and Fig. 3,mandatory choice and one-sided checkbox,inapplicable,identified,Actual donor registration on completed screens. Blank checkbox retains status.

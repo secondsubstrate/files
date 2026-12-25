@@ -8,6 +8,7 @@ Nine published works with figures on how often people change a decision made in 
 - `search_log.md`: what we searched, what we included and what we left out, with reasons.
 - `table.csv`: one row per work: source, who was asked, consent to what, interval, share who changed, direction, capacity at re-ask, kind of change (stated answer or formal change of record), a verbatim quotation and where it is.
 - `saved_texts.csv`: SHA-256, size, address and date of our saved copy of each source. We do not republish other authors' texts; the hash identifies our copy and is not a way to verify a new download.
+- `preservation-cancellations.csv`: supplement of 18 December 2026, one row of annual membership cancellations from a preservation organization's own reports, kept outside `table.csv` (see below).
 
 ## What the table shows
 
@@ -23,6 +24,14 @@ Nine published works with figures on how often people change a decision made in 
 - The populations are particular: directive holders recruited through two associations, patients of one health system (randomly sampled within it), donors of one biobank, volunteers in a laboratory, one country's laboratory referrals.
 - How often people change their minds does not settle whose decision should count, the earlier or the later one.
 - The search was not exhaustive (see `search_log.md`).
+
+## Supplement, 18 December 2026 · Membership cancellations
+
+[One additional row](preservation-cancellations.csv) records annual cancellations from Alcor’s own membership reports. We kept it separate because the inclusion rule for the nine works requires peer review for data from preservation services.
+
+We found annual counts for six years (2006–2011) in a targeted, not exhaustive, search covering 2006–2025. Before collecting, we had required at least ten comparable years for any comparison with the nine works, so we stopped there. Each year column gives a count of events. Blank cells mean unknown. We kept the 74 terminations reported for 2017 separate because we could not establish that they counted the same events.
+
+Some memberships ended over unpaid fees. These counts cannot tell us how many people withdrew consent. See [SS-0095 and the six annual sources](/registry/#SS-0095).
 
 ## Get the files
 

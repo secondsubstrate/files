@@ -50,3 +50,5 @@ No wording stronger than these is used: no "error", "mistake", "inflated" about 
 ## Changes after the commit
 
 None to the rule. Its application was corrected once (2026-12-10, after the independent check): our first draft read W2 condition (ii) as met because the amount matched; the check noted that the divisor the speaker names (errors ÷ 100) is not the preprint's 84× (throughput), so (ii) holds only for the amount and the published wording is now the one the rule assigns when a link fails (README, finding 5).
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

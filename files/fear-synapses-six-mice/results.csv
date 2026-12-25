@@ -1,0 +1,359 @@
+key,value,note
+input.blocks,14,
+input.synapses,167498,
+input.size_excluded,0,rows with surface_area not a number or <= 0
+input.volume_excluded,0,
+input.msb_excluded,0,rows with MSB index not a number
+input.msb_singletons,0,nonzero MSB index values carried by one synapse only
+table_s1.4F.mwu_exact_p,0.0021645,printed in the article: 0.0022
+table_s1.4G.mwu_exact_p,0.588745,printed in the article: 0.5887
+table_s1.S4D.mwu_exact_p,0.00865801,printed in the article: 0.0087
+table_s1.S3J.mwu_exact_p,0.534965,printed in the article: 0.535
+table_s1.S6E.mwu_exact_p,0.00952381,printed in the article: 0.0095
+repro.msb.d1_raw.max_abs_dev,1.95219,"percentage points, sorted within group, vs Table S1 4F"
+repro.msb.d1_div075.max_abs_dev,0.00461936,"percentage points, sorted within group, vs Table S1 4F"
+repro.msb.d2_raw.max_abs_dev,4.92473,"percentage points, sorted within group, vs Table S1 4F"
+repro.msb.d2_div075.max_abs_dev,3.95965,"percentage points, sorted within group, vs Table S1 4F"
+repro.msb.chosen_definition,d1_div075,d1: share of synapses in an MSB; d2: MSBs per 100 synapses; div075: divided by 0.75
+repro.msb.reproduced,yes,max deviation <= 0.15 percentage point
+repro.msb.d1_best_single_factor,1.33319,"least squares through zero, Table S1 = factor * d1"
+repro.msb.d1_best_single_factor.max_abs_residual,0.00454782,
+repro.mss.max_abs_dev,0.00425246,"same definition as chosen for MSB, vs Table S1 4G"
+repro.mss.reproduced,yes,
+repro.msb_gt2.max_abs_dev,1.16719,"share of MSBs with more than two synapses, vs Table S1 S4D"
+repro.msb_gt2.reproduced,no,
+repro.psd_area_3D.max_abs_dev,0.000485887,"um2, ten blocks, vs Table S1 3D"
+repro.psd_area_3D.reproduced,yes,
+repro.shaft_S6E.max_abs_dev,0.0047504,"share of rows with inhibitory = 1 vs Table S1 S6E shaft, ten blocks"
+repro.shaft_S6E.reproduced,yes,
+msb.blocks.n.control,6,
+msb.blocks.mean.control,5.02564,% of synapses
+msb.blocks.n.conditioned,6,
+msb.blocks.mean.conditioned,6.78193,% of synapses
+msb.blocks.mwu_exact_p,0.0021645,blocks as independent units (the article's unit)
+msb.animal.E61.mean_of_blocks,6.55636,conditioned; 2 block(s); % of synapses
+msb.animal.E61.synapse_weighted,6.56399,% of synapses
+msb.animal.E62.mean_of_blocks,6.89472,conditioned; 4 block(s); % of synapses
+msb.animal.E62.synapse_weighted,6.89101,% of synapses
+msb.animal.T1.mean_of_blocks,5.09761,control; 4 block(s); % of synapses
+msb.animal.T1.synapse_weighted,5.09554,% of synapses
+msb.animal.T2.mean_of_blocks,4.88168,control; 2 block(s); % of synapses
+msb.animal.T2.synapse_weighted,4.91531,% of synapses
+msb.animals.order,conditioned above control,
+msb.animals.perm_p,0.333333,exact permutation test on animal values
+msb.animals.perm_p_smallest_possible,0.333333,
+msb.M2.delta,1.73589,conditioned minus control; % of synapses
+msb.M2.s_a,0.200697,pooled SD of animal values within group
+msb.M2.df,2,
+msb.M2.lo,0.872362,
+msb.M2.hi,2.59942,
+msb.M2_weighted.delta,1.72207,animal values weighted by synapse count
+msb.M2_weighted.lo,0.918758,
+msb.M2_weighted.hi,2.52539,
+msb.M1.beta,1.7563,"REML, animal as random intercept"
+msb.M1.se,0.387292,
+msb.M1.lo,0.0899139,
+msb.M1.hi,3.42268,
+msb.M1.sigma_animal,0,
+msb.M1.sigma_block,0.67081,
+msb.M1.at_boundary,yes,yes: between-animal variance estimated as zero
+msb.interval_for_text.source,M1,the wider of M1 and M2
+msb.interval_for_text.lo,0.0899139,
+msb.interval_for_text.hi,3.42268,
+msb.interval_for_text.excludes_zero,yes,
+msb.synapses.share_d1.control,3.77588,"pooled synapses, definition d1, no correction"
+msb.synapses.share_d1.conditioned,5.09838,
+msb.synapses.chi2,140.082,"2 x 2, synapses as independent units"
+msb.synapses.chi2_log10_p,-31.5927,
+msb.animals_for_power_0.8,2,"per group, two-sided t test, alpha 0.05; planning number"
+mss.blocks.n.control,6,
+mss.blocks.mean.control,1.83629,% of synapses
+mss.blocks.n.conditioned,6,
+mss.blocks.mean.conditioned,1.42212,% of synapses
+mss.blocks.mwu_exact_p,0.588745,blocks as independent units (the article's unit)
+mss.animal.E61.mean_of_blocks,2.53577,conditioned; 2 block(s); % of synapses
+mss.animal.E61.synapse_weighted,2.53734,% of synapses
+mss.animal.E62.mean_of_blocks,0.865297,conditioned; 4 block(s); % of synapses
+mss.animal.E62.synapse_weighted,0.863913,% of synapses
+mss.animal.T1.mean_of_blocks,2.39056,control; 4 block(s); % of synapses
+mss.animal.T1.synapse_weighted,2.3871,% of synapses
+mss.animal.T2.mean_of_blocks,0.727756,control; 2 block(s); % of synapses
+mss.animal.T2.synapse_weighted,0.732067,% of synapses
+mss.animals.order,overlap,
+mss.animals.perm_p,0.666667,exact permutation test on animal values
+mss.animals.perm_p_smallest_possible,0.333333,
+mss.M2.delta,0.141378,conditioned minus control; % of synapses
+mss.M2.s_a,1.1785,pooled SD of animal values within group
+mss.M2.df,2,
+mss.M2.lo,-4.92928,
+mss.M2.hi,5.21204,
+mss.M2_weighted.delta,0.141042,animal values weighted by synapse count
+mss.M2_weighted.lo,-4.92235,
+mss.M2_weighted.hi,5.20443,
+mss.M1.beta,0.113539,"REML, animal as random intercept"
+mss.M1.se,1.17833,
+mss.M1.lo,-4.95641,
+mss.M1.hi,5.18349,
+mss.M1.sigma_animal,1.14859,
+mss.M1.sigma_block,0.430799,
+mss.M1.at_boundary,no,yes: between-animal variance estimated as zero
+mss.interval_for_text.source,M2,the wider of M1 and M2
+mss.interval_for_text.lo,-4.92928,
+mss.interval_for_text.hi,5.21204,
+mss.interval_for_text.excludes_zero,no,
+msb_gt2.blocks.n.control,6,
+msb_gt2.blocks.mean.control,1.42331,% of MSBs
+msb_gt2.blocks.n.conditioned,6,
+msb_gt2.blocks.mean.conditioned,2.86252,% of MSBs
+msb_gt2.blocks.mwu_exact_p,0.0151515,blocks as independent units (the article's unit)
+msb_gt2.animal.E61.mean_of_blocks,3.79814,conditioned; 2 block(s); % of MSBs
+msb_gt2.animal.E61.synapse_weighted,3.82586,% of MSBs
+msb_gt2.animal.E62.mean_of_blocks,2.39471,conditioned; 4 block(s); % of MSBs
+msb_gt2.animal.E62.synapse_weighted,2.38332,% of MSBs
+msb_gt2.animal.T1.mean_of_blocks,1.42731,control; 4 block(s); % of MSBs
+msb_gt2.animal.T1.synapse_weighted,1.36157,% of MSBs
+msb_gt2.animal.T2.mean_of_blocks,1.41532,control; 2 block(s); % of MSBs
+msb_gt2.animal.T2.synapse_weighted,1.22324,% of MSBs
+msb_gt2.animals.order,conditioned above control,
+msb_gt2.animals.perm_p,0.333333,exact permutation test on animal values
+msb_gt2.animals.perm_p_smallest_possible,0.333333,
+msb_gt2.M2.delta,1.67511,conditioned minus control; % of MSBs
+msb_gt2.M2.s_a,0.701744,pooled SD of animal values within group
+msb_gt2.M2.df,2,
+msb_gt2.M2.lo,-1.34425,
+msb_gt2.M2.hi,4.69447,
+msb_gt2.M2_weighted.delta,1.81218,animal values weighted by synapse count
+msb_gt2.M2_weighted.lo,-1.30543,
+msb_gt2.M2_weighted.hi,4.92979,
+msb_gt2.M1.beta,1.55475,"REML, animal as random intercept"
+msb_gt2.M1.se,0.69152,
+msb_gt2.M1.lo,-1.42063,
+msb_gt2.M1.hi,4.53012,
+msb_gt2.M1.sigma_animal,0.491112,
+msb_gt2.M1.sigma_block,0.81854,
+msb_gt2.M1.at_boundary,no,yes: between-animal variance estimated as zero
+msb_gt2.interval_for_text.source,M2,the wider of M1 and M2
+msb_gt2.interval_for_text.lo,-1.34425,
+msb_gt2.interval_for_text.hi,4.69447,
+msb_gt2.interval_for_text.excludes_zero,no,
+size.synapses.n_control,55588,"ln PSD area, all synapses as independent units"
+size.synapses.n_conditioned,111910,"ln PSD area, all synapses as independent units"
+size.synapses.diff_means,-0.0551124,"ln PSD area, all synapses as independent units"
+size.synapses.welch_t,-15.5618,"ln PSD area, all synapses as independent units"
+size.synapses.welch_p,1.52469e-54,"ln PSD area, all synapses as independent units"
+size.synapses.mwu_z,-11.5512,"ln PSD area, all synapses as independent units"
+size.synapses.mwu_log10_p,-30.1379,"ln PSD area, all synapses as independent units"
+size.synapses.auc,0.482697,"ln PSD area, all synapses as independent units"
+size.s_w,0.660446,pooled within-block SD of ln size (the between-synapse unit)
+size.blocks.n.control,7,
+size.blocks.mean.control,-2.12994,mean ln PSD area (um2)
+size.blocks.n.conditioned,7,
+size.blocks.mean.conditioned,-2.11755,mean ln PSD area (um2)
+size.blocks.mwu_exact_p,0.382867,blocks as independent units (the article's unit)
+size.animal.C8.mean_of_blocks,-1.96854,control; 1 block(s); mean ln PSD area (um2)
+size.animal.C8.synapse_weighted,-1.96854,mean ln PSD area (um2)
+size.animal.E0.mean_of_blocks,-1.59581,conditioned; 1 block(s); mean ln PSD area (um2)
+size.animal.E0.synapse_weighted,-1.59581,mean ln PSD area (um2)
+size.animal.E61.mean_of_blocks,-2.10991,conditioned; 2 block(s); mean ln PSD area (um2)
+size.animal.E61.synapse_weighted,-2.11048,mean ln PSD area (um2)
+size.animal.E62.mean_of_blocks,-2.25181,conditioned; 4 block(s); mean ln PSD area (um2)
+size.animal.E62.synapse_weighted,-2.25176,mean ln PSD area (um2)
+size.animal.T1.mean_of_blocks,-2.13094,control; 4 block(s); mean ln PSD area (um2)
+size.animal.T1.synapse_weighted,-2.13085,mean ln PSD area (um2)
+size.animal.T2.mean_of_blocks,-2.20863,control; 2 block(s); mean ln PSD area (um2)
+size.animal.T2.synapse_weighted,-2.20888,mean ln PSD area (um2)
+size.animals.order,overlap,
+size.animals.perm_p,0.8,exact permutation test on animal values
+size.animals.perm_p_smallest_possible,0.1,
+size.M2.delta,0.11686,conditioned minus control; mean ln PSD area (um2)
+size.M2.s_a,0.258976,pooled SD of animal values within group
+size.M2.df,4,
+size.M2.lo,-0.470228,
+size.M2.hi,0.703949,
+size.M2_weighted.delta,0.11674,animal values weighted by synapse count
+size.M2_weighted.lo,-0.47053,
+size.M2_weighted.hi,0.704009,
+size.M1.beta,0.11651,"REML, animal as random intercept"
+size.M1.se,0.211255,
+size.M1.lo,-0.470028,
+size.M1.hi,0.703047,
+size.M1.sigma_animal,0.258309,
+size.M1.sigma_block,0.0193932,
+size.M1.at_boundary,no,yes: between-animal variance estimated as zero
+size.interval_for_text.source,M2,the wider of M1 and M2
+size.interval_for_text.lo,-0.470228,
+size.interval_for_text.hi,0.703949,
+size.interval_for_text.excludes_zero,no,
+size.delta_std,0.176942,standardised shift: M2 delta / s_w
+size.delta_std.lo,-0.711987,
+size.delta_std.hi,1.06587,
+size.ratio_of_geometric_means,1.12396,conditioned / control
+size.ratio_of_geometric_means.lo,0.62486,
+size.ratio_of_geometric_means.hi,2.02172,
+size.tau,0.258976,SD of animal values within group (pooled)
+size.tau_std,0.392124,in between-synapse units
+size.tau_std.lo,0.234934,
+size.tau_std.hi,1.12679,
+size.M1.sigma_animal_std,0.391114,
+size.M1.sigma_block_std,0.0293638,
+size.bootstrap.resamples,729,"animal as cluster, all resamples enumerated"
+size.bootstrap.delta_std.lo,-0.275327,2.5th percentile; too narrow with 3 clusters
+size.bootstrap.delta_std.hi,0.728288,97.5th percentile
+size.N0.point,173,"synapses per animal, Q-138 closed form (K = 2), no animal-level spread"
+size.P_ceiling.point,0.625165,P(correct) for a pair of animals with unlimited synapses
+size.N1.point,unreachable,synapses per animal for 95% with the measured animal-level spread
+size.N0.lo,11,"synapses per animal, Q-138 closed form (K = 2), no animal-level spread"
+size.P_ceiling.lo,0.900413,P(correct) for a pair of animals with unlimited synapses
+size.N1.lo,unreachable,synapses per animal for 95% with the measured animal-level spread
+size.N0.hi,5,"synapses per animal, Q-138 closed form (K = 2), no animal-level spread"
+size.P_ceiling.hi,0.972701,P(correct) for a pair of animals with unlimited synapses
+size.N1.hi,18,synapses per animal for 95% with the measured animal-level spread
+size.interval_covers_zero,yes,"if yes, the end nearest zero is 'unbounded' in the text"
+size.N0.at_zero,unbounded,
+size.effect_over_s_a,0.451239,
+size.animals_for_power_0.8,79,"per group, two-sided t test, alpha 0.05; planning number"
+design.smallest_p.2v2,0.333333,
+design.smallest_p.3v3,0.1,
+design.smallest_p.4v4,0.0285714,
+size_S1_without_C8_E0.s_w,0.660397,pooled within-block SD of ln size (the between-synapse unit)
+size_S1_without_C8_E0.blocks.n.control,6,
+size_S1_without_C8_E0.blocks.mean.control,-2.15684,mean ln PSD area
+size_S1_without_C8_E0.blocks.n.conditioned,6,
+size_S1_without_C8_E0.blocks.mean.conditioned,-2.20451,mean ln PSD area
+size_S1_without_C8_E0.blocks.mwu_exact_p,0.24026,blocks as independent units (the article's unit)
+size_S1_without_C8_E0.animal.E61.mean_of_blocks,-2.10991,conditioned; 2 block(s); mean ln PSD area
+size_S1_without_C8_E0.animal.E61.synapse_weighted,-2.11048,mean ln PSD area
+size_S1_without_C8_E0.animal.E62.mean_of_blocks,-2.25181,conditioned; 4 block(s); mean ln PSD area
+size_S1_without_C8_E0.animal.E62.synapse_weighted,-2.25176,mean ln PSD area
+size_S1_without_C8_E0.animal.T1.mean_of_blocks,-2.13094,control; 4 block(s); mean ln PSD area
+size_S1_without_C8_E0.animal.T1.synapse_weighted,-2.13085,mean ln PSD area
+size_S1_without_C8_E0.animal.T2.mean_of_blocks,-2.20863,control; 2 block(s); mean ln PSD area
+size_S1_without_C8_E0.animal.T2.synapse_weighted,-2.20888,mean ln PSD area
+size_S1_without_C8_E0.animals.order,overlap,
+size_S1_without_C8_E0.animals.perm_p,1,exact permutation test on animal values
+size_S1_without_C8_E0.animals.perm_p_smallest_possible,0.333333,
+size_S1_without_C8_E0.M2.delta,-0.011073,conditioned minus control; mean ln PSD area
+size_S1_without_C8_E0.M2.s_a,0.08089,pooled SD of animal values within group
+size_S1_without_C8_E0.M2.df,2,
+size_S1_without_C8_E0.M2.lo,-0.359114,
+size_S1_without_C8_E0.M2.hi,0.336968,
+size_S1_without_C8_E0.M2_weighted.delta,-0.0112543,animal values weighted by synapse count
+size_S1_without_C8_E0.M2_weighted.lo,-0.358478,
+size_S1_without_C8_E0.M2_weighted.hi,0.335969,
+size_S1_without_C8_E0.M1.beta,-0.0118615,"REML, animal as random intercept"
+size_S1_without_C8_E0.M1.se,0.0808879,
+size_S1_without_C8_E0.M1.lo,-0.359894,
+size_S1_without_C8_E0.M1.hi,0.336171,
+size_S1_without_C8_E0.M1.sigma_animal,0.0800138,
+size_S1_without_C8_E0.M1.sigma_block,0.0193887,
+size_S1_without_C8_E0.M1.at_boundary,no,yes: between-animal variance estimated as zero
+size_S1_without_C8_E0.interval_for_text.source,M2,the wider of M1 and M2
+size_S1_without_C8_E0.interval_for_text.lo,-0.359114,
+size_S1_without_C8_E0.interval_for_text.hi,0.336968,
+size_S1_without_C8_E0.interval_for_text.excludes_zero,no,
+size_S1_without_C8_E0.delta_std,-0.0167672,standardised shift: M2 delta / s_w
+size_S1_without_C8_E0.delta_std.lo,-0.543786,
+size_S1_without_C8_E0.delta_std.hi,0.510251,
+size_S1_without_C8_E0.ratio_of_geometric_means,0.988988,conditioned / control
+size_S1_without_C8_E0.ratio_of_geometric_means.lo,0.698294,
+size_S1_without_C8_E0.ratio_of_geometric_means.hi,1.40069,
+size_S1_without_C8_E0.tau,0.08089,SD of animal values within group (pooled)
+size_S1_without_C8_E0.tau_std,0.122487,in between-synapse units
+size_S1_without_C8_E0.tau_std.lo,0.0637738,
+size_S1_without_C8_E0.tau_std.hi,0.769797,
+size_S1_without_C8_E0.M1.sigma_animal_std,0.12116,
+size_S1_without_C8_E0.M1.sigma_block_std,0.0293591,
+size_S2_volume.s_w,0.691992,pooled within-block SD of ln size (the between-synapse unit)
+size_S2_volume.blocks.n.control,7,
+size_S2_volume.blocks.mean.control,-6.26065,mean ln PSD volume (um3)
+size_S2_volume.blocks.n.conditioned,7,
+size_S2_volume.blocks.mean.conditioned,-6.34215,mean ln PSD volume (um3)
+size_S2_volume.blocks.mwu_exact_p,0.0728438,blocks as independent units (the article's unit)
+size_S2_volume.animal.C8.mean_of_blocks,-5.67704,control; 1 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.C8.synapse_weighted,-5.67704,mean ln PSD volume (um3)
+size_S2_volume.animal.E0.mean_of_blocks,-5.26649,conditioned; 1 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.E0.synapse_weighted,-5.26649,mean ln PSD volume (um3)
+size_S2_volume.animal.E61.mean_of_blocks,-6.3811,conditioned; 2 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.E61.synapse_weighted,-6.38167,mean ln PSD volume (um3)
+size_S2_volume.animal.E62.mean_of_blocks,-6.59159,conditioned; 4 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.E62.synapse_weighted,-6.59159,mean ln PSD volume (um3)
+size_S2_volume.animal.T1.mean_of_blocks,-6.4144,control; 4 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.T1.synapse_weighted,-6.41387,mean ln PSD volume (um3)
+size_S2_volume.animal.T2.mean_of_blocks,-6.24494,control; 2 block(s); mean ln PSD volume (um3)
+size_S2_volume.animal.T2.synapse_weighted,-6.24533,mean ln PSD volume (um3)
+size_S2_volume.animals.order,overlap,
+size_S2_volume.animals.perm_p,0.9,exact permutation test on animal values
+size_S2_volume.animals.perm_p_smallest_possible,0.1,
+size_S2_volume.M2.delta,0.0324004,conditioned minus control; mean ln PSD volume (um3)
+size_S2_volume.M2.s_a,0.572821,pooled SD of animal values within group
+size_S2_volume.M2.df,4,
+size_S2_volume.M2.lo,-1.26616,
+size_S2_volume.M2.hi,1.33096,
+size_S2_volume.M2_weighted.delta,0.0321655,animal values weighted by synapse count
+size_S2_volume.M2_weighted.lo,-1.26646,
+size_S2_volume.M2_weighted.hi,1.33079,
+size_S2_volume.M1.beta,0.0317555,"REML, animal as random intercept"
+size_S2_volume.M1.se,0.467055,
+size_S2_volume.M1.lo,-1.265,
+size_S2_volume.M1.hi,1.32851,
+size_S2_volume.M1.sigma_animal,0.570685,
+size_S2_volume.M1.sigma_block,0.0512377,
+size_S2_volume.M1.at_boundary,no,yes: between-animal variance estimated as zero
+size_S2_volume.interval_for_text.source,M2,the wider of M1 and M2
+size_S2_volume.interval_for_text.lo,-1.26616,
+size_S2_volume.interval_for_text.hi,1.33096,
+size_S2_volume.interval_for_text.excludes_zero,no,
+size_S2_volume.delta_std,0.046822,standardised shift: M2 delta / s_w
+size_S2_volume.delta_std.lo,-1.82973,
+size_S2_volume.delta_std.hi,1.92338,
+size_S2_volume.ratio_of_geometric_means,1.03293,conditioned / control
+size_S2_volume.ratio_of_geometric_means.lo,0.281912,
+size_S2_volume.ratio_of_geometric_means.hi,3.78468,
+size_S2_volume.tau,0.572821,SD of animal values within group (pooled)
+size_S2_volume.tau_std,0.827786,in between-synapse units
+size_S2_volume.tau_std.lo,0.495954,
+size_S2_volume.tau_std.hi,2.37869,
+size_S2_volume.M1.sigma_animal_std,0.824699,
+size_S2_volume.M1.sigma_block_std,0.0740438,
+size_S3_weighted.delta_std,0.176759,animal values weighted by synapse count
+size_S3_weighted.delta_std.lo,-0.712443,
+size_S3_weighted.delta_std.hi,1.06596,
+size_S4_um2.blocks.n.control,7,
+size_S4_um2.blocks.mean.control,0.155577,"mean PSD area, um2"
+size_S4_um2.blocks.n.conditioned,7,
+size_S4_um2.blocks.mean.conditioned,0.155528,"mean PSD area, um2"
+size_S4_um2.blocks.mwu_exact_p,0.128205,blocks as independent units (the article's unit)
+size_S4_um2.animal.C8.mean_of_blocks,0.17438,"control; 1 block(s); mean PSD area, um2"
+size_S4_um2.animal.C8.synapse_weighted,0.17438,"mean PSD area, um2"
+size_S4_um2.animal.E0.mean_of_blocks,0.254433,"conditioned; 1 block(s); mean PSD area, um2"
+size_S4_um2.animal.E0.synapse_weighted,0.254433,"mean PSD area, um2"
+size_S4_um2.animal.E61.mean_of_blocks,0.154949,"conditioned; 2 block(s); mean PSD area, um2"
+size_S4_um2.animal.E61.synapse_weighted,0.154851,"mean PSD area, um2"
+size_S4_um2.animal.E62.mean_of_blocks,0.131092,"conditioned; 4 block(s); mean PSD area, um2"
+size_S4_um2.animal.E62.synapse_weighted,0.13109,"mean PSD area, um2"
+size_S4_um2.animal.T1.mean_of_blocks,0.160208,"control; 4 block(s); mean PSD area, um2"
+size_S4_um2.animal.T1.synapse_weighted,0.160219,"mean PSD area, um2"
+size_S4_um2.animal.T2.mean_of_blocks,0.136913,"control; 2 block(s); mean PSD area, um2"
+size_S4_um2.animal.T2.synapse_weighted,0.136874,"mean PSD area, um2"
+size_S4_um2.animals.order,overlap,
+size_S4_um2.animals.perm_p,0.9,exact permutation test on animal values
+size_S4_um2.animals.perm_p_smallest_possible,0.1,
+size_S4_um2.M2.delta,0.0229908,"conditioned minus control; mean PSD area, um2"
+size_S4_um2.M2.s_a,0.0481547,pooled SD of animal values within group
+size_S4_um2.M2.df,4,
+size_S4_um2.M2.lo,-0.0861738,
+size_S4_um2.M2.hi,0.132155,
+size_S4_um2.M2_weighted.delta,0.0229669,animal values weighted by synapse count
+size_S4_um2.M2_weighted.lo,-0.0862373,
+size_S4_um2.M2_weighted.hi,0.132171,
+size_S4_um2.M1.beta,0.02294,"REML, animal as random intercept"
+size_S4_um2.M1.se,0.0392943,
+size_S4_um2.M1.lo,-0.0861586,
+size_S4_um2.M1.hi,0.132039,
+size_S4_um2.M1.sigma_animal,0.0480741,
+size_S4_um2.M1.sigma_block,0.00291452,
+size_S4_um2.M1.at_boundary,no,yes: between-animal variance estimated as zero
+size_S4_um2.interval_for_text.source,M2,the wider of M1 and M2
+size_S4_um2.interval_for_text.lo,-0.0861738,
+size_S4_um2.interval_for_text.hi,0.132155,
+size_S4_um2.interval_for_text.excludes_zero,no,

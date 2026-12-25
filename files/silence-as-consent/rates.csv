@@ -1,0 +1,40 @@
+study,group,occasion,measure,k,n,percent,low95,high95,basis
+A3,NVVE,spring 2007,X/A,22,2221,0.990545,0.621781,1.495876,binomial
+A3,NVVE,spring 2007,R/A,1867,2221,84.061234,82.471678,85.560346,binomial
+A3,NVVE,spring 2007,X/R,22,1867,1.178361,0.739905,1.778646,binomial
+A3,NVVE,autumn 2008,X/A,23,2063,1.114881,0.708015,1.668198,binomial
+A3,NVVE,autumn 2008,R/A,1768,2063,85.700436,84.114912,87.183746,binomial
+A3,NVVE,autumn 2008,X/R,23,1768,1.300905,0.826401,1.945636,binomial
+A3,NVVE,spring 2010,X/A,22,1885,1.167109,0.732826,1.761712,binomial
+A3,NVVE,spring 2010,R/A,1844,1885,97.824934,97.060751,98.434722,binomial
+A3,NVVE,spring 2010,X/R,22,1844,1.193059,0.749152,1.800762,binomial
+A3,NVVE,autumn 2011,X/A,25,1645,1.519757,0.985858,2.235333,binomial
+A3,NVVE,autumn 2011,R/A,1611,1645,97.933131,97.123645,98.564490,binomial
+A3,NVVE,autumn 2011,X/R,25,1611,1.551831,1.006715,2.282334,binomial
+A3,NPV,spring 2007,X/A,4,725,0.551724,0.150525,1.406562,binomial
+A3,NPV,spring 2007,R/A,563,725,77.655172,74.444716,80.638698,binomial
+A3,NPV,spring 2007,X/R,4,563,0.710480,0.193911,1.809048,binomial
+A3,NPV,autumn 2008,X/A,5,597,0.837521,0.272484,1.943599,binomial
+A3,NPV,autumn 2008,R/A,508,597,85.092127,81.978341,87.853509,binomial
+A3,NPV,autumn 2008,X/R,5,508,0.984252,0.320335,2.281873,binomial
+A3,NPV,spring 2010,X/A,6,554,1.083032,0.398462,2.342313,binomial
+A3,NPV,spring 2010,R/A,539,554,97.292419,95.573533,98.476841,binomial
+A3,NPV,spring 2010,X/R,6,539,1.113173,0.409580,2.407070,binomial
+A3,NPV,autumn 2011,X/A,2,482,0.414938,0.050290,1.490796,binomial
+A3,NPV,autumn 2011,R/A,471,482,97.717842,95.953340,98.855378,binomial
+A3,NPV,autumn 2011,X/R,2,471,0.424628,0.051466,1.525420,binomial
+B1,permit,T2,X/A,27,840,3.214286,2.128704,4.642328,binomial
+B1,permit,T2,R/A,580,840,69.047619,65.798942,72.161985,binomial
+B1,permit,T2,X/R,27,580,4.655172,3.089867,6.701016,binomial
+B1,restrict,T2,X/A,448,840,53.333333,49.893391,56.749813,binomial
+B1,restrict,T2,R/A,584,840,69.523810,66.286868,72.623069,binomial
+B1,restrict,T2,X/R,448,584,76.712329,73.068372,80.083542,binomial
+C2,checkbox,registered at start,X/A,4,311,1.286174,0.351521,3.260196,binomial
+C2,checkbox,registered at start,R/A,4,311,1.286174,0.351521,3.260196,binomial
+C2,checkbox,registered at start,X/R,4,4,100.000000,,,identity
+C2,checkbox,registered at start,S_blank/C,307,307,100.000000,,,identity
+C2,yes/no,registered at start,X/A,2,355,0.563380,0.068301,2.020202,binomial
+C2,yes/no,registered at start,R/A,355,355,100.000000,,,identity
+C2,yes/no,registered at start,X/R,2,355,0.563380,0.068301,2.020202,binomial
+C2,yes/no,registered at start,S_blank/C,0,353,0.000000,,,identity
+C2,both arms,registered at start,S_blank/C,307,660,46.515152,42.657026,50.404571,arm mixture

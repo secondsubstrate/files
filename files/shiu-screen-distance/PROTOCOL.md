@@ -156,6 +156,8 @@ whole setup (decided by the worker). A note in the SS entry of the model (SS-000
 - 2026-12-08, after the run. Rule 2 of section 5 held (Δ_model for D_min: AP +0.59, interval +0.32 to +0.79; AUROC
   +0.35, +0.12 to +0.58). The interval of C (AUROC of D_min − 0.5: −0.004, −0.155 to +0.137) contains zero: distance
   does not rank the screen above chance.
-- 2026-12-09, after the independent check):
+- 2026-12-09, after the independent check (one pass for Q-083, Q-083b and Q-083c):
   every Q-083 number recomputed independently and matched; protocol before results confirmed. One wording change on
   the page (the comparison with the worm concerned evoked neuronal responses, this screen a behaviour).
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. On 12 December, with the name of a tool, the entry of 9 December also lost the statement that Q-083, Q-083b and Q-083c shared one pass of the independent check. We did not note this here at the time. No rule, number or result changed. On 24 December 2026 we put this statement back and repaired the sentence. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

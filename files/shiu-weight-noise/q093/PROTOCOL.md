@@ -120,3 +120,5 @@ work is committed and reported as paused.
    of this task was computed". Seven of the ten measures had been computed by Q-091 (pooled over arms, per draw in its
    `by_run.csv`, as section 2 says); what was fixed before computing was the within-arm comparison, the ten sets and
    the threshold. Nothing in sections 3–7 was changed.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

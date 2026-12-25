@@ -1,0 +1,13 @@
+study,group,occasion,A,R,X,outside_R,difference_pp,ratio,tenfold,interpretation
+A3,NVVE,spring 2007,2221,1867,22,354,0.187816,1.189609,no,classified
+A3,NVVE,autumn 2008,2063,1768,23,295,0.186024,1.166855,no,classified
+A3,NVVE,spring 2010,1885,1844,22,41,0.025950,1.022234,no,classified
+A3,NVVE,autumn 2011,1645,1611,25,34,0.032074,1.021105,no,classified
+A3,NPV,spring 2007,725,563,4,162,0.158755,1.287744,no,classified
+A3,NPV,autumn 2008,597,508,5,89,0.146731,1.175197,no,classified
+A3,NPV,spring 2010,554,539,6,15,0.030140,1.027829,no,classified
+A3,NPV,autumn 2011,482,471,2,11,0.009691,1.023355,no,classified
+B1,permit,T2,840,580,27,260,1.440887,1.448276,no,classified
+B1,restrict,T2,840,584,448,256,23.378995,1.438356,no,classified
+C2,checkbox,registered at start,311,4,4,307,98.713826,77.750000,yes,one-sided design
+C2,yes/no,registered at start,355,355,2,0,0.000000,1.000000,no,complete coverage

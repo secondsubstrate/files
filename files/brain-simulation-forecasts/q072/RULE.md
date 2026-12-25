@@ -123,3 +123,5 @@ loose reading, "late", 4.72 years after the end of 2020; the loose tally is 4/5/
 reconstructed, multi-compartment neurons; the manuscript's neurons are points, so no main verdict changes and
 kill criterion (c) does not apply. Synapses, hardware, speed and the comparison with recordings are recorded in
 the row and change no verdict.
+
+*Note added 24 December 2026.* Two references in the opening part of this file have changed since the outcome sections were added on 8 December 2026. On 12 December the names of the files of an independent check, which are no longer published, were replaced with a statement that we keep them in our working repository. On 17 December the project's previous web address in one link was replaced with the current one. Nothing else above the second outcome section has changed. The second outcome section itself was edited later: on 9 December we qualified what the submission date and the date inside the file show about when the manuscript became public (the corrections log of that day quotes both versions), and on 16 December "The founder" became "One of the founders". The rule, the dates, the delays and the verdict have not changed.

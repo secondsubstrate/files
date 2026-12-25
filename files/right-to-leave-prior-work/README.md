@@ -92,3 +92,7 @@ In `PROTOCOL.md`, "a proposal to the founder" now reads "a proposal to the found
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our decision log or our internal status file. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
 
 `test_q045.py` still names `docs/backlog.md`: it looks for that file two folders up only to tell whether it runs inside our working repository; in a downloaded copy of this folder the file is absent and the tests that need the repository are skipped. This is code, so it is not changed.
+
+## Note (19 December 2026): one address in the search log no longer answers
+
+Candidate C28 (Sandberg 2015, a talk abstract, not included) was retrieved on 7 December 2026 from `https://archive.ieet.org/articles/sandberg20150126.html`; that address now returns HTTP 404. The search log (`search/candidates.csv`, `search/fetch_log.csv`, `search/saved_texts.csv`) records what happened on that day and is not rewritten. An archived copy of the page: <https://web.archive.org/web/20251027214740/https://archive.ieet.org/articles/sandberg20150126.html>. Nothing else changed.

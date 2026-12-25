@@ -30,7 +30,7 @@ The 2020 file holds 80 non-empty answers to "Why did you give that answer?" (2 o
 |---|---|---|---|---|---|
 | Continuing one's own life or experience (`SELF`) | 10 | 0 | 1 | 11 | 0.79 |
 | People close to the respondent (`CLOSE`) | 4 | 2 | 2 | 8 | 0.93 |
-| Life should end; death is natural (`FINITE`) | 1 | 20 | 2 | 23 | 0.94 |
+| Life should end; death is natural; no wish to live forever or longer (`FINITE`) | 1 | 20 | 2 | 23 | 0.94 |
 | Doubt that the upload would be oneself (`NOT_ME`) | 1 | 5 | 4 | 10 | 0.95 |
 | Risks: misuse, control, privacy, inequality (`RISK`) | 0 | 7 | 3 | 10 | 0.79 |
 | Life without a body unappealing (`NO_BODY`) | 0 | 5 | 2 | 7 | 0.75 |

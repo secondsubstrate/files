@@ -1,0 +1,15 @@
+id,source,study,locator,object,eligible,reason
+A1,https://doi.org/10.1057/s41599-018-0124-6,Laakasuo 2018 pilot and studies 1–3,Supplement Approval of Mind Upload Measure,scientist's action,no,Approval or condemnation of another person's upload across versions
+A2,https://doi.org/10.6084/m9.figshare.12098319,Laakasuo 2021,codebook mup1–mup9,scientist's action,no,Judging a vignette
+A3,https://doi.org/10.3389/fpsyg.2023.1254846,Laakasuo 2023,dependent variable,scientist's action,no,Same construct as A2 with possible sample overlap. Neither contributes a unit
+A4,https://doi.org/10.1073/pnas.2610776123,Navarro-Peña 2026,Q16 mental uploading,achievement,no,Forecast
+A5,https://osf.io/agkrn,Zeleznikow-Johnston 2025,Q18–19,animal memory behaviour,no,Technical possibility under given recording assumptions
+A6,https://survey2020.philpeople.org/survey/results/5094,PhilPapers 2020,brain replaced by digital emulation,death or survival,no,Identity judgement
+A7,https://arxiv.org/abs/2508.00536,Caviola and Saad 2025,types of systems item,brain simulations,no,Possibility of experience
+A8a,https://doi.org/10.17639/nott.7132,Thornton pilot 2020,SPSS Q6a and Q6b,own upload,yes,Decision when dying. Thesis appendix A Q6 and JEET §4.8 report the pilot again
+A8b,https://jeet.ieet.org/index.php/home/article/download/140/131/647,Thornton et al. Afterlives 2023–24,pp. 5 and 7–8 and 17,own upload,yes,Decision when dying and robot-only scenario. Two funding stages pooled with split sensitivity
+A9,https://doi.org/10.22323/jcom.1499,Brewer and Cuddy 2025,Methods support and likelihood,developing upload technology,no,Support and forecast
+B1,https://doi.org/10.1080/29974100.2026.2772691,Pusch and Pinquart 2026,methods and regression,self-deadbot,no,Chatbot simulation
+B2,https://arxiv.org/abs/2505.01355,Emerging Media Use 2025,Acceptance of Digital Immortality and supplementary scenarios,transfer of consciousness,no,Semantic differential and imagined scene and feeling without a decision
+B3,https://doi.org/10.1016/j.jretconser.2026.104886,Moriuchi et al. 2026 studies 1–2,Table 3,VR representation,no,Another person and a simulation
+C1,https://www.mdpi.com/1660-4601/20/17/6632/htm,Besser et al. 2023,avatar measures,communication after death,no,Simulated avatars in either direction

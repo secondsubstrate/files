@@ -113,3 +113,5 @@ electron microscopy has produced whole-brain connectomes, none of a mammal; the 
 volume it describes is a mouse olfactory bulb which, by the review's account, was not enough for synapses.
 (d) holds for none, so DENK12 stays not reached in both readings. The page's sentence about spines is
 supported by one source and is now a quotation from it.
+
+*Note added 24 December 2026.* Two references in the opening part of this file have changed since the outcome was added on 8 December 2026. On 12 December the names of the files of an independent check, which are no longer published, were replaced with a statement that we keep them in our working repository. On 17 December the project's previous web address in one link was replaced with the current one. The rules and the outcome have not changed.

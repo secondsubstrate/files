@@ -70,3 +70,5 @@ The table of answers is filled in twice, independently: by reader A (the AI mode
 ## Stop rules (from the task)
 
 (a) a published analysis of these laws as applied to a preserved brain, a connectome or an emulation is found: no page; (b) fewer than four enacted texts are checked against primary sources: a registry record only; (c) all texts give the same answer to all four questions: a paragraph in section 7 of the essay and a registry record instead of a page; (d) ceiling: 2 working days, $0.
+
+*Note added 24 December 2026.* On 11 December 2026 we rewrote the introduction of this file: it now says separately when the rules were fixed and when this file was added to the folder. We also removed a statement about our internal documents. On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. The reading rules did not change. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

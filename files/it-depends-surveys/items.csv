@@ -1,0 +1,4 @@
+id,study,item,main,locator,anchor,options,complete,routing,public_pairs,menu,strict,field,released
+A8a,pilot,Q6a,yes,SPSS Q6a and thesis A p.362,want your mind to be uploaded?,Yes=Y | No=R | Not sure=U,yes,Q6b Why did you give that answer? observed across all choices,yes,fail,fail,pass,fail
+A8b,website,dying,yes,JEET Fig.17 and thesis G p.422 Q31,would you want your mind to be uploaded?,Yes=Y | No=R | Not sure=U,appendix only,No qualifying field in appendix. Pooled routing unknown,unverified,unknown,unknown,unknown,fail
+A8b,website,robot,no,JEET Fig.5 and thesis G p.396 Q7,only choice,Yes=Y | No=R | Not sure=U,appendix only,No qualifying field in appendix. Pooled routing unknown,unverified,unknown,unknown,unknown,fail

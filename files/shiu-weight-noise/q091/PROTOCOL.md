@@ -130,3 +130,5 @@ Hard stop 2026-12-11 20:00 UTC (Q-030b window): unfinished work is committed and
    1e-12, in place of Q-080's log. If fewer than 8 new runs exist, the analysis uses those that exist (stated).
    The page paragraph "Which connections carry the loss?" changes only if the decision (any measure distinguishable or
    none) changes; the numbers in it are updated in any case.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

@@ -136,3 +136,5 @@ touched). Outputs in `results/`: `per_draw.csv` (one row per draw × comparison)
    were renamed from `spikes_mn9_left`/`spikes_mn9_right` to `spikes_mn9_720575940645521262`/`spikes_mn9_720575940660219265`
    (the old labels were the reverse of the authors'). The check in section 1 now reads the new names; it uses only their
    sum, so no number changes; `per_draw.csv` and `by_arm.csv` are byte-identical, and only provenance fields (time, commit, script hash) changed in `summary.json`.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

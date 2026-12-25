@@ -32,3 +32,5 @@ on both MN9 neurons. In A1–A8: Spearman ρ = +0.95, exact p = 0.0011 (1 of 10 
   result is best read as one of ten comparisons on eight draws." The three-step-path candidate stays a candidate.
 
 ## Changes after the commit
+
+*Note added 24 December 2026.* On 16 December 2026 we replaced a path to an internal folder with its public address and clarified which runs of arm A the folder held when this plan was written and which are published now. We did not note this here at the time. The planned runs, the analysis and the decision rule did not change. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

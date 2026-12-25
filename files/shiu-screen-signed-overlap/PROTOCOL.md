@@ -133,3 +133,5 @@ note and the result object of Q-083b; files in the published bundle.
   Both parts give the same outcome as before (part A supported; part B rule 3); intervals: model − S_frac_5 AP +0.17
   (−0.01 to +0.33), AUROC +0.09 (+0.03 to +0.16). No merged neurons exist, so the sign rule for merged neurons of
   section 3 is not used, and the sensitivity run of section 6 (103 types) is kept as fixed but no longer concerns merges.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

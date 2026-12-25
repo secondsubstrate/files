@@ -73,7 +73,7 @@ This table describes our working copy. A file that is not in `MANIFEST.sha256` i
 - The extraction was done by one model; the second model reviewed it for omissions but did not extract independently.
 - Verdicts were given by the model that extracted the premises; the independent review checked them.
 - Three sources were read through a text-extraction service rather than saved from the publisher (Wired, a post on X, one paper title); `sources/` says so in each file.
-- Bostrom's *Superintelligence* (2014) was not available to us; premises that rest on it have the verdict `no_source`.
+- Bostrom's *Superintelligence* (2014) was not available to us; the three checkable premises that rest on it have the verdict `no_source`.
 - The Singularity Summit workshop report is listed under 2012 (its date as a technical report); the workshop was held in October 2011.
 
 ## Note (12 December 2026)

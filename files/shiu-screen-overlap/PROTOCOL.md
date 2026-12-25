@@ -179,7 +179,7 @@ result object in `tools/result_objects.csv`; files in the published bundle; a ro
   touch MN9 and how much. Also post hoc and descriptive: of the 11 types with the highest O_frac_5, 2 are positive,
   and 6 of the 9 negatives make inhibitory direct connections onto MN9 (negative P1). No rule, constant or
   quantity of sections 3–5 changed.
-- 2026-12-09, after the independent check). **Error in `ids.py`, corrected.** `supervoxel_id` was
+- 2026-12-09, after the independent check (one pass for Q-083, Q-083b and Q-083c). **Error in `ids.py`, corrected.** `supervoxel_id` was
   read through a float (`int(float(v))`), which rounds 17-digit IDs; some 630 supervoxels were matched to the wrong 783
   neuron. With exact integers the 371 neurons map to **371 distinct** 783 IDs (65, not 70, changed ID; one still by
   `nucleus_id`): there are **no merged neurons** — the "merges" of section 1 (`OinkT` into `gnome`, three `weaver`
@@ -194,3 +194,5 @@ result object in `tools/result_objects.csv`; files in the published bundle; a ro
   independent re-check). The sensitivity run (b)
   is kept as fixed (the 103 types without `gnome`, `OinkT`, `weaver`), but it no longer tests anything about merges.
   A test of exact parsing was added (`test_q083b.py`, `TestExactIds`).
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. On 12 December, with the name of a tool, the entry of 9 December also lost the statement that Q-083, Q-083b and Q-083c shared one pass of the independent check. We did not note this here at the time. No rule, number or result changed. On 24 December 2026 we put this statement back and repaired the sentence. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

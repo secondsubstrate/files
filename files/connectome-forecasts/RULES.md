@@ -142,3 +142,5 @@ results, so both versions of every affected verdict are published (`results/sens
    connectome (June 2023) is counted under the 90% convention already in rule 3: it held 92% of the neurons of
    the final version. The alternative deadline for ECK23 was dropped: the second model read version 2 of
    that preprint and the sentence is not in it.
+
+*Note added 24 December 2026.* On 12 December 2026 we changed how this file refers to our AI tools, our team or our internal files. One of these changes, on 12 December, mistakenly replaced the reference to the second model's verdict file with a general reference to records in our working repository. The verdict file is still published: https://secondsubstrate.org/files/connectome-forecasts/checks/second_verdicts.csv (in this folder). We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

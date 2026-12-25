@@ -1,0 +1,41 @@
+P1. Row 'MSB>2 synapse' of Table S1 (Figure S4D).
+    Why: the preregistered definition (share of MSBs) missed the row by 1.17 percentage points.
+    Tried: the same count divided by the number of MSBs plus MSSs in the block.
+    control      T1   2_1  MSBs>2:  1  MSBs: 196  MSSs: 102  ours 0.336%  Table S1 0.34%
+    control      T2   2_1  MSBs>2:  1  MSBs: 198  MSSs:  29  ours 0.441%  Table S1 0.44%
+    control      T1   2_2  MSBs>2:  2  MSBs: 167  MSSs:  89  ours 0.781%  Table S1 0.78%
+    control      T1   1_2  MSBs>2:  2  MSBs: 146  MSSs:  61  ours 0.966%  Table S1 0.97%
+    control      T1   1_1  MSBs>2:  4  MSBs: 152  MSSs:  58  ours 1.905%  Table S1 1.90%
+    control      T2   1_1  MSBs>2:  3  MSBs: 129  MSSs:  20  ours 2.013%  Table S1 2.01%
+    conditioned  E62  2_2  MSBs>2:  8  MSBs: 512  MSSs:  50  ours 1.423%  Table S1 1.07%
+    conditioned  E62  1_1  MSBs>2: 12  MSBs: 496  MSSs:  60  ours 2.158%  Table S1 2.16%
+    conditioned  E62  2_1  MSBs>2: 15  MSBs: 562  MSSs:  82  ours 2.329%  Table S1 2.33%
+    conditioned  E61  1_1  MSBs>2: 12  MSBs: 352  MSSs: 140  ours 2.439%  Table S1 2.44%
+    conditioned  E62  1_2  MSBs>2: 13  MSBs: 444  MSSs:  63  ours 2.564%  Table S1 2.56%
+    conditioned  E61  2_1  MSBs>2: 17  MSBs: 406  MSSs: 157  ours 3.020%  Table S1 3.02%
+    largest deviation: 0.3535 percentage point (11 of 12 blocks within 0.005; block E62 2_2: 8 in the file, 6/562 = 1.07% matches the table)
+    MSBs with more than two synapses, all blocks: control 13, conditioned 77
+
+P2. How uncertain the spread between animals is when there are two animals per group (MSB share).
+    Why: the preregistered planning number came out as 2 animals per group, which reads as more certain than it is.
+    s_a = 0.201 percentage point, df = 2; 95% interval 0.104 to 1.261
+    animals per group for power 0.8 at delta = 1.74, s_a = 0.201 (point): 2
+    animals per group for power 0.8 at delta = 1.74, s_a = 1.261 (upper end): 10
+    for comparison, PSD size: delta/s_a = 0.451; without C8 and E0: -0.137
+
+P3. Share of rows flagged `inhibitory` = 1 per block (the column that reproduces the 'Shaft synapse' row of S6E).
+    Why: the block table shows the flag for T2 as well, the control animal that Figure S6E leaves out.
+    Caveat: T2 has no mitochondria columns, and the article's shaft/spine rule uses postsynaptic mitochondria;
+    whether the flag in T2 was produced by the same rule is unknown.
+    conditioned  E61  1_1   21.45%
+    conditioned  E61  2_1   20.93%
+    conditioned  E62  1_1   12.61%
+    conditioned  E62  1_2   12.85%
+    conditioned  E62  2_1   12.89%
+    conditioned  E62  2_2   12.06%
+    control      T1   1_1   25.96%
+    control      T1   1_2   23.00%
+    control      T1   2_1   30.18%
+    control      T1   2_2   25.48%
+    control      T2   1_1   10.11%   (not in Figure S6E)
+    control      T2   2_1    9.45%   (not in Figure S6E)

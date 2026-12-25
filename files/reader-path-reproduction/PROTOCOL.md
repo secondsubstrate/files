@@ -62,3 +62,5 @@ As in the task entry: (a) everything reproduces at once - only the dated paragra
 - `runs/<bundle>/pass<N>.md` - coder B's journal of each pass; `runs/<bundle>/pass<N>.csv` - numbers obtained;
 - `results.csv` - bundle, number on the page, number on reproduction, outcome (published in `/files/`);
 - `log.md` - what was done, in order, with every fix.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. On 17 December, in "The reader's path", the project's previous web address was replaced with a description that gives the current one. We did not note this here at the time. No rule, number or result changed, and the list of what is reproduced is as it was. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

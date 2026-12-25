@@ -40,3 +40,5 @@ As Q-084c: atlas positions, optical mixing, correlation not causation; in additi
 ## Changes after the commit
 
 - 2026-12-09, after the segment count (`segments.py`, `results/segments.csv`; archive SHA-256 checked, equal to section 1). **Stopped by kill criterion (a).** Dt = 0.5 s in all 113 recordings; the first stimulation comes 19.0 to 107.0 s after the start (median 21.5 s; 90th percentile 40 s); 32 recordings have at least 30 s, 5 at least 60 s, **none reaches 120 s**. No label was counted, no trace read, no correlation computed. The label-confidence threshold of section 3 was therefore never needed. The rule is not relaxed after seeing the lengths: correlations over 20–40 s of smoothed, photobleaching-corrected traces would not be comparable with the 385–800 s of the Flavell recordings, and the coordinator closed the Q-084 line with this task.
+
+*Note added 24 December 2026.* On 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. No rule, number or result changed. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

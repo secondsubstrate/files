@@ -1,0 +1,81 @@
+figure,item,group,order_in_table,value,unit
+4F,MSB synapse,control,1,4.61,%
+4F,MSB synapse,control,2,4.57,%
+4F,MSB synapse,control,3,6.04,%
+4F,MSB synapse,control,4,5.17,%
+4F,MSB synapse,control,5,4.07,%
+4F,MSB synapse,control,6,5.70,%
+4F,MSB synapse,conditioned,1,6.61,%
+4F,MSB synapse,conditioned,2,6.15,%
+4F,MSB synapse,conditioned,3,7.82,%
+4F,MSB synapse,conditioned,4,6.99,%
+4F,MSB synapse,conditioned,5,6.39,%
+4F,MSB synapse,conditioned,6,6.72,%
+4G,MSS synapse,control,1,1.75,%
+4G,MSS synapse,control,2,1.91,%
+4G,MSS synapse,control,3,3.15,%
+4G,MSS synapse,control,4,2.75,%
+4G,MSS synapse,control,5,0.62,%
+4G,MSS synapse,control,6,0.83,%
+4G,MSS synapse,conditioned,1,0.80,%
+4G,MSS synapse,conditioned,2,0.86,%
+4G,MSS synapse,conditioned,3,1.13,%
+4G,MSS synapse,conditioned,4,0.68,%
+4G,MSS synapse,conditioned,5,2.50,%
+4G,MSS synapse,conditioned,6,2.57,%
+S4D,MSB>2 synapse,control,1,1.90,%
+S4D,MSB>2 synapse,control,2,0.97,%
+S4D,MSB>2 synapse,control,3,0.34,%
+S4D,MSB>2 synapse,control,4,0.78,%
+S4D,MSB>2 synapse,control,5,2.01,%
+S4D,MSB>2 synapse,control,6,0.44,%
+S4D,MSB>2 synapse,conditioned,1,2.16,%
+S4D,MSB>2 synapse,conditioned,2,2.56,%
+S4D,MSB>2 synapse,conditioned,3,2.33,%
+S4D,MSB>2 synapse,conditioned,4,1.07,%
+S4D,MSB>2 synapse,conditioned,5,2.44,%
+S4D,MSB>2 synapse,conditioned,6,3.02,%
+S3J,vesicle cloud area,control,1,0.660,um2
+S3J,vesicle cloud area,control,2,0.622,um2
+S3J,vesicle cloud area,control,3,0.657,um2
+S3J,vesicle cloud area,control,4,0.665,um2
+S3J,vesicle cloud area,control,5,0.469,um2
+S3J,vesicle cloud area,control,6,0.442,um2
+S3J,vesicle cloud area,control,7,0.470,um2
+S3J,vesicle cloud area,conditioned,1,0.597,um2
+S3J,vesicle cloud area,conditioned,2,0.601,um2
+S3J,vesicle cloud area,conditioned,3,0.558,um2
+S3J,vesicle cloud area,conditioned,4,0.617,um2
+S3J,vesicle cloud area,conditioned,5,0.680,um2
+S3J,vesicle cloud area,conditioned,6,0.656,um2
+S3J,vesicle cloud area,conditioned,7,0.862,um2
+S6E,shaft synapse,control,1,25.96,%
+S6E,shaft synapse,control,2,23.00,%
+S6E,shaft synapse,control,3,30.18,%
+S6E,shaft synapse,control,4,25.48,%
+S6E,shaft synapse,conditioned,1,12.61,%
+S6E,shaft synapse,conditioned,2,12.85,%
+S6E,shaft synapse,conditioned,3,12.89,%
+S6E,shaft synapse,conditioned,4,12.06,%
+S6E,shaft synapse,conditioned,5,21.45,%
+S6E,shaft synapse,conditioned,6,20.93,%
+3D,PSD area with presynaptic mitochondria,pooled,1,0.225,um2
+3D,PSD area with presynaptic mitochondria,pooled,2,0.224,um2
+3D,PSD area with presynaptic mitochondria,pooled,3,0.238,um2
+3D,PSD area with presynaptic mitochondria,pooled,4,0.234,um2
+3D,PSD area with presynaptic mitochondria,pooled,5,0.174,um2
+3D,PSD area with presynaptic mitochondria,pooled,6,0.177,um2
+3D,PSD area with presynaptic mitochondria,pooled,7,0.177,um2
+3D,PSD area with presynaptic mitochondria,pooled,8,0.178,um2
+3D,PSD area with presynaptic mitochondria,pooled,9,0.221,um2
+3D,PSD area with presynaptic mitochondria,pooled,10,0.217,um2
+3D,PSD area without presynaptic mitochondria,pooled,1,0.119,um2
+3D,PSD area without presynaptic mitochondria,pooled,2,0.115,um2
+3D,PSD area without presynaptic mitochondria,pooled,3,0.121,um2
+3D,PSD area without presynaptic mitochondria,pooled,4,0.124,um2
+3D,PSD area without presynaptic mitochondria,pooled,5,0.107,um2
+3D,PSD area without presynaptic mitochondria,pooled,6,0.107,um2
+3D,PSD area without presynaptic mitochondria,pooled,7,0.108,um2
+3D,PSD area without presynaptic mitochondria,pooled,8,0.107,um2
+3D,PSD area without presynaptic mitochondria,pooled,9,0.126,um2
+3D,PSD area without presynaptic mitochondria,pooled,10,0.123,um2

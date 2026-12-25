@@ -1,0 +1,13 @@
+study,group,occasion,asked,same,doubt,changed
+A3,NVVE,spring 2007,2221,1815,30,22
+A3,NVVE,autumn 2008,2063,1711,34,23
+A3,NVVE,spring 2010,1885,1797,25,22
+A3,NVVE,autumn 2011,1645,1561,25,25
+A3,NPV,spring 2007,725,550,9,4
+A3,NPV,autumn 2008,597,495,8,5
+A3,NPV,spring 2010,554,527,6,6
+A3,NPV,autumn 2011,482,462,7,2
+B1,permit,T2,840,553,,27
+B1,restrict,T2,840,136,,448
+C2,checkbox,registered at start,311,,,4
+C2,yes/no,registered at start,355,,,2

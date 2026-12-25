@@ -1,0 +1,12 @@
+ok   t01_article_p_values
+ok   t02_permutation_floor
+ok   t03_shift_in_synapses_not_in_animals
+ok   t04_known_shift
+ok   t05_reml_equals_anova_when_balanced
+ok   t06_reml_boundary
+ok   t07_bootstrap_enumeration
+ok   t08_synapse_numbers
+ok   t09_animals_for_power
+ok   t10_msb_shares
+ok   t11_rerun_is_identical
+11 of 11 passed

@@ -107,3 +107,5 @@ The table is filled in twice, independently: by reader A (the AI model that wrot
 - On ORS 692: only the texts of the statute and rules and trade notes on natural organic reduction; no analysis as applied to brain preservation was found.
 
 No work brings together the stages "in life → death → preservation → scan → model" for the law of the United States or Oregon. Criterion (a) is not met; the works are named on the page as earlier work.
+
+*Note added 24 December 2026.* On 11 December 2026 we rewrote the introduction of this file: it now says separately when the rules were fixed and when this file was added to the folder. We also removed a statement about our internal documents. On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. We did not note this here at the time. The reading rules did not change. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

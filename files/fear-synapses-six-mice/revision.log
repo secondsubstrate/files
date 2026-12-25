@@ -1,0 +1,67 @@
+Author's revision after review.md. Not preregistered; see the header of revision.py.
+
+R1. Coverage: which rows carry which fields (review, correction 4).
+    rows: 167498; usable PSD area: 167498; usable volume: 167498
+    rows with MSB and MSS fields: 162993 (control 52703 + conditioned 110290)
+    no MSB/MSS columns at all: C8 (control), sheet 1, 2885 rows
+    no MSB/MSS columns at all: E0 (conditioned), sheet 1, 1620 rows
+    rows without MSB/MSS fields: 4505 (2.69% of rows)
+    invalid MSB values inside the sheets that have the column: 0
+
+R2. Limit of the pair-ordering probability, P(inf) = Phi(|shift| / (tau * sqrt 2)) (review, correction 1).
+    Model: direction known in advance, Gaussian animal offsets with SD tau, independent noise within
+    an animal, parameters held at the stated values. A limit of a formula, not an observed accuracy.
+    s_w = 0.660446; tau = 0.258976 (0.392 in units of s_w), held at its point estimate:
+      zero shift                 shift/s_w = +0.000   limit = 0.5000
+      point estimate             shift/s_w = +0.177   limit = 0.6252
+      lower end of the interval  shift/s_w = -0.712   limit = 0.9004
+      upper end of the interval  shift/s_w = +1.066   limit = 0.9727
+    (the three non-zero rows equal size.P_ceiling.point/.lo/.hi of results.csv; preregistered)
+    Not preregistered: the same limit with tau at the ends of its own interval.
+    A grid over two separate intervals, not a joint region; no joint uncertainty was propagated.
+    Its four corners are the two ends of the shift interval crossed with the two ends of the tau interval;
+    the zero-shift and point rows and the tau-point column are inside the grid, not corners.
+                                      tau lower end (0.23)        tau point (0.39)    tau upper end (1.13)
+      zero shift                                    0.5000                  0.5000                  0.5000
+      point estimate                                0.7028                  0.6252                  0.5442
+      lower end of the interval                     0.9839                  0.9004                  0.6725
+      upper end of the interval                     0.9993                  0.9727                  0.7482
+    four corners: 0.6725 to 0.9993; whole grid, zero shift included: 0.5000 to 0.9993
+
+R3. MSB share: GLS refit with the animal/block variance ratio held fixed (review, correction 3).
+    Not preregistered. The REML estimate of the ratio is 0 (boundary); the values 0.10 and 0.25 are
+    the reviewer's illustrations (second-impl/comparison.log), not estimates. Multiplier t(0.975; 2).
+    The ratio 0.01 was added after the recheck (recheck.md): a small positive ratio that still excludes zero.
+    ratio 0.00: difference 1.7563, SE 0.3873, nominal interval [0.0899, 3.4227]
+    ratio 0.01: difference 1.7558, SE 0.3934, nominal interval [0.0630, 3.4486]
+    ratio 0.10: difference 1.7520, SE 0.4438, nominal interval [-0.1574, 3.6614]
+    ratio 0.25: difference 1.7481, SE 0.5146, nominal interval [-0.4661, 3.9624]
+    (ratio 0 equals msb.M1.lo/.hi of results.csv)
+    the lower end reaches zero at ratio 0.03422, i.e. animal SD / block SD = 0.1850
+    (a crossing point of the nominal interval, not an estimate of the true ratio: below it, any fixed
+    positive ratio still excludes zero; the REML estimate itself is 0)
+
+R4. MSS share with synapses pooled as independent units (review, 'Reporting scope').
+    PREREGISTRATION.md words the pooled chi-square for 'shares' in the plural; the first run printed it
+    for MSB only. Delivered late, after the results were seen; not in result_keys.txt.
+    control      synapses on an MSS: 722 of 52703 = 1.370% (no 0.75 correction)
+    conditioned  synapses on an MSS: 1109 of 110290 = 1.006% (no 0.75 correction)
+    chi-square (2 x 2, uncorrected) 42.635, p = 6.6e-11; sign: conditioned lower
+    the share of MSBs with more than two synapses counts boutons, not synapses: no pooled test is given
+
+R5. Animals per group for power 0.8 at the ends of the interval for the difference (review, 'Reporting scope').
+    PREREGISTRATION.md says the planning numbers are repeated at the interval ends; the first run gave
+    them at the point estimates only. Delivered late. s_a is held at its point estimate; planning numbers.
+    PSD size (ln area); s_a = 0.259
+      point                      difference +0.1169, |difference|/s_a =   0.451: 79
+      lower end                  difference -0.4702, |difference|/s_a =   1.816: 6
+      upper end                  difference +0.7039, |difference|/s_a =   2.718: 4
+      zero, inside the interval  difference +0.0000, |difference|/s_a =   0.000: unbounded
+    MSB share (points); s_a = 0.2007
+      point                      difference +1.7359, |difference|/s_a =   8.649: 2
+      lower end                  difference +0.0899, |difference|/s_a =   0.448: 80
+      upper end                  difference +3.4227, |difference|/s_a =  17.054: 2
+
+R6. One animal against two (the design of Figure S6E): a correction to RULE.md, no data used.
+    assignments of 3 animals into 1 + 2: 3; an exact test by animal exists, its smallest p is 1/3
+    (RULE.md said such a test was impossible; it is possible and very coarse). No S6E comparison is computed.

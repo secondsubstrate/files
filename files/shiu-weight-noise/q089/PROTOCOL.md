@@ -198,3 +198,5 @@ result files).
    - **What goes to the page:** the arm-A row of the table and the arm-A sentences of "Does the model still
      suppress?" are replaced by the 16-run counts and sentences; the earlier 8-run counts stay visible as the A1–A8
      part.
+
+*Note added 24 December 2026.* On 12 and 16 December 2026 we changed how this file refers to our AI tools, our team or our internal files. On 12 December the words "pass 1" were also removed from the entry of 10 December: it followed the first pass of the independent check. We did not note this here at the time. These edits did not change any rule, numerical result or conclusion. What was edited in each file: https://secondsubstrate.org/files/protocol-notes/README.md

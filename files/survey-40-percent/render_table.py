@@ -21,7 +21,9 @@ def rows():
         tag = "exact" if c["exact"] == "1" else "; ".join(l for k, l in LABELS if c[k] == "1")
         who = r["outlet"] + (" (quoting the first author)" if r["author_text"] == "quote" else "")
         passage = r["passage"].replace("|", "\\|")
-        out.append(f"| {r['date']} | [{who}]({r['url']}) | “{passage}” | {tag} |")
+        # Wisevoter returned HTTP 410 on 18 December 2026. Keep the address in the CSV.
+        source = who if r["id"] == "C31" else f"[{who}]({r['url']})"
+        out.append(f"| {r['date']} | {source} | “{passage}” | {tag} |")
     return out
 
 
