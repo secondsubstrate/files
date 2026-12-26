@@ -60,3 +60,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (25 December 2026): the GitHub link for RELIC returned 404
+
+Work C71 (RELIC): on 25 December 2026 the GitHub address in column `code` of `census.csv` returned HTTP 404. The code is still public: the archive in the Zenodo record <https://doi.org/10.5281/zenodo.24898025> carries the commit we recorded on 6 December 2026 (`1aa5c07496c7`). We added this to column `note` and kept the GitHub URL we used on 6 December in column `code`. No classifications, counts or results changed.

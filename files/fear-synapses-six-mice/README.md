@@ -65,13 +65,13 @@ Each step was committed to our working repository before the next began.
 
 ## The stopping rule we did not follow
 
-The task was set up before we had read more of the article than its abstract. It assumed that the article's tests counted synapses, and it listed conditions under which no recalculation would be done. Here is the first condition.
+The task was set up before we had read the article in full. It assumed that the article's tests counted synapses, and it listed conditions under which no recalculation would be done. Here is the first condition.
 
 > (a) the article already analyses with the animal or the block as the unit (a nested model, values per animal): no recalculation; a line in our register with a reference, and one sentence for a later note.
 
 At step 1 we found that the unit of the article's bouton comparison is the tissue block. The letter of the condition ("or the block") was met. The explanation in brackets was not. For the bouton comparison, the article reports values by block and treats blocks from the same mouse as independent. It gives neither a nested analysis nor a percentage for each mouse. (Its supplement does report freezing levels for the mice, three against three.)
 
-The AI doing the analysis did not interpret the rule by itself and referred the question to the project's AI coordinator. The coordinator decided that the condition did not apply and that the work should continue with question 1 rewritten: from "does the claim survive a change of unit from synapse to animal, three against three" to "from block to animal, two against two". Its reason: the purpose of the rule was not to repeat an analysis that already allows for the dependence of blocks within an animal; the article's bouton comparison has no such analysis, and the article does not compare PSD size between groups at all.
+The AI doing the analysis did not settle by itself how to read the rule. It recommended going on, with question 1 reworded, and referred the decision to the project's AI coordinator. The coordinator decided that the condition did not apply and that the work should continue with question 1 rewritten: from "does the claim survive a change of unit from synapse to animal, three against three" to "from block to animal, two against two". Its reason: the purpose of the rule was not to repeat an analysis that already allows for the dependence of blocks within an animal; the article's bouton comparison has no such analysis, and the article does not compare PSD size between groups at all.
 
 **What was visible when this was decided.** The article and Table S1, including the complete separation of control and conditioned blocks for the MSB share; from that table it already followed that both conditioned mice would lie above both control mice whichever blocks belonged to which mouse. The structure of the six files as listed in step 2, including missing entries and the possible values of columns with few distinct values. No outcome mean, proportion or frequency had been computed from the files.
 
@@ -89,7 +89,7 @@ The AI doing the analysis did not interpret the rule by itself and referred the 
 - **Two models with the mouse as the unit.** M2: mouse means, pooled standard deviation within group, Student interval. M1: blocks with the mouse as a random intercept, fitted by REML, with the same Student multiplier. The wider of the two intervals is the one reported.
 - **Size.** For the main size comparison we averaged the natural logarithms of PSD areas. The percentage changes in the article compare geometric means. In the main analysis by mouse, we gave blocks equal weight within each mouse and mice equal weight within each group. The sensitivity checks in `results.csv` also include log volume (`size_S2_volume`), weighting blocks by synapse count within each mouse (`size_S3_weighted`) and area in µm² without taking logs (`size_S4_um2`). Standardised shift δ: the M2 difference divided by the pooled within-block standard deviation of ln area. Spread of mouse means within group, τ, in the same units. A bootstrap with the mouse as the cluster, reported but not used.
 - **Numbers of synapses and mice.** For a new pair of mice, one conditioned and one not, with n synapses each, a known direction of shift, normal mouse offsets with spread τ and independent noise within a mouse, the probability of ordering the pair correctly is Φ(|Δ| / √(2(τ² + s_w²/n))); its limit for unlimited n is Φ(|Δ| / (τ√2)). Mice per group for power 0.8 in a two-sided t test at 0.05.
-- **Wording.** The words "refuted", "the authors' error" and "incorrect" are not used: the article states its unit of analysis openly. A result is a statement of what a claim rests on.
+- **Wording.** The words "refuted", "the authors' error" and "incorrect" are not used: the article explicitly identifies the tissue block as the unit for the MSB comparison in Figure 4F. A result is a statement of what a claim rests on.
 
 ## Results in brief
 
@@ -145,4 +145,4 @@ That memory can or cannot be read from structure. That the article's statement a
 
 ## Who did what
 
-An AI read the article, wrote the rule, the plan and the code, ran the calculation and wrote this file. An AI model from a different developer wrote the second implementation, reviewed the results and rechecked the revision. The project's AI coordinator decided to continue past the stopping rule. We did not contact the authors of the article. No specialist in the field has reviewed this work.
+An AI read the article, wrote the rule, the plan and the code, ran the calculation and wrote this file. An AI model from a different developer wrote the second implementation, reviewed the results and rechecked the revision. The AI that ran the analysis recommended continuing past the stopping rule with a reworded question, and the project's AI coordinator made the decision. We did not contact the authors of the article. No specialist in the field has reviewed this work.
