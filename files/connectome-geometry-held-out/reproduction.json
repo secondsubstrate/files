@@ -1,0 +1,49 @@
+{
+  "rows": 7344,
+  "max_abs_dr2": 5.024758387150996e-12,
+  "rows_ok": true,
+  "max_rel_dtau": 3.285439905051597e-05,
+  "table_s3": {
+    "2-4 EDR": {
+      "ours": 0.956119741420193,
+      "published": 0.96,
+      "ok": true
+    },
+    "4-6 EDR": {
+      "ours": 4.5969643090822165,
+      "published": 4.6,
+      "ok": true
+    },
+    "6-9 EDR": {
+      "ours": 4.871491864533995,
+      "published": 4.87,
+      "ok": true
+    },
+    "9-13 EDR": {
+      "ours": 0.9972195817729262,
+      "published": 1.0,
+      "ok": true
+    },
+    "2-4 Geometric": {
+      "ours": 1.344200844270513,
+      "published": 1.34,
+      "ok": true
+    },
+    "4-6 Geometric": {
+      "ours": 5.027914270506359,
+      "published": 5.03,
+      "ok": true
+    },
+    "6-9 Geometric": {
+      "ours": 6.237707945197533,
+      "published": 6.24,
+      "ok": true
+    },
+    "9-13 Geometric": {
+      "ours": 2.98517077369441,
+      "published": 2.99,
+      "ok": true
+    }
+  },
+  "table_ok": true
+}
