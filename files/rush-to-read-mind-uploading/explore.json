@@ -1,0 +1,226 @@
+{
+ "days_with_R": 4155,
+ "clusters_R_ge_1.5": [
+  {
+   "first": "2020-05-01",
+   "last": "2020-05-01",
+   "max_day": "2020-05-01",
+   "max_R": 1.5125
+  },
+  {
+   "first": "2024-11-20",
+   "last": "2024-11-26",
+   "max_day": "2024-11-23",
+   "max_R": 1.8609
+  }
+ ],
+ "extra_events": [
+  {
+   "id": "X01",
+   "list": "fiction",
+   "date": "2024-11-22",
+   "event": "Pantheon season 1 on Netflix",
+   "raised_by": "author, after the count",
+   "a1": 1.8345,
+   "a1_target": 1.9436,
+   "a2": 1.1425,
+   "a3": 0.8863
+  },
+  {
+   "id": "X02",
+   "list": "fiction",
+   "date": "2025-02-21",
+   "event": "Pantheon season 2 on Netflix (worldwide)",
+   "raised_by": "independent review",
+   "a1": 1.1786,
+   "a1_target": 1.2322,
+   "a2": 1.0017,
+   "a3": 1.0673
+  },
+  {
+   "id": "X03",
+   "list": "fiction",
+   "date": "2025-08-12",
+   "event": "Alien: Earth premiere (US)",
+   "raised_by": "independent review",
+   "a1": 1.144,
+   "a1_target": 1.1406,
+   "a2": 1.1774,
+   "a3": 1.1375
+  },
+  {
+   "id": "X04",
+   "list": "fiction",
+   "date": "2018-04-22",
+   "event": "Westworld season 2 premiere",
+   "raised_by": "independent review",
+   "a1": 0.9471,
+   "a1_target": 0.9708,
+   "a2": 1.0864,
+   "a3": 1.1354
+  },
+  {
+   "id": "X05",
+   "list": "fiction",
+   "date": "2019-06-05",
+   "event": "Black Mirror series 5 ('Rachel, Jack and Ashley Too')",
+   "raised_by": "independent review",
+   "a1": 1.0314,
+   "a1_target": 1.0314,
+   "a2": 1.0886,
+   "a3": 0.8631
+  },
+  {
+   "id": "X06",
+   "list": "fiction",
+   "date": "2023-01-20",
+   "event": "JUNG_E (Netflix film)",
+   "raised_by": "independent review",
+   "a1": 1.1285,
+   "a1_target": 1.1351,
+   "a2": 0.96,
+   "a3": 1.1289
+  },
+  {
+   "id": "X07",
+   "list": "fiction",
+   "date": "2018-09-18",
+   "event": "Transference (game)",
+   "raised_by": "independent review",
+   "a1": 1.0192,
+   "a1_target": 1.0276,
+   "a2": 1.1578,
+   "a3": 0.9738
+  },
+  {
+   "id": "X08",
+   "list": "science",
+   "date": "2022-11-29",
+   "event": "preprint: 86-billion-neuron 'digital twin brain' simulation",
+   "raised_by": "independent review",
+   "a1": 1.1059,
+   "a1_target": 1.0941,
+   "a2": 1.069,
+   "a3": 1.0341
+  },
+  {
+   "id": "X09",
+   "list": "science",
+   "date": "2023-06-27",
+   "event": "FlyWire whole-brain preprint",
+   "raised_by": "independent review",
+   "a1": 0.9812,
+   "a1_target": 0.9723,
+   "a2": 1.0192,
+   "a3": 1.1509
+  },
+  {
+   "id": "X10",
+   "list": "science",
+   "date": "2021-06-01",
+   "event": "H01 data release",
+   "raised_by": "independent review",
+   "a1": 0.9314,
+   "a1_target": 0.9222,
+   "a2": 0.8642,
+   "a3": 1.292
+  }
+ ],
+ "other_dates": {
+  "S11 on 2026-09-03 (HHMI page as displayed, Cell)": {
+   "date": "2026-09-03",
+   "a1": 1.1036,
+   "a1_target": 1.0467,
+   "a2": 1.0751,
+   "a3": 1.9913
+  },
+  "The Amazing Digital Circus pilot": {
+   "date": "2023-10-13",
+   "a1": 1.0424,
+   "a1_target": 1.0525,
+   "a2": 1.0821,
+   "a3": 1.0174
+  },
+  "vitrification PNAS": {
+   "date": "2026-03-03",
+   "a1": 1.1203,
+   "a1_target": 1.0992,
+   "a2": 0.9124,
+   "a3": 1.8546
+  }
+ },
+ "extended_comparison": {
+  "excluded_cross_pairs": [
+   "F11",
+   "S08"
+  ],
+  "main": [
+   {
+    "threshold": 1.5,
+    "n_science": 14,
+    "k_science": 0,
+    "p_science": 0.0,
+    "n_undefined": 0,
+    "n_fiction": 18,
+    "k_fiction": 2,
+    "p_fiction": 0.1111111111111111,
+    "diff_pp": 0.1111111111111111,
+    "reading": "not distinguished",
+    "fisher_p": 0.49193548387096775,
+    "p0": 0.0,
+    "median_R_science": 1.0067532165946007,
+    "median_R_fiction": 1.1413878094447294
+   },
+   {
+    "threshold": 1.25,
+    "n_science": 14,
+    "k_science": 2,
+    "p_science": 0.14285714285714285,
+    "n_undefined": 0,
+    "n_fiction": 18,
+    "k_fiction": 3,
+    "p_fiction": 0.16666666666666666,
+    "diff_pp": 0.023809523809523808,
+    "reading": "not distinguished",
+    "fisher_p": 1.0,
+    "p0": 0.018,
+    "median_R_science": 1.0067532165946007,
+    "median_R_fiction": 1.1413878094447294
+   },
+   {
+    "threshold": 2.0,
+    "n_science": 14,
+    "k_science": 0,
+    "p_science": 0.0,
+    "n_undefined": 0,
+    "n_fiction": 18,
+    "k_fiction": 0,
+    "p_fiction": 0.0,
+    "diff_pp": 0.0,
+    "reading": "not distinguished",
+    "fisher_p": 1.0,
+    "p0": 0.0,
+    "median_R_science": 1.0067532165946007,
+    "median_R_fiction": 1.1413878094447294
+   }
+  ],
+  "verdict": "not distinguished"
+ },
+ "a1_daily_2024_11_19_to_12_01": {
+  "2024-11-19": 389,
+  "2024-11-20": 443,
+  "2024-11-21": 358,
+  "2024-11-22": 537,
+  "2024-11-23": 612,
+  "2024-11-24": 746,
+  "2024-11-25": 776,
+  "2024-11-26": 998,
+  "2024-11-27": 742,
+  "2024-11-28": 722,
+  "2024-11-29": 656,
+  "2024-11-30": 538,
+  "2024-12-01": 605
+ },
+ "a1_total_views": 2323595,
+ "a1_target_total_views": 1859181
+}

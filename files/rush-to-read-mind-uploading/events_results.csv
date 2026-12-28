@@ -1,0 +1,25 @@
+id,list,date,event,R,R_raw,R_target_only,R_digital_immortality,R_connectome,known_in_advance,break,overlap,cross_pair
+S01,science,2016-02-09,Small Mammal Brain Preservation Prize awarded (whole rabbit brain; aldehyde-stabilized cryopreservation),1.0224,0.9959,1.0364,1.0241,1.2425,False,False,,False
+S02,science,2018-03-13,Large Mammal Brain Preservation Prize (pig brain) and press on Nectome's 'mind-uploading service',1.2516,1.2481,1.3116,1.2876,1.5393,True,False,,False
+S03,science,2020-01-21,Hemibrain connectome of about a third of the fly brain posted (preprint and data),1.1672,1.1959,1.218,0.97,1.7686,False,False,,False
+S04,science,2021-07-29,MICrONS cubic millimetre of mouse cortex released with recorded activity,0.896,0.8977,0.8908,1.0351,0.9362,False,True,,False
+S05,science,2023-03-10,Connectome of a whole larval fruit-fly brain (Winding et al. Science),0.9787,1.0131,0.9894,0.9144,1.7758,False,False,,False
+S06,science,2024-05-10,H01: a cubic millimetre of human cortex at synaptic resolution (Science),1.1394,1.0756,1.0827,1.1357,1.3998,False,True,,False
+S07,science,2024-10-02,FlyWire whole adult fly brain connectome and whole-brain fly model (Nature),0.9911,0.9944,1.0036,1.0775,3.0822,False,False,,False
+S08,science,2025-04-09,MICrONS Nature papers: mouse cortex wiring plus activity,1.4265,1.3501,1.4899,1.2702,1.1292,False,True,F11,True
+S09,science,2026-03-08,Eon Systems announces it has 'uploaded a fruit fly',1.3727,1.3268,1.3834,1.1766,3.4667,False,False,,False
+S10,science,2026-06-08,BANC: female fly brain with nerve cord (Nature),0.9759,0.9896,1.0049,0.8975,0.9912,False,False,,False
+S11,science,2026-08-24,Complete male fly central nervous system (Berg et al. Cell; HHMI announcement),1.0627,1.0768,1.0567,1.1824,0.9846,False,False,,False
+S12,science,2026-11-03,Nectome says it plans to open human brain preservation in January 2027,0.9312,0.9406,0.9218,0.9202,0.889,False,True,,False
+F01,fiction,2015-09-22,SOMA (video game) released,1.051,1.0189,1.1083,1.2644,0.973,False,True,,False
+F02,fiction,2016-10-21,Black Mirror series 3 released (incl. 'San Junipero'),1.1546,1.1563,1.2332,1.1712,1.0138,False,False,,False
+F03,fiction,2017-12-29,Black Mirror series 4 released (incl. 'USS Callister' and 'Black Museum'),1.1387,1.2066,1.2344,0.9136,0.8028,True,False,,False
+F04,fiction,2018-02-02,Altered Carbon season 1 released,1.1612,1.1355,1.1204,0.8323,0.8427,False,False,,False
+F05,fiction,2020-02-27,Altered Carbon season 2 released,1.0607,1.0371,1.0493,1.0648,1.0176,False,False,,False
+F06,fiction,2020-05-01,Upload season 1 released,1.5125,1.3756,1.5611,1.2808,0.8627,True,True,,False
+F07,fiction,2020-12-10,Cyberpunk 2077 released,1.4756,1.4233,1.4819,1.8833,1.0008,True,False,,False
+F08,fiction,2022-03-11,Upload season 2 released,1.2469,1.2094,1.2691,0.9819,1.072,False,False,,False
+F09,fiction,2022-09-01,Pantheon season 1 premiered (AMC+),1.0416,1.0641,1.0587,0.8018,1.1285,False,False,,False
+F10,fiction,2023-10-20,Upload season 3 released,1.1974,1.2032,1.173,1.1547,1.0836,False,False,,False
+F11,fiction,2025-04-10,Black Mirror series 7 released (incl. 'USS Callister: Into Infinity'),1.4079,1.3447,1.4763,1.2951,1.0809,False,True,S08,True
+F12,fiction,2025-08-25,Upload season 4 (final) released,0.9848,0.9982,0.9831,1.1199,1.0502,False,False,,False
