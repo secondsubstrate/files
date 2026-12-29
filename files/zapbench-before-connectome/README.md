@@ -2,7 +2,7 @@
 
 A census of the works that report results on the Zebrafish Activity Prediction Benchmark (ZAPBench; Lueckmann et al., ICLR 2025, arXiv:2503.02618) and a recomputation of the benchmark's two naive baselines from the open data. Protocol: `PROTOCOL.md` (comparability rule and tolerance fixed before any number was tabulated; two dated amendments at the end). Page: https://secondsubstrate.org/articles/zapbench-before-connectome/
 
-Result in one paragraph: both naive baselines reproduce (largest difference from the authors' released numbers 2.01 × 10⁻⁸; tolerance 10⁻⁴). We found seven works other than the benchmark paper that report results on the recording; under the rule written in advance and amended once (A1, A2) none of their printed numbers can be placed in the benchmark's table as published, so there is no ranking. From the benchmark's own release, the best model is 10.4% (1 step) and 3.3% (32 steps) below the better naive baseline with 4 steps of context, and 8.4% and 14.5% with 256.
+Result in one paragraph: both naive baselines reproduce (largest difference from the authors' released numbers 2.01 × 10⁻⁸; tolerance 10⁻⁴). We found seven works other than the benchmark paper that report results on the recording; under the rule written in advance and amended once (A1, A2) none of their printed numbers can be placed in the benchmark's table as published, so there is no ranking. From the benchmark's own release, the best model is 10.4% (1 step) and 3.3% (32 steps) below the better naive baseline with 4 steps of context, and 8.4% and 14.5% with 256. Using only earlier frames in open loop and dark changes the 32-step figures to 5.1% and 14.9%.
 
 ## Get the files
 
@@ -47,14 +47,14 @@ What a reader can and cannot rerun from these files. The baselines and every tab
 | `results/main_table.csv` | Grand average over eight test conditions: baselines, best model of the benchmark paper, percentage below the better naive baseline |
 | `results/by_condition.csv` | The same per condition at 1 and 32 steps (the held-out condition included, marked) |
 | `results/conventions.csv` | Added after the census (A1): numbers of The Station and SimpleTES against baselines and the U-Net recomputed under each work's averaging |
-| `results/summary.json` | Every number the page and the registry entry quote; the recount of "53 of 120" |
+| `results/summary.json` | Original published comparisons and the recount of "53 of 120" |
 | `results/NOTICE.md` | Licences of the data the tables derive from |
 | `raw/` | SHA-256 of the downloaded data; arXiv metadata; citation lists from Semantic Scholar and OpenAlex |
 | `sources/fetch_log.csv`, `sources/saved_texts.csv` | When and how each source was fetched; SHA-256 of our saved copies |
 
 ## Columns
 
-`baselines.csv`: `baseline` (`mean`, `stimulus`, `last`, `mean_w128`), `context` (4 or 256), `condition` (nine names, or `grand average (8)`), `held_out` (1 for taxis), `steps_ahead` (1–32), `mae`, `n_windows` (test windows of the condition).
+`baselines.csv`: `baseline` (`mean`, `stimulus`, `last`, `mean_w128`), `context` (4 or 256), `condition` (nine names, or `grand average (8)`), `held_out` (1 for taxis), `steps_ahead` (1–32), `mae`, `n_windows` (test windows of the condition). The stimulus baseline is the released array. In taxis, open loop and dark it includes some of the data it is scored on. In turning this happens only for the first test frame at step 1. The files preserve the released comparisons. The [article](/articles/zapbench-before-connectome/) explains the recalculation.
 
 `main_table.csv`: `steps_ahead` is a step or `mean of steps 1-32`; `better_naive` names the lower of the two benchmark baselines; `best_published_comparable` is the benchmark-paper model with the lowest seed-averaged MAE; `third_party_comparable_results` is 0 in every row.
 
