@@ -1,0 +1,39 @@
+id,service,source,source_date,captured,location,company,product,records_outcome,records_evidence
+C01,HereAfter AI,A,2026-07-19,2026-12-21,"36-38,80-81,148-151","Wind-down reported, liquidation unknown",Closed per home page notice read on 19 July 2026. Closure date unknown,Unknown,Author says emailing support is the only way to retrieve recordings. No long-term deadline given
+C01,HereAfter AI,D,2026-12-02,2026-12-21,1011-1014,Unknown,Closed per directory. Website error on check date,Unknown,Unknown
+C01,HereAfter AI,O,2026-07-18,2026-12-21,"13-19,24,38,53,70","Counted as failing or failed, liquidation unknown","Closing, no new subscriptions",Unknown,"Users directed to request recordings by email. No guarantee of delivery, timing, format or original audio"
+C02,StoryFile,A,2026-07-19,2026-12-21,"46-53,86-89,154-157",Filed under Chapter 11 on 5 May 2024. Acquired by Key 7 Investment Company. Emerged in early 2025,Shift to enterprise customers. Waiting list for home app,Unknown,Unknown
+C02,StoryFile,D,2026-12-03,2026-12-21,1015-1018,Unknown,Shift to institutional customers including museums. Consumer sales ended,Unknown,Unknown
+C02,StoryFile,O,2026-07-18,2026-12-21,"13-18,24-29,37,43-46,53",Counts Chapter 11 filing on 5 May 2024 (24-22398) as failure but allows for continued operation,Interactive interviews sold before filing. Subsequent status unclear,Unknown,Author found no public account of what happened to recordings or voice models and no return procedure in the docket
+C03,Eternos / Uare.ai,A,2026-07-19,2026-12-21,"39-45,82-85,154-155",Renamed Uare.ai. Funding announced on 11 November 2025,Shift to personal AI for living users,Unknown,Unknown
+C03,Eternos / Uare.ai,D,2026-12-03,2026-12-21,1019-1021,Unknown,Shift to modelling business owners' knowledge,Unknown,Unknown
+C03,Eternos / Uare.ai,P,2026-08-28,2026-12-21,11-12 §5.2,Unknown,Voice model in a case reported in 2024. Current status unknown,Unknown,"Reports describe private family access and wife's power to delete model. Process untested, access after change unknown"
+C04,"You, Only Virtual",A,2026-07-19,2026-12-21,58-59,Reportedly described itself as pre-revenue and fundraising,Versona on a waiting list,Unknown,Unknown
+C04,"You, Only Virtual",D,2026-12-02,2026-12-21,1022-1025,Unknown,Shift to organizations,Unknown,Unknown
+C04,"You, Only Virtual",O,2026-07-18,2026-12-21,"41,56-61",Unknown,Paid subscription to build and converse with a persona,Unknown,"Reviewer found no published retention, shutdown or bankruptcy policy"
+C05,Seance AI,A,2026-07-19,2026-12-21,"56-58,62",Unknown,Brief simulated conversation described. Launch date unknown,Unknown,Unknown
+C05,Seance AI,D,2026-12-02,2026-12-21,1000-1008,Unknown,Listed as awaiting launch,Unknown,Unknown
+C06,Project December,D,2026-12-03,2026-12-21,987-997,Unknown,Listed as active,Unknown,Unknown
+C06,Project December,O,2026-07-18,2026-12-21,"39-41,56-61",Unknown,Paid messaging,Unknown,"Reviewer found no published retention, shutdown or bankruptcy policy"
+C06,Project December,P,2026-08-28,2026-12-21,12 §5.3,Unknown,Text simulation in a case reported in 2021. Current status unknown,Unknown,Access depended on external service. Export of interactive system undocumented
+C07,Afterlife AI,A,2026-07-19,2026-12-21,"24,130-138",Unknown,Publisher describes own operating service,Unknown,"Claims export of written data and memories. Export of original photos, audio and voice recordings still planned"
+C07,Afterlife AI,D,2026-12-03,2026-12-21,974-984,Unknown,Listed as active,Unknown,Unknown
+C07,Afterlife AI,O,2026-07-18,2026-12-21,"42,56-61,70",Unknown,Free and paid plans described,Unknown,Reviewer found no terms covering records on closure
+C08,Remento,A,2026-07-19,2026-12-21,"67,158-161",Unknown,Reported active in 2026,Unknown,Unknown
+C08,Remento,D,2026-12-02,2026-12-21,908-917,Unknown,Listed as active,Unknown,Unknown
+C09,Storii,A,2026-07-19,2026-12-21,"67,158-161",Unknown,Reported active in 2026,Unknown,Unknown
+C09,Storii,D,2026-12-05,2026-12-21,920-929,Unknown,Listed as active,Unknown,Unknown
+C10,StoryWorth,A,2026-07-19,2026-12-21,"67,158-161",Unknown,Reported active in 2026,Unknown,Unknown
+C10,StoryWorth,D,2026-12-04,2026-12-21,944-954,Unknown,Listed as active,Unknown,Unknown
+C11,Facebook legacy contact,A,2026-07-19,2026-12-21,105-107,Unknown,Account setting described without status,Unknown,Unknown
+C11,Facebook legacy contact,D,2026-12-05,2026-12-21,72-82,Unknown,Listed as active,Unknown,"After death, contact can request deletion but cannot read messages"
+C12,Google Inactive Account Manager,A,2026-07-19,2026-12-21,105-107,Unknown,Account setting described without status,Unknown,Unknown
+C12,Google Inactive Account Manager,D,2026-12-05,2026-12-21,85-95,Unknown,Listed as active,Unknown,Inactivity can trigger sharing of selected data with designated people
+C13,Everplans,D,2026-12-02,2026-12-21,391-400,Unknown,Listed as active,Unknown,Unknown
+C13,Everplans,L,Unknown,2026-12-21,102-106,Unknown,End-of-life planning listed without status,Unknown,Unknown
+C14,Legacy.com,D,2026-12-05,2026-12-21,815-824,Unknown,Listed as active,Unknown,Unknown
+C14,Legacy.com,L,Unknown,2026-12-21,162-166,Unknown,Obituaries and memorials listed without status,Unknown,Unknown
+C15,Meminto,D,2026-12-02,2026-12-21,886-895,Unknown,Listed as active,Unknown,Unknown
+C15,Meminto,L,Unknown,2026-12-21,202-206,Unknown,Life stories and family notifications listed without status,Unknown,Unknown
+C16,SafeBeyond,D,2026-12-05,2026-12-21,742-751,Unknown,Listed as active,Unknown,Unknown
+C16,SafeBeyond,L,Unknown,2026-12-21,252-256,Unknown,Deferred messages listed without status,Unknown,Unknown
