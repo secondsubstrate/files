@@ -34,11 +34,14 @@ PY=.venv/bin/python sh run_all.sh    # inputs (pinned, SHA-256 checked) -> tests
 | `stats.py` | Correlation, cluster bootstrap over stimulated neurons, distance intervals, wiring classes, verdict, distance-preserving edge swap |
 | `analysis.py` | Step 2 (reproduction with the authors' own functions) and step 4 (split by distance and wiring class) |
 | `test_q030.py` | Unit tests on synthetic data |
+| `rebuilt_map.py` | Later check, outside the protocol: rebuilds the measured maps from the public recordings and scores the same models on them |
 | `results/reproduction.csv` | Raw and relative correlations of the three published models (STAMs, correlation matrix) |
 | `results/by_distance.csv` | Connectome minus shuffled (and minus fully connected) by distance interval and wiring class, 95% cluster-bootstrap intervals, noise ceiling |
 | `results/wiring_by_distance.csv` | Fraction of directly connected pairs per interval, real and shuffled masks |
 | `results/exploratory_v3_*.csv` | Not pre-registered: the same on the earlier model release (the one behind the 92% figure) |
 | `results/summary.json` | Headline numbers and the verdict |
+| `results/rebuilt_map.csv` | The rows of `by_distance.csv` for `stams`, scored on the rebuilt maps; same columns |
+| `results/rebuilt_map.json` | How many pairs of the published held-out map the rebuilt one matches, the main differences with intervals, relative correlations, the verdict |
 | `results/step5_timing.txt` | Timing of one training step with the authors' code (why the refits were deferred) |
 
 ## Columns of `by_distance.csv`
@@ -56,3 +59,16 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (31 December 2026): the held-out map rebuilt from the recordings
+
+`rebuilt_map.py` builds the measured response maps again from the public recordings and scores the published models on them with the code of `analysis.py` and `stats.py`, unchanged. It is not part of `run_all.sh`. After `inputs.py`:
+
+```sh
+.venv/bin/python rebuilt_map.py    # a few minutes; downloads about 160 MB and needs about 2 GB of disk
+```
+
+- **Recordings.** `2025_creamer_lds.zip`, https://osf.io/download/2hdqk/ (the authors' OSF project `qxhjd`), SHA-256 `7a80fd4c241ba0023dfba17960dbe8d8411dfc6379d0b3cbac227b343e688f7d`. The script downloads the file and checks the hash. We do not redistribute the recordings.
+- **Preparation.** The authors' own functions at commit `bba43302d50a4947804d98b01779856e648237cc`: start index 120, photobleach correction, filter size 2.
+- **Split.** 80 recordings for training and 30 held out. The authors' example parameter file names 10 of the 30; the other 20 follow from their loader with our settings. Their files do not list the recordings behind the released models or maps.
+- **Result.** The rebuilt held-out map matches 8,869 of the 11,010 published pairs to within 0.0001. Another 1,917 differ, and 224 have no value in the rebuilt map. We do not know the reason. The verdict under the rule in `PROTOCOL.md` is the same. The earlier result files are unchanged.

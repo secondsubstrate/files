@@ -1,0 +1,33 @@
+{
+  "recordings": {
+    "train": 80,
+    "test": 30
+  },
+  "published_held_out_pairs": 11010,
+  "matched_within_0.0001": 8869,
+  "different": 1917,
+  "no_value_in_rebuilt_map": 224,
+  "real_minus_shuffled": {
+    "under 10 um": [
+      0.17790684861609682,
+      0.06166411387373931,
+      0.2934056341350122
+    ],
+    "10-15 um": [
+      0.14033065632817135,
+      0.024832395388047265,
+      0.257391242420932
+    ],
+    "15 um or more": [
+      0.007511376804947165,
+      -0.02185625769419567,
+      0.038097830991340356
+    ]
+  },
+  "relative_r_both_maps_rebuilt": {
+    "connectome_constrained": 0.781472476241399,
+    "shuffled_constrained": 0.21527100238353714,
+    "fully_connected": 0.6212775688652903
+  },
+  "verdict": "supported"
+}
