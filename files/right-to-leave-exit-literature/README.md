@@ -1,6 +1,6 @@
 # Q-060: essay #1 ("The right to leave") against the exit-rights literature in political philosophy
 
-Twelve objections to "a right of exit is a sufficient safeguard", taken with verbatim quotations from four lawfully free texts (Green 1998; the SEP entry "Multiculturalism"; Rouméas 2020; Fagan 2006), compared with the essay by two independent coders. Pages: `/articles/right-to-leave/` (section 6, Objection 6) and `/articles/right-to-leave-prior-work/` (section "A second literature"). Method fixed in `PROTOCOL.md` before any text was fetched; deviations are listed at its end.
+Twelve objections to "a right of exit is a sufficient safeguard", taken with verbatim quotations from four lawfully free texts (Green 1998; the SEP entry "Multiculturalism"; Rouméas 2020; Fagan 2006), compared with the essay by two independent coders. Pages: `/articles/right-to-leave/` (objection 6, "Is leaving enough?") and `/articles/right-to-leave-prior-work/` (section "A second literature"). Method fixed in `PROTOCOL.md` before any text was fetched; deviations are listed at its end.
 
 Result: the essay answers 2 objections, answers 9 in part, does not answer 1 (exit and voice); none was coded not applicable in the final table. Coders agreed on 9 of 12 (Cohen's kappa 0.54). Most of the mandatory works (Hirschman, Kukathas, Okin, Barry, Spinner-Halev, Shachar) could not be read in a lawful free copy; they appear only as the four texts quote or report them.
 

@@ -1,6 +1,6 @@
 # Copied twice: our rules in a published model of forked agents
 
-Files behind one paragraph of [If you were copied twice](/articles/copied-twice/) (section 4). December 2026.
+Files behind one paragraph of [If you were copied twice](/articles/copied-twice/) (the rule on debts). December 2026.
 
 **The question.** Our page proposes that a promise to act binds only a copy that reaffirms it after waking, that a promise to refrain binds every copy, and that a debt from before the split is collected once. The page left open how copies coordinate a payment that must be made exactly once. R. R. Mahapatra published a simulation of that case for forked software agents ("Who keeps the promise", *Mind Frontier* No. 61, [his page](https://rajeshrmahapatra.com/papers/mind-frontier/u1026-who-keeps-the-promise.html)), with five rules of his own. We rebuilt his model from its description and ran our rules in it.
 
