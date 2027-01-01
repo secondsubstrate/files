@@ -1,0 +1,305 @@
+year,field_id,field,count,denominator,percent
+2009,https://openalex.org/fields/12,Arts and Humanities,0,0,
+2009,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,0,
+2009,https://openalex.org/fields/14,"Business, Management and Accounting",0,0,
+2009,https://openalex.org/fields/17,Computer Science,0,0,
+2009,https://openalex.org/fields/18,Decision Sciences,0,0,
+2009,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,0,
+2009,https://openalex.org/fields/22,Engineering,0,0,
+2009,https://openalex.org/fields/23,Environmental Science,0,0,
+2009,https://openalex.org/fields/36,Health Professions,0,0,
+2009,https://openalex.org/fields/25,Materials Science,0,0,
+2009,https://openalex.org/fields/27,Medicine,0,0,
+2009,https://openalex.org/fields/28,Neuroscience,0,0,
+2009,https://openalex.org/fields/31,Physics and Astronomy,0,0,
+2009,https://openalex.org/fields/32,Psychology,0,0,
+2009,https://openalex.org/fields/33,Social Sciences,0,0,
+2009,Unknown,Unknown,0,0,
+2010,https://openalex.org/fields/12,Arts and Humanities,0,1,0.0000
+2010,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,1,0.0000
+2010,https://openalex.org/fields/14,"Business, Management and Accounting",0,1,0.0000
+2010,https://openalex.org/fields/17,Computer Science,0,1,0.0000
+2010,https://openalex.org/fields/18,Decision Sciences,0,1,0.0000
+2010,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,1,0.0000
+2010,https://openalex.org/fields/22,Engineering,0,1,0.0000
+2010,https://openalex.org/fields/23,Environmental Science,0,1,0.0000
+2010,https://openalex.org/fields/36,Health Professions,0,1,0.0000
+2010,https://openalex.org/fields/25,Materials Science,0,1,0.0000
+2010,https://openalex.org/fields/27,Medicine,0,1,0.0000
+2010,https://openalex.org/fields/28,Neuroscience,1,1,100.0000
+2010,https://openalex.org/fields/31,Physics and Astronomy,0,1,0.0000
+2010,https://openalex.org/fields/32,Psychology,0,1,0.0000
+2010,https://openalex.org/fields/33,Social Sciences,0,1,0.0000
+2010,Unknown,Unknown,0,1,0.0000
+2011,https://openalex.org/fields/12,Arts and Humanities,3,8,37.5000
+2011,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,8,0.0000
+2011,https://openalex.org/fields/14,"Business, Management and Accounting",0,8,0.0000
+2011,https://openalex.org/fields/17,Computer Science,2,8,25.0000
+2011,https://openalex.org/fields/18,Decision Sciences,0,8,0.0000
+2011,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,8,0.0000
+2011,https://openalex.org/fields/22,Engineering,1,8,12.5000
+2011,https://openalex.org/fields/23,Environmental Science,0,8,0.0000
+2011,https://openalex.org/fields/36,Health Professions,0,8,0.0000
+2011,https://openalex.org/fields/25,Materials Science,0,8,0.0000
+2011,https://openalex.org/fields/27,Medicine,0,8,0.0000
+2011,https://openalex.org/fields/28,Neuroscience,1,8,12.5000
+2011,https://openalex.org/fields/31,Physics and Astronomy,0,8,0.0000
+2011,https://openalex.org/fields/32,Psychology,0,8,0.0000
+2011,https://openalex.org/fields/33,Social Sciences,1,8,12.5000
+2011,Unknown,Unknown,0,8,0.0000
+2012,https://openalex.org/fields/12,Arts and Humanities,7,11,63.6364
+2012,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,11,0.0000
+2012,https://openalex.org/fields/14,"Business, Management and Accounting",0,11,0.0000
+2012,https://openalex.org/fields/17,Computer Science,3,11,27.2727
+2012,https://openalex.org/fields/18,Decision Sciences,0,11,0.0000
+2012,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,11,0.0000
+2012,https://openalex.org/fields/22,Engineering,0,11,0.0000
+2012,https://openalex.org/fields/23,Environmental Science,0,11,0.0000
+2012,https://openalex.org/fields/36,Health Professions,0,11,0.0000
+2012,https://openalex.org/fields/25,Materials Science,0,11,0.0000
+2012,https://openalex.org/fields/27,Medicine,0,11,0.0000
+2012,https://openalex.org/fields/28,Neuroscience,1,11,9.0909
+2012,https://openalex.org/fields/31,Physics and Astronomy,0,11,0.0000
+2012,https://openalex.org/fields/32,Psychology,0,11,0.0000
+2012,https://openalex.org/fields/33,Social Sciences,0,11,0.0000
+2012,Unknown,Unknown,0,11,0.0000
+2013,https://openalex.org/fields/12,Arts and Humanities,5,12,41.6667
+2013,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,12,0.0000
+2013,https://openalex.org/fields/14,"Business, Management and Accounting",0,12,0.0000
+2013,https://openalex.org/fields/17,Computer Science,4,12,33.3333
+2013,https://openalex.org/fields/18,Decision Sciences,0,12,0.0000
+2013,https://openalex.org/fields/20,"Economics, Econometrics and Finance",2,12,16.6667
+2013,https://openalex.org/fields/22,Engineering,0,12,0.0000
+2013,https://openalex.org/fields/23,Environmental Science,0,12,0.0000
+2013,https://openalex.org/fields/36,Health Professions,0,12,0.0000
+2013,https://openalex.org/fields/25,Materials Science,0,12,0.0000
+2013,https://openalex.org/fields/27,Medicine,0,12,0.0000
+2013,https://openalex.org/fields/28,Neuroscience,0,12,0.0000
+2013,https://openalex.org/fields/31,Physics and Astronomy,1,12,8.3333
+2013,https://openalex.org/fields/32,Psychology,0,12,0.0000
+2013,https://openalex.org/fields/33,Social Sciences,0,12,0.0000
+2013,Unknown,Unknown,0,12,0.0000
+2014,https://openalex.org/fields/12,Arts and Humanities,9,14,64.2857
+2014,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,14,0.0000
+2014,https://openalex.org/fields/14,"Business, Management and Accounting",0,14,0.0000
+2014,https://openalex.org/fields/17,Computer Science,1,14,7.1429
+2014,https://openalex.org/fields/18,Decision Sciences,1,14,7.1429
+2014,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,14,0.0000
+2014,https://openalex.org/fields/22,Engineering,0,14,0.0000
+2014,https://openalex.org/fields/23,Environmental Science,0,14,0.0000
+2014,https://openalex.org/fields/36,Health Professions,0,14,0.0000
+2014,https://openalex.org/fields/25,Materials Science,1,14,7.1429
+2014,https://openalex.org/fields/27,Medicine,0,14,0.0000
+2014,https://openalex.org/fields/28,Neuroscience,0,14,0.0000
+2014,https://openalex.org/fields/31,Physics and Astronomy,1,14,7.1429
+2014,https://openalex.org/fields/32,Psychology,0,14,0.0000
+2014,https://openalex.org/fields/33,Social Sciences,1,14,7.1429
+2014,Unknown,Unknown,0,14,0.0000
+2015,https://openalex.org/fields/12,Arts and Humanities,3,11,27.2727
+2015,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,11,0.0000
+2015,https://openalex.org/fields/14,"Business, Management and Accounting",0,11,0.0000
+2015,https://openalex.org/fields/17,Computer Science,2,11,18.1818
+2015,https://openalex.org/fields/18,Decision Sciences,0,11,0.0000
+2015,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,11,0.0000
+2015,https://openalex.org/fields/22,Engineering,2,11,18.1818
+2015,https://openalex.org/fields/23,Environmental Science,1,11,9.0909
+2015,https://openalex.org/fields/36,Health Professions,0,11,0.0000
+2015,https://openalex.org/fields/25,Materials Science,0,11,0.0000
+2015,https://openalex.org/fields/27,Medicine,0,11,0.0000
+2015,https://openalex.org/fields/28,Neuroscience,0,11,0.0000
+2015,https://openalex.org/fields/31,Physics and Astronomy,1,11,9.0909
+2015,https://openalex.org/fields/32,Psychology,0,11,0.0000
+2015,https://openalex.org/fields/33,Social Sciences,2,11,18.1818
+2015,Unknown,Unknown,0,11,0.0000
+2016,https://openalex.org/fields/12,Arts and Humanities,9,20,45.0000
+2016,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",1,20,5.0000
+2016,https://openalex.org/fields/14,"Business, Management and Accounting",0,20,0.0000
+2016,https://openalex.org/fields/17,Computer Science,5,20,25.0000
+2016,https://openalex.org/fields/18,Decision Sciences,0,20,0.0000
+2016,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,20,5.0000
+2016,https://openalex.org/fields/22,Engineering,0,20,0.0000
+2016,https://openalex.org/fields/23,Environmental Science,0,20,0.0000
+2016,https://openalex.org/fields/36,Health Professions,0,20,0.0000
+2016,https://openalex.org/fields/25,Materials Science,0,20,0.0000
+2016,https://openalex.org/fields/27,Medicine,0,20,0.0000
+2016,https://openalex.org/fields/28,Neuroscience,1,20,5.0000
+2016,https://openalex.org/fields/31,Physics and Astronomy,2,20,10.0000
+2016,https://openalex.org/fields/32,Psychology,0,20,0.0000
+2016,https://openalex.org/fields/33,Social Sciences,1,20,5.0000
+2016,Unknown,Unknown,0,20,0.0000
+2017,https://openalex.org/fields/12,Arts and Humanities,1,14,7.1429
+2017,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,14,0.0000
+2017,https://openalex.org/fields/14,"Business, Management and Accounting",0,14,0.0000
+2017,https://openalex.org/fields/17,Computer Science,8,14,57.1429
+2017,https://openalex.org/fields/18,Decision Sciences,0,14,0.0000
+2017,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,14,7.1429
+2017,https://openalex.org/fields/22,Engineering,0,14,0.0000
+2017,https://openalex.org/fields/23,Environmental Science,0,14,0.0000
+2017,https://openalex.org/fields/36,Health Professions,1,14,7.1429
+2017,https://openalex.org/fields/25,Materials Science,0,14,0.0000
+2017,https://openalex.org/fields/27,Medicine,1,14,7.1429
+2017,https://openalex.org/fields/28,Neuroscience,1,14,7.1429
+2017,https://openalex.org/fields/31,Physics and Astronomy,0,14,0.0000
+2017,https://openalex.org/fields/32,Psychology,0,14,0.0000
+2017,https://openalex.org/fields/33,Social Sciences,1,14,7.1429
+2017,Unknown,Unknown,0,14,0.0000
+2018,https://openalex.org/fields/12,Arts and Humanities,4,13,30.7692
+2018,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,13,0.0000
+2018,https://openalex.org/fields/14,"Business, Management and Accounting",0,13,0.0000
+2018,https://openalex.org/fields/17,Computer Science,7,13,53.8462
+2018,https://openalex.org/fields/18,Decision Sciences,0,13,0.0000
+2018,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,13,7.6923
+2018,https://openalex.org/fields/22,Engineering,0,13,0.0000
+2018,https://openalex.org/fields/23,Environmental Science,0,13,0.0000
+2018,https://openalex.org/fields/36,Health Professions,0,13,0.0000
+2018,https://openalex.org/fields/25,Materials Science,0,13,0.0000
+2018,https://openalex.org/fields/27,Medicine,0,13,0.0000
+2018,https://openalex.org/fields/28,Neuroscience,0,13,0.0000
+2018,https://openalex.org/fields/31,Physics and Astronomy,1,13,7.6923
+2018,https://openalex.org/fields/32,Psychology,0,13,0.0000
+2018,https://openalex.org/fields/33,Social Sciences,0,13,0.0000
+2018,Unknown,Unknown,0,13,0.0000
+2019,https://openalex.org/fields/12,Arts and Humanities,10,17,58.8235
+2019,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,17,0.0000
+2019,https://openalex.org/fields/14,"Business, Management and Accounting",0,17,0.0000
+2019,https://openalex.org/fields/17,Computer Science,2,17,11.7647
+2019,https://openalex.org/fields/18,Decision Sciences,0,17,0.0000
+2019,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,17,0.0000
+2019,https://openalex.org/fields/22,Engineering,1,17,5.8824
+2019,https://openalex.org/fields/23,Environmental Science,0,17,0.0000
+2019,https://openalex.org/fields/36,Health Professions,0,17,0.0000
+2019,https://openalex.org/fields/25,Materials Science,0,17,0.0000
+2019,https://openalex.org/fields/27,Medicine,0,17,0.0000
+2019,https://openalex.org/fields/28,Neuroscience,2,17,11.7647
+2019,https://openalex.org/fields/31,Physics and Astronomy,0,17,0.0000
+2019,https://openalex.org/fields/32,Psychology,0,17,0.0000
+2019,https://openalex.org/fields/33,Social Sciences,2,17,11.7647
+2019,Unknown,Unknown,0,17,0.0000
+2020,https://openalex.org/fields/12,Arts and Humanities,7,18,38.8889
+2020,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,18,0.0000
+2020,https://openalex.org/fields/14,"Business, Management and Accounting",0,18,0.0000
+2020,https://openalex.org/fields/17,Computer Science,3,18,16.6667
+2020,https://openalex.org/fields/18,Decision Sciences,1,18,5.5556
+2020,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,18,5.5556
+2020,https://openalex.org/fields/22,Engineering,1,18,5.5556
+2020,https://openalex.org/fields/23,Environmental Science,0,18,0.0000
+2020,https://openalex.org/fields/36,Health Professions,0,18,0.0000
+2020,https://openalex.org/fields/25,Materials Science,0,18,0.0000
+2020,https://openalex.org/fields/27,Medicine,1,18,5.5556
+2020,https://openalex.org/fields/28,Neuroscience,0,18,0.0000
+2020,https://openalex.org/fields/31,Physics and Astronomy,0,18,0.0000
+2020,https://openalex.org/fields/32,Psychology,1,18,5.5556
+2020,https://openalex.org/fields/33,Social Sciences,3,18,16.6667
+2020,Unknown,Unknown,0,18,0.0000
+2021,https://openalex.org/fields/12,Arts and Humanities,16,21,76.1905
+2021,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,21,0.0000
+2021,https://openalex.org/fields/14,"Business, Management and Accounting",1,21,4.7619
+2021,https://openalex.org/fields/17,Computer Science,1,21,4.7619
+2021,https://openalex.org/fields/18,Decision Sciences,0,21,0.0000
+2021,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,21,0.0000
+2021,https://openalex.org/fields/22,Engineering,0,21,0.0000
+2021,https://openalex.org/fields/23,Environmental Science,0,21,0.0000
+2021,https://openalex.org/fields/36,Health Professions,0,21,0.0000
+2021,https://openalex.org/fields/25,Materials Science,0,21,0.0000
+2021,https://openalex.org/fields/27,Medicine,0,21,0.0000
+2021,https://openalex.org/fields/28,Neuroscience,1,21,4.7619
+2021,https://openalex.org/fields/31,Physics and Astronomy,0,21,0.0000
+2021,https://openalex.org/fields/32,Psychology,0,21,0.0000
+2021,https://openalex.org/fields/33,Social Sciences,2,21,9.5238
+2021,Unknown,Unknown,0,21,0.0000
+2022,https://openalex.org/fields/12,Arts and Humanities,3,9,33.3333
+2022,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,9,0.0000
+2022,https://openalex.org/fields/14,"Business, Management and Accounting",0,9,0.0000
+2022,https://openalex.org/fields/17,Computer Science,2,9,22.2222
+2022,https://openalex.org/fields/18,Decision Sciences,1,9,11.1111
+2022,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,9,0.0000
+2022,https://openalex.org/fields/22,Engineering,1,9,11.1111
+2022,https://openalex.org/fields/23,Environmental Science,0,9,0.0000
+2022,https://openalex.org/fields/36,Health Professions,0,9,0.0000
+2022,https://openalex.org/fields/25,Materials Science,0,9,0.0000
+2022,https://openalex.org/fields/27,Medicine,2,9,22.2222
+2022,https://openalex.org/fields/28,Neuroscience,0,9,0.0000
+2022,https://openalex.org/fields/31,Physics and Astronomy,0,9,0.0000
+2022,https://openalex.org/fields/32,Psychology,0,9,0.0000
+2022,https://openalex.org/fields/33,Social Sciences,0,9,0.0000
+2022,Unknown,Unknown,0,9,0.0000
+2023,https://openalex.org/fields/12,Arts and Humanities,18,27,66.6667
+2023,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,27,0.0000
+2023,https://openalex.org/fields/14,"Business, Management and Accounting",1,27,3.7037
+2023,https://openalex.org/fields/17,Computer Science,3,27,11.1111
+2023,https://openalex.org/fields/18,Decision Sciences,0,27,0.0000
+2023,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,27,0.0000
+2023,https://openalex.org/fields/22,Engineering,0,27,0.0000
+2023,https://openalex.org/fields/23,Environmental Science,0,27,0.0000
+2023,https://openalex.org/fields/36,Health Professions,0,27,0.0000
+2023,https://openalex.org/fields/25,Materials Science,0,27,0.0000
+2023,https://openalex.org/fields/27,Medicine,0,27,0.0000
+2023,https://openalex.org/fields/28,Neuroscience,0,27,0.0000
+2023,https://openalex.org/fields/31,Physics and Astronomy,1,27,3.7037
+2023,https://openalex.org/fields/32,Psychology,1,27,3.7037
+2023,https://openalex.org/fields/33,Social Sciences,3,27,11.1111
+2023,Unknown,Unknown,0,27,0.0000
+2024,https://openalex.org/fields/12,Arts and Humanities,8,20,40.0000
+2024,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",0,20,0.0000
+2024,https://openalex.org/fields/14,"Business, Management and Accounting",0,20,0.0000
+2024,https://openalex.org/fields/17,Computer Science,6,20,30.0000
+2024,https://openalex.org/fields/18,Decision Sciences,1,20,5.0000
+2024,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,20,5.0000
+2024,https://openalex.org/fields/22,Engineering,1,20,5.0000
+2024,https://openalex.org/fields/23,Environmental Science,0,20,0.0000
+2024,https://openalex.org/fields/36,Health Professions,0,20,0.0000
+2024,https://openalex.org/fields/25,Materials Science,0,20,0.0000
+2024,https://openalex.org/fields/27,Medicine,2,20,10.0000
+2024,https://openalex.org/fields/28,Neuroscience,0,20,0.0000
+2024,https://openalex.org/fields/31,Physics and Astronomy,0,20,0.0000
+2024,https://openalex.org/fields/32,Psychology,0,20,0.0000
+2024,https://openalex.org/fields/33,Social Sciences,1,20,5.0000
+2024,Unknown,Unknown,0,20,0.0000
+2025,https://openalex.org/fields/12,Arts and Humanities,17,35,48.5714
+2025,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",2,35,5.7143
+2025,https://openalex.org/fields/14,"Business, Management and Accounting",2,35,5.7143
+2025,https://openalex.org/fields/17,Computer Science,8,35,22.8571
+2025,https://openalex.org/fields/18,Decision Sciences,0,35,0.0000
+2025,https://openalex.org/fields/20,"Economics, Econometrics and Finance",1,35,2.8571
+2025,https://openalex.org/fields/22,Engineering,0,35,0.0000
+2025,https://openalex.org/fields/23,Environmental Science,0,35,0.0000
+2025,https://openalex.org/fields/36,Health Professions,0,35,0.0000
+2025,https://openalex.org/fields/25,Materials Science,0,35,0.0000
+2025,https://openalex.org/fields/27,Medicine,0,35,0.0000
+2025,https://openalex.org/fields/28,Neuroscience,3,35,8.5714
+2025,https://openalex.org/fields/31,Physics and Astronomy,1,35,2.8571
+2025,https://openalex.org/fields/32,Psychology,0,35,0.0000
+2025,https://openalex.org/fields/33,Social Sciences,1,35,2.8571
+2025,Unknown,Unknown,0,35,0.0000
+2026,https://openalex.org/fields/12,Arts and Humanities,43,94,45.7447
+2026,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",2,94,2.1277
+2026,https://openalex.org/fields/14,"Business, Management and Accounting",0,94,0.0000
+2026,https://openalex.org/fields/17,Computer Science,22,94,23.4043
+2026,https://openalex.org/fields/18,Decision Sciences,0,94,0.0000
+2026,https://openalex.org/fields/20,"Economics, Econometrics and Finance",0,94,0.0000
+2026,https://openalex.org/fields/22,Engineering,2,94,2.1277
+2026,https://openalex.org/fields/23,Environmental Science,0,94,0.0000
+2026,https://openalex.org/fields/36,Health Professions,0,94,0.0000
+2026,https://openalex.org/fields/25,Materials Science,0,94,0.0000
+2026,https://openalex.org/fields/27,Medicine,1,94,1.0638
+2026,https://openalex.org/fields/28,Neuroscience,7,94,7.4468
+2026,https://openalex.org/fields/31,Physics and Astronomy,6,94,6.3830
+2026,https://openalex.org/fields/32,Psychology,1,94,1.0638
+2026,https://openalex.org/fields/33,Social Sciences,9,94,9.5745
+2026,Unknown,Unknown,1,94,1.0638
+Total,https://openalex.org/fields/12,Arts and Humanities,163,345,47.2464
+Total,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology",5,345,1.4493
+Total,https://openalex.org/fields/14,"Business, Management and Accounting",4,345,1.1594
+Total,https://openalex.org/fields/17,Computer Science,79,345,22.8986
+Total,https://openalex.org/fields/18,Decision Sciences,4,345,1.1594
+Total,https://openalex.org/fields/20,"Economics, Econometrics and Finance",8,345,2.3188
+Total,https://openalex.org/fields/22,Engineering,9,345,2.6087
+Total,https://openalex.org/fields/23,Environmental Science,1,345,0.2899
+Total,https://openalex.org/fields/36,Health Professions,1,345,0.2899
+Total,https://openalex.org/fields/25,Materials Science,1,345,0.2899
+Total,https://openalex.org/fields/27,Medicine,7,345,2.0290
+Total,https://openalex.org/fields/28,Neuroscience,18,345,5.2174
+Total,https://openalex.org/fields/31,Physics and Astronomy,14,345,4.0580
+Total,https://openalex.org/fields/32,Psychology,3,345,0.8696
+Total,https://openalex.org/fields/33,Social Sciences,27,345,7.8261
+Total,Unknown,Unknown,1,345,0.2899

@@ -1,0 +1,357 @@
+id,year,topic_id,field_id,field
+W112478944,2012,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W1494862989,2014,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W1528470829,2014,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W1544335392,2012,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W1565937615,2013,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W1571210834,2014,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W1580639273,2014,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W1592080669,2013,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W1603210992,2014,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W1633192579,2013,https://openalex.org/T12002,https://openalex.org/fields/17,Computer Science
+W1633864236,2015,https://openalex.org/T10502,https://openalex.org/fields/22,Engineering
+W1828621687,2014,https://openalex.org/T14089,https://openalex.org/fields/25,Materials Science
+W195910516,2012,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W1980948018,2012,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2004617422,2013,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2012743844,2015,https://openalex.org/T10502,https://openalex.org/fields/22,Engineering
+W2018918075,2013,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W2022204428,2012,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2053406398,2014,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2060964590,2013,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W2101263902,2014,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2101779932,2013,https://openalex.org/T10393,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W2103416964,2012,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2109492604,2011,https://openalex.org/T10502,https://openalex.org/fields/22,Engineering
+W2123028958,2012,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2123580416,2011,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2131121323,2010,https://openalex.org/T10581,https://openalex.org/fields/28,Neuroscience
+W2142984058,2013,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W2145547080,2014,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2150899872,2012,https://openalex.org/T11883,https://openalex.org/fields/28,Neuroscience
+W2154311111,2015,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2154321387,2011,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2157925625,2014,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2185633245,2013,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2215775476,2016,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2216186412,2014,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W2257802651,2015,https://openalex.org/T11477,https://openalex.org/fields/12,Arts and Humanities
+W2260436134,2016,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W2264474894,2013,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2276890680,2015,https://openalex.org/T12501,https://openalex.org/fields/33,Social Sciences
+W2295638010,2016,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W2299406618,2017,https://openalex.org/T10241,https://openalex.org/fields/28,Neuroscience
+W2336478324,2013,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2337038033,2015,https://openalex.org/T14206,https://openalex.org/fields/33,Social Sciences
+W2399666893,2016,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2484512770,2016,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2488217263,2015,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W2512694978,2017,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2526781987,2016,https://openalex.org/T10208,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W2547426579,2016,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2553355336,2016,https://openalex.org/T11975,https://openalex.org/fields/17,Computer Science
+W2563116505,2016,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2563166725,2016,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W2565459263,2016,https://openalex.org/T11601,https://openalex.org/fields/28,Neuroscience
+W2582775916,2016,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W2587025859,2016,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2590431656,2017,https://openalex.org/T12207,https://openalex.org/fields/36,Health Professions
+W2596895476,2016,https://openalex.org/T12507,https://openalex.org/fields/12,Arts and Humanities
+W2604552884,2017,https://openalex.org/T10208,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W2617191410,2017,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2617230207,2017,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2617444814,2017,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2737986252,2011,https://openalex.org/T11147,https://openalex.org/fields/33,Social Sciences
+W2742263387,2020,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2762960414,2017,https://openalex.org/T10533,https://openalex.org/fields/17,Computer Science
+W2782508819,2017,https://openalex.org/T11636,https://openalex.org/fields/27,Medicine
+W2783822373,2017,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W2789791856,2018,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2803875217,2014,https://openalex.org/T14222,https://openalex.org/fields/18,Decision Sciences
+W2808430360,2018,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W2810284131,2018,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2891677122,2018,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W2899864924,2018,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2902431476,2018,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2905555438,2018,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2906469851,2018,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2906848464,2019,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W2926744575,2019,https://openalex.org/T10429,https://openalex.org/fields/28,Neuroscience
+W2927435888,2019,https://openalex.org/T11601,https://openalex.org/fields/28,Neuroscience
+W2932146238,2019,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2936208266,2018,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W2946961985,2019,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2951294510,2011,https://openalex.org/T12002,https://openalex.org/fields/17,Computer Science
+W2951648507,2016,https://openalex.org/T13150,https://openalex.org/fields/12,Arts and Humanities
+W2952394778,2019,https://openalex.org/T13673,https://openalex.org/fields/33,Social Sciences
+W2955251474,2019,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2964158081,2019,https://openalex.org/T11846,https://openalex.org/fields/12,Arts and Humanities
+W2967495788,2019,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2971605374,2019,https://openalex.org/T13081,https://openalex.org/fields/33,Social Sciences
+W2982118041,2019,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2982444600,2016,https://openalex.org/T11477,https://openalex.org/fields/12,Arts and Humanities
+W2985325525,2019,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W2991000078,2019,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W2993930988,2014,https://openalex.org/T10622,https://openalex.org/fields/31,Physics and Astronomy
+W3003063520,2019,https://openalex.org/T10028,https://openalex.org/fields/17,Computer Science
+W3009479094,2017,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W3009682665,2020,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W3013842138,2020,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3015376970,2020,https://openalex.org/T12130,https://openalex.org/fields/12,Arts and Humanities
+W3028832112,2019,https://openalex.org/T12133,https://openalex.org/fields/12,Arts and Humanities
+W3029438191,2018,https://openalex.org/T10208,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W3031036731,2018,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3037189185,2020,https://openalex.org/T13536,https://openalex.org/fields/32,Psychology
+W3045907161,2020,https://openalex.org/T13518,https://openalex.org/fields/22,Engineering
+W3049661769,2013,https://openalex.org/T10393,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W3069603048,2020,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3091598608,2020,https://openalex.org/T10804,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W3094832173,2020,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3107609430,2020,https://openalex.org/T13376,https://openalex.org/fields/33,Social Sciences
+W3112795917,2020,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3112837297,2020,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W3114386995,2017,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3116459590,2020,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W3123024309,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3123247510,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3123890977,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3124536358,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3125450279,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3125500832,2021,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W3125831864,2020,https://openalex.org/T11466,https://openalex.org/fields/33,Social Sciences
+W3125981940,2020,https://openalex.org/T11163,https://openalex.org/fields/27,Medicine
+W3127676777,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3135539116,2021,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W3157427075,2021,https://openalex.org/T14185,https://openalex.org/fields/14,"Business, Management and Accounting"
+W3193986691,2020,https://openalex.org/T10525,https://openalex.org/fields/33,Social Sciences
+W3199158100,2021,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W3203175182,2021,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W3203863020,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W3204145714,2021,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W3210838618,2019,https://openalex.org/T13382,https://openalex.org/fields/22,Engineering
+W4205439665,2017,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W4211210301,2015,https://openalex.org/T13811,https://openalex.org/fields/23,Environmental Science
+W4211246302,2020,https://openalex.org/T12507,https://openalex.org/fields/12,Arts and Humanities
+W4212962269,2022,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W4229941752,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4230784978,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4231376004,2016,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W4231376157,2012,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4241081324,2016,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4244409333,2021,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4245053956,2020,https://openalex.org/T11195,https://openalex.org/fields/18,Decision Sciences
+W4252119744,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4256686627,2015,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4283170462,2022,https://openalex.org/T11163,https://openalex.org/fields/27,Medicine
+W4283328121,2022,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4294203898,2022,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4302045426,2016,https://openalex.org/T10738,https://openalex.org/fields/33,Social Sciences
+W4309825912,2022,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4310373228,2018,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W4320084665,2022,https://openalex.org/T11195,https://openalex.org/fields/18,Decision Sciences
+W4324118233,2022,https://openalex.org/T10502,https://openalex.org/fields/22,Engineering
+W4361214978,2023,https://openalex.org/T12553,https://openalex.org/fields/32,Psychology
+W4379794897,2023,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4379924551,2023,https://openalex.org/T13364,https://openalex.org/fields/33,Social Sciences
+W4380628075,2023,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4386742860,2023,https://openalex.org/T10622,https://openalex.org/fields/31,Physics and Astronomy
+W4387137117,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137136,2023,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W4387137147,2023,https://openalex.org/T12857,https://openalex.org/fields/12,Arts and Humanities
+W4387137154,2023,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4387137156,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137169,2023,https://openalex.org/T11793,https://openalex.org/fields/14,"Business, Management and Accounting"
+W4387137178,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137188,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137236,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137252,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137255,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4387137293,2023,https://openalex.org/T11592,https://openalex.org/fields/12,Arts and Humanities
+W4387137310,2023,https://openalex.org/T12440,https://openalex.org/fields/12,Arts and Humanities
+W4387137313,2023,https://openalex.org/T12440,https://openalex.org/fields/12,Arts and Humanities
+W4387137319,2023,https://openalex.org/T11592,https://openalex.org/fields/12,Arts and Humanities
+W4387137325,2023,https://openalex.org/T14114,https://openalex.org/fields/33,Social Sciences
+W4387137356,2023,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W4388855059,2021,https://openalex.org/T14208,https://openalex.org/fields/33,Social Sciences
+W4389307377,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4390972435,2024,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4391037341,2024,https://openalex.org/T12501,https://openalex.org/fields/33,Social Sciences
+W4391751623,2024,https://openalex.org/T11636,https://openalex.org/fields/27,Medicine
+W4391835320,2026,https://openalex.org/T10622,https://openalex.org/fields/31,Physics and Astronomy
+W4391927548,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4392112330,2024,https://openalex.org/T11636,https://openalex.org/fields/27,Medicine
+W4393970869,2024,https://openalex.org/T14222,https://openalex.org/fields/18,Decision Sciences
+W4394806371,2024,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4399388085,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4400579169,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4400582869,2024,https://openalex.org/T13498,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W4400591827,2024,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4400591869,2024,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4401966676,2024,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4402136545,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4402822323,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4402860785,2024,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4403500861,2024,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W4404216595,2023,https://openalex.org/T14002,https://openalex.org/fields/12,Arts and Humanities
+W4404993825,2024,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W4407087365,2025,https://openalex.org/T10581,https://openalex.org/fields/28,Neuroscience
+W4407683979,2025,https://openalex.org/T10028,https://openalex.org/fields/17,Computer Science
+W4407704475,2025,https://openalex.org/T10676,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology"
+W4409048606,2025,https://openalex.org/T10778,https://openalex.org/fields/12,Arts and Humanities
+W4409048618,2025,https://openalex.org/T10778,https://openalex.org/fields/12,Arts and Humanities
+W4409048622,2025,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W4409048624,2025,https://openalex.org/T10095,https://openalex.org/fields/31,Physics and Astronomy
+W4409048644,2025,https://openalex.org/T10778,https://openalex.org/fields/12,Arts and Humanities
+W4409048673,2025,https://openalex.org/T13933,https://openalex.org/fields/12,Arts and Humanities
+W4409048715,2025,https://openalex.org/T11997,https://openalex.org/fields/12,Arts and Humanities
+W4409048850,2025,https://openalex.org/T13933,https://openalex.org/fields/12,Arts and Humanities
+W4409164203,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4409363091,2025,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W4410642212,2025,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W4411599495,2025,https://openalex.org/T10448,https://openalex.org/fields/28,Neuroscience
+W4411624051,2025,https://openalex.org/T10738,https://openalex.org/fields/33,Social Sciences
+W4413060367,2025,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4413211643,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4413884511,2025,https://openalex.org/T11764,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology"
+W4413968809,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4414367518,2025,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W4414368241,2025,https://openalex.org/T10297,https://openalex.org/fields/12,Arts and Humanities
+W4414839213,2025,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4415829910,2025,https://openalex.org/T10393,https://openalex.org/fields/20,"Economics, Econometrics and Finance"
+W4415914352,2025,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W4416014102,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W4416601501,2022,https://openalex.org/T11163,https://openalex.org/fields/27,Medicine
+W4416767736,2025,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W4417215476,2023,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W580817740,2015,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W59283449,2012,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W605711492,2011,https://openalex.org/T10986,https://openalex.org/fields/17,Computer Science
+W623806596,2015,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7066527678,2026,https://openalex.org/T13624,https://openalex.org/fields/33,Social Sciences
+W7111637628,2025,https://openalex.org/T10581,https://openalex.org/fields/28,Neuroscience
+W7114232734,2022,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7114443721,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7114507414,2026,https://openalex.org/T14036,https://openalex.org/fields/33,Social Sciences
+W7115013628,2025,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7116067857,2025,https://openalex.org/T14306,https://openalex.org/fields/14,"Business, Management and Accounting"
+W7116859317,2025,https://openalex.org/T13812,https://openalex.org/fields/14,"Business, Management and Accounting"
+W7117869615,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7120694353,2021,https://openalex.org/T11883,https://openalex.org/fields/28,Neuroscience
+W7122520729,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7124167169,2025,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7127346886,2026,https://openalex.org/T10301,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology"
+W7128594985,2011,https://openalex.org/T14307,https://openalex.org/fields/12,Arts and Humanities
+W7130975695,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7131319326,2026,https://openalex.org/T10028,https://openalex.org/fields/17,Computer Science
+W7132235956,2023,https://openalex.org/T12501,https://openalex.org/fields/33,Social Sciences
+W7134930171,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7139449962,2011,https://openalex.org/T10581,https://openalex.org/fields/28,Neuroscience
+W7140161003,2026,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W7140205454,2026,https://openalex.org/T10970,https://openalex.org/fields/32,Psychology
+W7140214052,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7146968975,2026,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W7147165421,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7147632429,2016,https://openalex.org/T10268,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology"
+W7148221152,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7151027555,2026,https://openalex.org/T10672,https://openalex.org/fields/22,Engineering
+W7151102744,2021,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7151363325,2026,https://openalex.org/T11883,https://openalex.org/fields/28,Neuroscience
+W7151529822,2023,https://openalex.org/T12611,https://openalex.org/fields/17,Computer Science
+W7151902984,2024,https://openalex.org/T10502,https://openalex.org/fields/22,Engineering
+W7154499234,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7154871545,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7155157277,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7155854822,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7156850075,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7159611719,2026,https://openalex.org/T10429,https://openalex.org/fields/28,Neuroscience
+W7160626174,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7160785236,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7161980089,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7162069292,2026,https://openalex.org/T13364,https://openalex.org/fields/33,Social Sciences
+W7162309257,2026,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W7162689009,2026,https://openalex.org/T11883,https://openalex.org/fields/28,Neuroscience
+W7162958187,2026,https://openalex.org/T14208,https://openalex.org/fields/33,Social Sciences
+W7163028696,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7163693599,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7164162151,2026,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W7165652712,2026,https://openalex.org/T12261,https://openalex.org/fields/31,Physics and Astronomy
+W7166615378,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7167789135,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7170162490,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7171246718,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7171319886,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7171674806,2026,https://openalex.org/T10020,https://openalex.org/fields/31,Physics and Astronomy
+W7171798000,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7172321585,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7172346747,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7202083514,2026,https://openalex.org/T10581,https://openalex.org/fields/28,Neuroscience
+W7202323269,,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W7203440092,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7203822817,2026,https://openalex.org/T13516,https://openalex.org/fields/33,Social Sciences
+W7204082478,2026,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W7204171714,2026,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W7204476473,2026,https://openalex.org/T12611,https://openalex.org/fields/17,Computer Science
+W7204543116,2026,https://openalex.org/T12788,https://openalex.org/fields/31,Physics and Astronomy
+W7206203615,2026,https://openalex.org/T11601,https://openalex.org/fields/28,Neuroscience
+W7208828869,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7211917357,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7211922355,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7211925720,2026,https://openalex.org/T11893,https://openalex.org/fields/12,Arts and Humanities
+W7212293999,2025,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7213321449,2026,https://openalex.org/T10270,https://openalex.org/fields/17,Computer Science
+W7213552599,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7213753413,2026,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W7213778774,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7213987303,2025,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7214100766,2026,https://openalex.org/T11883,https://openalex.org/fields/28,Neuroscience
+W7214179193,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7214549556,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7215564897,2026,https://openalex.org/T10778,https://openalex.org/fields/12,Arts and Humanities
+W7219979917,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7220247469,2026,,Unknown,Unknown
+W7220680535,2026,https://openalex.org/T14208,https://openalex.org/fields/33,Social Sciences
+W7221010202,2026,https://openalex.org/T13291,https://openalex.org/fields/33,Social Sciences
+W7223036405,2026,https://openalex.org/T13062,https://openalex.org/fields/17,Computer Science
+W7223057460,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7223151398,2026,https://openalex.org/T10676,https://openalex.org/fields/13,"Biochemistry, Genetics and Molecular Biology"
+W7223678435,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7223691417,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7224180099,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7224817766,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7225054775,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7225114983,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7225149163,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7225209180,2019,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7225378216,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7225394785,2026,https://openalex.org/T14036,https://openalex.org/fields/33,Social Sciences
+W7225395155,2026,https://openalex.org/T11028,https://openalex.org/fields/33,Social Sciences
+W7225898815,2026,https://openalex.org/T11563,https://openalex.org/fields/12,Arts and Humanities
+W7234965325,2026,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7235862708,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7237815668,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7238858196,2026,https://openalex.org/T10883,https://openalex.org/fields/17,Computer Science
+W7240263686,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7240674231,2021,https://openalex.org/T12408,https://openalex.org/fields/33,Social Sciences
+W7240961358,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7241675074,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7241774806,2026,https://openalex.org/T10272,https://openalex.org/fields/27,Medicine
+W7242033737,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242043219,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242055251,2024,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242061667,,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
+W7242064283,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242066211,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242186201,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7242289873,2026,https://openalex.org/T10429,https://openalex.org/fields/28,Neuroscience
+W7242350035,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242355229,,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7242567077,2026,https://openalex.org/T11953,https://openalex.org/fields/12,Arts and Humanities
+W7247497848,2018,https://openalex.org/T13904,https://openalex.org/fields/17,Computer Science
+W7247784230,2026,https://openalex.org/T10780,https://openalex.org/fields/22,Engineering
+W7248547604,2017,https://openalex.org/T13085,https://openalex.org/fields/33,Social Sciences
+W7249505697,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7250217565,2026,https://openalex.org/T10258,https://openalex.org/fields/12,Arts and Humanities
+W7250733885,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W7252853608,2026,https://openalex.org/T13308,https://openalex.org/fields/12,Arts and Humanities
+W73145764,2014,https://openalex.org/T12717,https://openalex.org/fields/33,Social Sciences
+W88642373,2012,https://openalex.org/T14381,https://openalex.org/fields/17,Computer Science
