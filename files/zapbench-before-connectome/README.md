@@ -2,7 +2,7 @@
 
 A census of the works that report results on the Zebrafish Activity Prediction Benchmark (ZAPBench; Lueckmann et al., ICLR 2025, arXiv:2503.02618) and a recomputation of the benchmark's two naive baselines from the open data. Protocol: `PROTOCOL.md` (comparability rule and tolerance fixed before any number was tabulated; two dated amendments at the end). Page: https://secondsubstrate.org/articles/zapbench-before-connectome/
 
-Result in one paragraph: both naive baselines reproduce (largest difference from the authors' released numbers 2.01 × 10⁻⁸; tolerance 10⁻⁴). We found seven works other than the benchmark paper that report results on the recording; under the rule written in advance and amended once (A1, A2) none of their printed numbers can be placed in the benchmark's table as published, so there is no ranking. From the benchmark's own release, the best model is 10.4% (1 step) and 3.3% (32 steps) below the better naive baseline with 4 steps of context, and 8.4% and 14.5% with 256. Using only earlier frames in open loop and dark changes the 32-step figures to 5.1% and 14.9%.
+Result in one paragraph: both naive baselines reproduce (largest difference from the authors' released numbers 2.01 × 10⁻⁸; tolerance 10⁻⁴). We found seven works other than the benchmark paper that report results on the recording; under the rule written in advance and amended once (A1, A2) none of their printed numbers can be placed in the benchmark's table as published, so there is no ranking. From the benchmark's own release, the best model is 10.4% (1 step) and 3.3% (32 steps) below the better naive baseline with 4 steps of context, and 8.4% and 14.5% with 256. The code here uses the released stimulus averages. It reproduces 3.3% and 14.5% at 32 steps and 53 wins out of 120. The article’s 29 December correction uses only earlier frames for open loop and dark. This bundle does not recompute those averages or the revised comparisons (11.2% at 16 steps with short context, 5.1% and 14.9% at 32 steps, and 63 wins out of 120). For 256 frames of context, you can read the 14.9% margin against the recent average in `pct_below_mean` in `results/main_table.csv`.
 
 ## Get the files
 
@@ -18,6 +18,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 ## Run
 
 Python 3.10+ with numpy (`requirements.txt`). No GPU. About 4.6 GB of download and disk for the two arrays.
+
+The scripts replace files in `results/`. Keep an untouched copy for comparison.
 
 ```sh
 sh run_all.sh        # tests -> download -> baselines -> tables -> tests; set PY=... to choose the interpreter
@@ -69,3 +71,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue or our fact-check log. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+The summary at the top now says which figures of the article this bundle does not recompute. The section "Run" now says that a run replaces files in `results/`. No code, data file, result or conclusion changed.

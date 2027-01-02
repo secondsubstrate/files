@@ -17,6 +17,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.9 or later, the `pdftotext` program (poppler: `brew install poppler` or `apt install poppler-utils`), and for the FlyWire step pandas and pyarrow (`requirements.txt`).
 
+The scripts replace files in `results/`. Keep an untouched copy for comparison.
+
 ```sh
 sh run_all.sh                  # unit tests, FlyWire counts, analysis
 python3 analysis.py            # hemibrain rows only, standard library: skip flywire_counts.py and delete results/flywire_counts.csv
@@ -52,3 +54,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+The section "Run" now says that a run replaces files in `results/`. No code, data file, result or conclusion changed.

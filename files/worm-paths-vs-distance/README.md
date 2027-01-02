@@ -17,6 +17,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.12 with `requirements.txt`; `git` and network access for the inputs.
 
+The scripts replace files in `results/`. Keep an untouched copy for comparison. For the Python environment only, you can replace the `uv` line with `python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`. Keep the remaining commands unchanged.
+
 ```sh
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 PY=.venv/bin/python sh run_all.sh    # inputs (pinned, SHA-256 checked) -> tests -> analysis
@@ -71,3 +73,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue, our decision log or our fact-check log. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+The section "Run" now says that a run replaces files in `results/`. It also gives a way to set up Python without `uv`. No code, data file, result or conclusion changed.

@@ -17,12 +17,14 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.12+ with `requirements.txt`.
 
+For the Python environment only, you can replace the `uv` line with `python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`. Keep the remaining commands unchanged.
+
 ```sh
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 PY=.venv/bin/python sh run_all.sh    # inputs (pinned, SHA-256 checked) -> 20 tests -> analysis; about two minutes after the downloads
 ```
 
-`sh run_all.sh` and not `./run_all.sh`: files downloaded one by one have no execute permission. Network access is needed for the inputs (about 13 MB).
+`sh run_all.sh` and not `./run_all.sh`: files downloaded one by one have no execute permission. Network access is needed for the inputs (about 41 MB).
 
 **What a run from this bundle gives.** The main rows use kernel-derived correlations built with the authors' own code from their 1.1 GB archive (`authors_code/`). That intermediate file is not in the bundle, because the archive carries no licence that lets us pass it on. Without it `analysis.py` uses the average kernels stored in the `wormneuroatlas` package and writes to `results_package_kernels/`; its `comparison.csv` should equal our `results/comparison_package_kernels.csv`, and its `reproduction.csv` the `package` rows of ours. To reproduce the main rows, rebuild the file as `authors_code/README.md` describes.
 
@@ -60,3 +62,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+The section "Run" gave the size of the downloads as about 13 MB; it is about 41 MB. It also gives a way to set up Python without `uv`. No code, data file, result or conclusion changed.

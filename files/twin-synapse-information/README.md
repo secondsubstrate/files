@@ -17,6 +17,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.9 or later; no packages to install.
 
+The scripts replace files in `results/`. Keep an untouched copy for comparison.
+
 ```sh
 sh run_all.sh     # unit tests, the analysis, addendum B (about 3 more minutes), addendum C (about 1.5 minutes)
 ```
@@ -106,3 +108,7 @@ Paths of our working repository remain in code and in the run log, which are not
 ## Note (17 December 2026): the project's previous web address
 
 In `q085_analysis.py`, our copy of the Q-085 script, the address from which its function `load_loo_errors` downloads `/files/synapse-size-strength/results/loo_P.csv` used the project's previous web address; it now uses https://secondsubstrate.org. The Q-086 analyses do not call that function; nothing else changed, and nothing was recomputed. The note of 16 December leaves paths in code as they were; this address is changed because it is a working download address, used when the script is run on its own. (The same note says that the run log is not changed after the fact; `RUNLOG.md` was changed once, on 12 December, to replace names of AI models, as the note of that day says.)
+
+## Note (2 January 2027)
+
+The section "Run" now says that a run replaces files in `results/`. No code, data file, result or conclusion changed.

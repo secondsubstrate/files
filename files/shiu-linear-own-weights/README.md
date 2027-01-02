@@ -28,6 +28,8 @@ Python 3.12; package versions in `requirements.txt`. Network access is needed: `
 connectome and the paper's tables and checks every file against its pinned SHA-256 (about 150 MB). The connectome is
 CC BY-NC 4.0 and is not redistributed here.
 
+The scripts replace files in `results/`. Keep an untouched copy for comparison. The time and commit on the first line of `results/summary.txt` will differ, and the script adds lines to `runs/log.jsonl`. For the Python environment only, you can replace the `uv` line with `python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`. Keep the remaining commands unchanged.
+
 ```sh
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 PY=.venv/bin/python sh run_all.sh     # a few minutes; no model simulation
@@ -66,3 +68,7 @@ Line 3 of `runs/log.jsonl` names `docs/deploys.csv`, our internal record of site
 ## Note (17 December 2026): the project's previous web address
 
 In `FILES.txt`, the link to the preregistration used the project's previous web address; it now uses https://secondsubstrate.org. The previous address stays where it is part of a record: in `linear_analysis.py` and `q032/analysis.py`, scoring code whose SHA-256 is fixed in `release/prereg-manifest.json` and recorded in `runs/log.jsonl`; in `runs/log.jsonl`, the record of the runs, which we left unchanged in this correction; and in `release/prereg-manifest.json`, as part of the address of the archive capture of the preregistration as it was made. `release/prereg-manifest.json` keeps the SHA-256 of the files as released with the preregistration. Old addresses redirect to the same pages at https://secondsubstrate.org. (The note of 16 December says that a run log is not changed after the fact; the run log of this folder was changed once, on 12 December, to replace names of AI models, as the note of that day says.)
+
+## Note (2 January 2027)
+
+The section "Run" now says that a run replaces files in `results/`. It also gives a way to set up Python without `uv`. No code, data file, result or conclusion changed.

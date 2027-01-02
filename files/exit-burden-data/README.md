@@ -20,9 +20,11 @@ Oregon (from 1998) and Washington (from 2009) publish yearly summaries of the en
 | First year | 1998: 2 of 16 (12%) | 2009: 10 (23%) |
 | Highest | 2000: 17 of 27 (63%) | 2012: 63 (63%) |
 | Last year | 2025: 159 (39.8%) | 2024: 252 (43%) |
-| All years | 1,686 of 3,691 (45.7%), 1998-2025 | not given by the reports |
+| All years, as printed in Oregon's 2025 report | 1,686 of 3,691 (45.7%), 1998-2025 | not given by the reports |
 | Slope, whole series | +0.72 percentage points a year | +0.85 |
 | Slope, last six years | 2020-2025: -3.01 | 2019-2024: -2.65 |
+
+The yearly rows of `table.csv` add up to 1,665 of 3,647 for Oregon, not to the report's total. See Table 1, page 16, Total column (source OR28 in `saved_texts.csv`). To recompute the slopes, run `python3 -I compute.py table.csv`. It prints the table in `slopes.md`.
 
 - In both states the share has risen over the whole period and fallen over recent years; a straight line through all years and one through the last six point in opposite directions. The early Oregon years rest on small numbers (16-27 deaths a year).
 - Jones, Paton and Rutaquio (*South Med J* 2026), analysing Oregon 1998-2024 and Washington 2009-2023, found a significant upward trend in both states and read it as "consistent with the claim that changing the law could have an adverse effect on the social perception and the self-perception of those who received care". That reading is theirs; they also write that "it is not possible to deduce ethical conclusions" from their results.
@@ -46,3 +48,7 @@ curl -fsSO $BASE/MANIFEST.sha256
 cut -c67- MANIFEST.sha256 | while IFS= read -r f; do curl -fsS --create-dirs -o "$f" "$BASE/$f"; done
 shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 ```
+
+## Note (2 January 2027)
+
+"What the table shows" now says that the total for all years comes from Oregon's 2025 report and differs from the sum of the yearly rows, and gives the command for the slopes. No code, data file, result or conclusion changed.

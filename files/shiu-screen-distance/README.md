@@ -28,6 +28,15 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 ## Run
 
+**Running from the published folders.** The scripts find the folders they read from by the names those folders have in our working repository. Download this folder and [`shiu-screen-baselines/`](https://secondsubstrate.org/files/shiu-screen-baselines/README.md) side by side, each into a folder named as on the site (see "Get the files" in each README), then add the repository names once, in the parent folder, and go into this folder:
+
+```sh
+ln -s shiu-screen-baselines q-032-shiu-screen-baselines
+cd shiu-screen-distance
+```
+
+Then, in this folder:
+
 ```sh
 sh run_all.sh            # or PY=/path/to/python sh run_all.sh; Python 3.12+ with numpy
 ```
@@ -37,12 +46,6 @@ sh run_all.sh            # or PY=/path/to/python sh run_all.sh; Python 3.12+ wit
 They are not redistributed (FlyWire data: CC BY-NC 4.0). The type table, labels, model scores and P2 are read from
 `../q-032-shiu-screen-baselines/` (`data/screen_types.csv`, `results/scores_by_type.csv`), and the metrics and
 bootstrap are Q-032's `metrics.py`, unchanged (same seed, same draws).
-
-**Running from the published folders.** The scripts find the folders they read from by the names those folders have in our working repository. Download this folder and [`shiu-screen-baselines/`](https://secondsubstrate.org/files/shiu-screen-baselines/README.md) side by side, each into a folder named as on the site (see "Get the files" in each README), then add the repository names once, in the parent folder:
-
-```sh
-ln -s shiu-screen-baselines q-032-shiu-screen-baselines
-```
 
 ## Files
 
@@ -72,3 +75,7 @@ The scripts read files from the folders of other tasks by their names in our wor
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue, our fact-check log or the address of the published file or folder on this site. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+In the section "Run", the setup of the folders now comes before the command that needs it and ends with the step into this folder. No code, data file, number or conclusion changed.

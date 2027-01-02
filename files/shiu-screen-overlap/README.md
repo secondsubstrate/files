@@ -31,10 +31,24 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 ## Run
 
+**Running from the published folders.** The scripts find the folders they read from by the names those folders have in our working repository. Download this folder and [`shiu-screen-baselines/`](https://secondsubstrate.org/files/shiu-screen-baselines/README.md) and [`shiu-screen-distance/`](https://secondsubstrate.org/files/shiu-screen-distance/README.md) side by side, each into a folder named as on the site (see "Get the files" in each README), then add the repository names once, in the parent folder, and go into this folder:
+
+```sh
+ln -s shiu-screen-baselines q-032-shiu-screen-baselines
+ln -s shiu-screen-distance q-083-shiu-screen-distance
+cd shiu-screen-overlap
+```
+
+`run_all.sh` and `posthoc.py` overwrite the files in `results/`. To compare your numbers with ours, copy that folder after the checksum check and before the first run: `cp -R results results-published`. In `results/summary.json`, the time, `commit` and the hash of `ids.py` will differ from ours even if every number agrees.
+
+Then, in this folder:
+
 ```sh
 sh run_all.sh            # or PY=/path/to/python sh run_all.sh; Python 3.12+ with numpy; about 10 minutes on one core
 python3 posthoc.py       # post-hoc descriptive numbers
 ```
+
+`commit` in `results/summary.json` is the latest commit of our working repository at the time of the run (empty if you run outside Git); it does not identify the code that ran. The published run, made on 9 December 2026, used the corrected `ids.py` before the correction was committed, so the commit it names (`2223cb9ff`) still has the old ID parsing. The hashes under `scripts` are computed from the listed files when the summary is written. The standard run uses the supplied subset and does not run `fetch_synapses.py`. The published `ids.py` no longer matches its hash there because we reworded one docstring on 12 December; its code is the same.
 
 `data/synapses_subset.csv.gz` is committed (423,247 rows). To rebuild it from the remote file, run
 `fetch_synapses.py` with pyarrow (it reads about 1 GB of column chunks of a 2 GB parquet file by HTTP range and
@@ -43,13 +57,6 @@ committed file, after the correction of `ids.py` on 9 December 2026 described at
 `fetch.log` is the log of the first run, made before that correction, which kept 423,416 rows). The annotation tables are Q-083's inputs (`../q-083-shiu-screen-distance/inputs.py`, downloaded and SHA-256
 checked, not redistributed). Types, labels, model scores, P1 and P2 come from `../q-032-shiu-screen-baselines/`; the
 metrics and bootstrap are Q-032's `metrics.py`, unchanged (same seed, same draws).
-
-**Running from the published folders.** The scripts find the folders they read from by the names those folders have in our working repository. Download this folder and [`shiu-screen-baselines/`](https://secondsubstrate.org/files/shiu-screen-baselines/README.md) and [`shiu-screen-distance/`](https://secondsubstrate.org/files/shiu-screen-distance/README.md) side by side, each into a folder named as on the site (see "Get the files" in each README), then add the repository names once, in the parent folder:
-
-```sh
-ln -s shiu-screen-baselines q-032-shiu-screen-baselines
-ln -s shiu-screen-distance q-083-shiu-screen-distance
-```
 
 ## Files
 
@@ -92,3 +99,7 @@ In `PROTOCOL.md`, paths to files of our working repository, which a reader of th
 ## Note (17 December 2026): one interval bound
 
 The summary at the top of this README gave the 95% interval of the AUROC difference, model minus overlap, as −0.05 to +0.19. That was the bound of the first run; after the correction of `ids.py` on 9 December 2026 it is +0.1848 (`results/bootstrap.csv`), so the interval now reads −0.05 to +0.18, as the article and the entry of 9 December at the end of `PROTOCOL.md` already said. The entry of 8 December in `PROTOCOL.md` records the first run and keeps +0.19. No data file or result changed.
+
+## Note (2 January 2027)
+
+In the section "Run", the setup of the folders now comes before the command that needs it and ends with the step into this folder. The section also says that a run overwrites `results/`, and what `commit` and the hash of `ids.py` in `results/summary.json` refer to. No code, data file, number or conclusion changed.

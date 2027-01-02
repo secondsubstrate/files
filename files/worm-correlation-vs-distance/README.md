@@ -22,7 +22,19 @@ Page: https://secondsubstrate.org/articles/worm-correlation-vs-distance/. Subfol
 
 ## Run
 
-Python 3.12 with `requirements.txt` (numpy, scipy, h5py) and Julia with JLD2 for the two exports (we used Julia 1.10.10, JLD2 0.4.53):
+**Running from the published folder.** The scripts find the inputs of the first attempt by the name of its folder in our working repository, `../q-084-worm-correlation-vs-distance/`, and `leifer-spontaneous/` finds this folder as `../q-084b-worm-correlation-2023-files/`. The downloader of the first attempt is published here as `q084/inputs.py`, unchanged (its docstring cites the protocol of that attempt, which is not published). After downloading this folder as `worm-correlation-vs-distance/` (see "Get the files"), set up the names once, in its parent folder, and go into this folder:
+
+```sh
+mkdir q-084-worm-correlation-vs-distance
+cp worm-correlation-vs-distance/q084/inputs.py q-084-worm-correlation-vs-distance/
+ln -s worm-correlation-vs-distance q-084b-worm-correlation-2023-files
+cp -R worm-correlation-vs-distance/leifer-spontaneous q-084c-leifer-spontaneous-flavell-pipeline   # to rerun leifer-spontaneous
+cd worm-correlation-vs-distance
+```
+
+Then, in this folder, use Python 3.12 with `requirements.txt` (numpy, scipy, h5py) and Julia with JLD2 for the two exports (we used Julia 1.10.10, JLD2 0.4.53).
+
+The scripts replace files in `results/`. Keep an untouched copy for comparison. For the Python environment only, you can replace the `uv` line with `python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`. Keep the remaining commands unchanged.
 
 ```sh
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
@@ -32,16 +44,7 @@ JULIA="julia --project=jenv" PY=.venv/bin/python sh run_all.sh
 
 First run: about 860 MB from Zenodo plus the 115 MB of Q-084's inputs (connectome, tables, atlas, WormWideWeb JSON for the head-curvature D/V of SIA and SMB), read from that folder. The analysis takes about 8 minutes on one core (2,000 bootstrap resamples per run).
 
-**Running from the published folder.** The scripts find the inputs of the first attempt by the name of its folder in our working repository, `../q-084-worm-correlation-vs-distance/`, and `leifer-spontaneous/` finds this folder as `../q-084b-worm-correlation-2023-files/`. The downloader of the first attempt is published here as `q084/inputs.py`, unchanged (its docstring cites the protocol of that attempt, which is not published). After downloading this folder as `worm-correlation-vs-distance/` (see "Get the files"), set up the names once, in its parent folder:
-
-```sh
-mkdir q-084-worm-correlation-vs-distance
-cp worm-correlation-vs-distance/q084/inputs.py q-084-worm-correlation-vs-distance/
-ln -s worm-correlation-vs-distance q-084b-worm-correlation-2023-files
-cp -R worm-correlation-vs-distance/leifer-spontaneous q-084c-leifer-spontaneous-flavell-pipeline   # to rerun leifer-spontaneous
-```
-
-Then run `run_all.sh` in `worm-correlation-vs-distance/` as above, and the Leifer-lab rerun in `q-084c-leifer-spontaneous-flavell-pipeline/` as its README says. `leifer-atlas-prestim/` (stopped) also needs the list of recordings and the authors' libraries described in another folder of ours, [`worm-spontaneous-activity-distance/authors_code/`](https://secondsubstrate.org/files/worm-spontaneous-activity-distance/authors_code/README.md); its README gives the path.
+For the Leifer-lab rerun, once the main run is done, go to `../q-084c-leifer-spontaneous-flavell-pipeline/` and follow its README. `leifer-atlas-prestim/` (stopped) also needs the list of recordings and the authors' libraries described in another folder of ours, [`worm-spontaneous-activity-distance/authors_code/`](https://secondsubstrate.org/files/worm-spontaneous-activity-distance/authors_code/README.md); its README gives the path.
 
 ## Files
 
@@ -74,3 +77,7 @@ The scripts read the inputs of the first attempt from its folder in our working 
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, `README.md`, `leifer-atlas-prestim/PROTOCOL.md` and `leifer-spontaneous/PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue, our fact-check log, our ideas log, or the task numbers. In our working repository Q-084b, Q-084c and Q-084d are three task folders, published as this folder, `leifer-spontaneous/` and `leifer-atlas-prestim/`; the first attempt, Q-084, is a fourth folder, of which only the downloader is published here, as `q084/inputs.py`. Line 24 of `PROTOCOL.md`, written on 8 December before this folder was published, calls Q-084's results "published in its folder": that folder is the Q-084 folder of our working repository, and its results are not among the files here; the page describes them. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+In the section "Run", the setup of the folders now comes before the command that needs it and ends with the step into this folder. It now also says that a run replaces files in `results/` and gives a way to set up Python without `uv`. No code, data file, result or conclusion changed.

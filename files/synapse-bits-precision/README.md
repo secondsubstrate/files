@@ -17,6 +17,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.9 or later; no packages to install.
 
+The scripts replace files in `results/`. Keep an untouched copy for comparison.
+
 ```sh
 sh run_all.sh     # 13 unit tests, then the analysis
 ```
@@ -62,3 +64,7 @@ A comment in `analysis.py` ("fixed in research/q-080-shiu-weight-noise/PROTOCOL.
 ## Note (17 December 2026): the project's previous web address
 
 In `analysis.py`, the address from which the script downloads `/files/synapse-size-strength/results/loo_P.csv` when its local copy is absent (as it is in this folder) used the project's previous web address; it now uses https://secondsubstrate.org. The file at the new address is the same, nothing else in the script changed, and nothing was recomputed. The note of 16 December leaves paths in code as they were; this address is changed because a reader who runs the script from this folder downloads from it.
+
+## Note (2 January 2027)
+
+The section "Run" now says that a run replaces files in `results/`. No code, data file, result or conclusion changed.

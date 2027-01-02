@@ -26,11 +26,13 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.9 or later; no packages to install.
 
+Do not run `sh run_all.sh` in the downloaded folder. It needs unpublished files in `texts/` and `registry/`. Without them it replaces `results/registry_history.csv` and `search/saved_texts.csv` with header-only files and stops. If this happened, download the bundle again into an empty folder. To count the published rows without changing any files, run the following command from the bundle folder. It does not verify quotations or rebuild the registry history.
+
 ```sh
-sh run_all.sh     # rebuilds the registry table, the list of saved copies and the summary; checks every quotation; 11 tests
+python3 -c "import csv,collections; read=lambda p:list(csv.DictReader(open(p,encoding='utf-8'))); r=read('results/retellings.csv'); c=collections.Counter(x['code'] for x in r); print(len(r),len(read('search/candidates.csv'))); print([(k,c[k]) for k in 'result preliminary ongoing completed-no-result other'.split()])"
 ```
 
-The quotation check and the tests read our saved copies of other people's texts (`texts/`) and of the registry's history pages (`registry/`), which are not published here. `search/saved_texts.csv` gives the address, date, method and SHA-256 of each; a reader can download the pages again (a page that changed since 8 December 2026 will have another SHA-256), or ask us for the copies.
+Expect 12 retellings from 59 candidates. The five counts in order are 1, 1, 9, 0 and 1. See `search/saved_texts.csv` for the source addresses and the hashes of our saved copies.
 
 ## Files
 
@@ -62,3 +64,7 @@ In this folder, the names of the AI models that served as readers, coders, imple
 ## Note (16 December 2026): addresses of our internal files
 
 In `PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our fact-check log or our registry of checked claims (`/registry/`). Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
+
+## Note (2 January 2027)
+
+The section "Run" now warns that `run_all.sh` cannot run on the downloaded files and gives a command that counts the published rows. No code, data file, result or conclusion changed.

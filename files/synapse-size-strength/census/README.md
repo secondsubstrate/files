@@ -3,12 +3,11 @@
 A census of published studies (task Q-087 in our task queue). No measurements, no computation beyond counting.
 
 - `RULE.md` — inclusion rule, committed before any study was coded (commit df509a0); changes made while coding at the end.
-- `sources.csv`, `sources/*.xml` — PubMed records (title, authors, abstract) of all 36 candidates, saved by `fetch_sources.py` (SHA-256 in `sources.csv`); `sources/holderith2012_fulltext.xml` and `sources/chen2024_fulltext.pdf` (CC BY) — open full texts saved whole (`fetch_fulltext.py`, `fulltext_log.csv`).
-- `census.csv` — included (11) and disputed (8) studies, with the sentence each number rests on (`evidence`); `excluded.csv` — 18 excluded candidates with the rule and reason.
+- `sources.csv` lists 39 PubMed records. `fulltext_log.csv` lists the full texts we saved. This download omits the source texts, `fetch_sources.py`, `fetch_fulltext.py`, `helper_report.md` and `draft.md`.
+- `census.csv` — included (14) and disputed (9) studies, with the sentence each number rests on (`evidence`); `excluded.csv` — 17 excluded candidates with the rule and reason.
 - `count.py` → `results/counts.json`, `results/counts.md`; `test_q087.py` (`python3 -m unittest test_q087`).
-- `search_log.md` — searches and texts read; `helper_report.md` — verbatim report of the search helper (a search-helper AI model).
+- `search_log.md` — searches and texts read.
 - `other_pages.csv` — our other pages and drafts that name the objects, coded by the Q-057 codebook.
-- Reader text (moved from our drafts on 2026-12-09 after publication): `draft.md` (section for the Q-078 page, correction line, registry note, result objects).
 
 Run: `python3 count.py` (standard library only; reads `census.csv`).
 
@@ -17,3 +16,7 @@ Main numbers (`results/counts.md`, after the independent check and re-check): 14
 On the site (`/files/synapse-size-strength/census/`): the saved PubMed records, full texts and the Zito table excerpt are not republished; `sensitivity.py` needs `sources/followup2/zito2009_tableS1.txt` from the repository, and its nine pairs are printed in `results/sensitivity.json`.
 
 Models: census, code and text — an AI model; search helper — a search-helper AI model (medium); independent check — the independent check, one pass and one re-check (records kept in our working repository).
+
+## Note (2 January 2027)
+
+The list of files gave the counts of the first version (11, 8, 18 and 36). It now gives those of the tables (14, 9, 17 and 39) and names the files this download omits. No code, data file, result or conclusion changed.

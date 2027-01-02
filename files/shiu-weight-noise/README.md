@@ -34,6 +34,8 @@ shasum -a 256 -c MANIFEST.sha256      # on Linux: sha256sum -c MANIFEST.sha256
 
 Python 3.12; package versions in `requirements.txt` (the analysis itself needs only numpy and pandas).
 
+For the Python environment only, you can replace the `uv` line with `python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`. Keep the remaining commands unchanged.
+
 ```sh
 uv venv -p 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 PY=.venv/bin/python sh run_all.sh     # the tests, then the flip analysis; a few seconds, no network
@@ -102,3 +104,7 @@ In `PROTOCOL.md`, "Responsibility: the human founder." now reads "Responsibility
 In `PROTOCOL.md`, `q088/PROBE-ideas-run.md`, `q088/PROTOCOL.md`, `q089/PROTOCOL.md`, `q091/PROTOCOL.md`, `q093/PREREG-Q092-out-of-sample.md` and `q093/PROTOCOL.md`, paths to files of our working repository, which a reader of this folder cannot open, now read as what they point to: our task queue or the address of the published file or folder on this site. Only the paths changed: task numbers, dates, rules and results are as before, and nothing was recomputed.
 
 `runs/driver.sh` and `runs/addendum_launcher.sh` are the published copies of the launch scripts, with the absolute paths of our machine replaced by placeholders: `<repository>/research/q-080-shiu-weight-noise` stands for this task's folder in our working copy, published as this folder. Beyond those placeholders, records of a run are not changed.
+
+## Note (2 January 2027)
+
+The section "Run" now gives a way to set up Python without `uv`. No code, data file, result or conclusion changed.
